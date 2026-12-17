@@ -1,0 +1,33 @@
+{
+  "selection_method": "20-project watchlist balanced across AI, agents, game development, and developer tools. Candidates are selected from GitHub Trending and recently active repositories found through GitHub Search.",
+  "categories": [
+    {"id": "ai", "title": "AI", "title_en": "AI systems", "description": "Model serving, learning, memory, and AI applications.", "projects": [
+      {"repo": "LibreChat-AI/LibreChat", "deep_dive": "librechat.md", "role": "Self-hosted AI workspace"},
+      {"repo": "microsoft/TokenEconomizer", "deep_dive": "token-economizer.md", "role": "Inference cost control"},
+      {"repo": "xorbitsai/inference", "deep_dive": "xinference.md", "role": "Model serving platform"},
+      {"repo": "rasbt/LLMs-from-scratch", "deep_dive": "llms-from-scratch.md", "role": "Hands-on LLM learning"},
+      {"repo": "hindsightai/hindsight", "deep_dive": "hindsight.md", "role": "Long-term memory for AI"}
+    ]},
+    {"id": "agents", "title": "智能代理", "title_en": "AI agents", "description": "Autonomous, voice, desktop, and context-aware agents.", "projects": [
+      {"repo": "NousResearch/hermes-agent", "deep_dive": "hermes-agent.md", "role": "General-purpose agent"},
+      {"repo": "makecindy/cindy", "deep_dive": "cindy.md", "role": "Out-of-box personal agent"},
+      {"repo": "wangzan101/Mika", "deep_dive": "mika.md", "role": "On-device Android agent"},
+      {"repo": "OpenHands/OpenHands", "deep_dive": "openhands.md", "role": "Coding agent platform"},
+      {"repo": "magnitudedev/magnitude", "deep_dive": "magnitude.md", "role": "Local LLM inference engine"}
+    ]},
+    {"id": "games", "title": "游戏制作", "title_en": "Game development", "description": "Game engines and AI-assisted creation workflows.", "projects": [
+      {"repo": "WhiteTowerAI/ohmygame", "deep_dive": "ohmygame.md", "role": "AI game creation studio"},
+      {"repo": "HKUDS/Game-Anything", "deep_dive": "game-anything.md", "role": "Game-playing and learning"},
+      {"repo": "4ian/GDevelop", "deep_dive": "gdevelop.md", "role": "No-code 2D/3D engine"},
+      {"repo": "stride3d/stride", "deep_dive": "stride.md", "role": "C# game engine"},
+      {"repo": "godotengine/godot", "deep_dive": "godot.md", "role": "Open-source 2D/3D engine"}
+    ]},
+    {"id": "tools", "title": "开发工具", "title_en": "Developer tools", "description": "Editors, review tools, skills, and security utilities.", "projects": [
+      {"repo": "happier-dev/happier", "deep_dive": "happier.md", "role": "Multi-agent client"},
+      {"repo": "l0ng-ai/openidea", "deep_dive": "openidea.md", "role": "Native IDE"},
+      {"repo": "ihou/DiffCode", "deep_dive": "diffcode.md", "role": "Standalone Git diff review"},
+      {"repo": "mattpocock/skills", "deep_dive": "skills.md", "role": "Reusable coding-agent skills"},
+      {"repo": "mksglu/context-mode", "deep_dive": "context-mode.md", "role": "Agent context management"}
+    ]}
+  ]
+}

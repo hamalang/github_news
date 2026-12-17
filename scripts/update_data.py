@@ -1,0 +1,77 @@
+#!/usr/bin/env python3
+import datetime as dt, json, os, re, sys, urllib.error, urllib.request
+from pathlib import Path
+
+ROOT = Path(__file__).resolve().parents[1]
+DATA = ROOT / 'data'
+REPORTS = DATA / 'reports'
+UA = 'github-news-radar/1.0'
+
+def api(url, token=None):
+    headers = {'Accept': 'application/vnd.github+json', 'User-Agent': UA}
+    if token: headers['Authorization'] = 'Bearer ' + token
+    try:
+        with urllib.request.urlopen(urllib.request.Request(url, headers=headers), timeout=25) as r:
+            return json.loads(r.read().decode('utf-8'))
+    except (urllib.error.HTTPError, urllib.error.URLError, TimeoutError) as exc:
+        print('warning:', url, exc, file=sys.stderr); return None
+
+def text(url):
+    try:
+        with urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': UA}), timeout=25) as r:
+            return r.read().decode('utf-8', errors='replace')
+    except (urllib.error.HTTPError, urllib.error.URLError, TimeoutError) as exc:
+        print('warning:', url, exc, file=sys.stderr); return ''
+
+def trending(html):
+    items = []
+    for article in re.findall(r'<article class="Box-row">(.*?)</article>', html, re.S):
+        match = re.search(r'<h2.*?<a[^>]+href="/([^\"]+)"', article, re.S)
+        if not match: continue
+        stars = re.search(r'([\d,]+) stars this week', article)
+        lang = re.search(r'itemprop="programmingLanguage">([^<]+)', article)
+        items.append({'repo':match.group(1).strip(),'stars_this_week':int((stars.group(1) if stars else '0').replace(',','')),'language':lang.group(1).strip() if lang else ''})
+    return items
+
+def validate_deep_dives(projects):
+    failures = []
+    source_headings = ('## 官方来源', '## 官方资料', '## 资料来源', '## 来源', '## 官方证据')
+    usage_signals = ('## 使用方式', '## 主要使用方式', '## 实际使用方式', '## 快速开始', '## 安装与', '## 快速上手', '## 使用方式与快速开始', '## 安装和开始使用', '## 安装前提', '## 安装')
+    for project in projects:
+        path = ROOT / 'content' / 'deep-dives' / project['deep_dive']
+        if not path.is_file():
+            failures.append(f"{project['repo']}: missing {path.relative_to(ROOT)}")
+            continue
+        content = path.read_text(encoding='utf-8')
+        if len(content) < 1800:
+            failures.append(f"{project['repo']}: report is too short to be a deep dive")
+        if '本页由 GitHub 公共元数据和官方 README 生成' in content:
+            failures.append(f"{project['repo']}: generic fallback report must be replaced with researched analysis")
+        if not any(signal in content for signal in usage_signals):
+            failures.append(f"{project['repo']}: missing concrete usage or installation section")
+        source_section = next((content.split(heading, 1)[1] for heading in source_headings if heading in content), '')
+        if not source_section or source_section.count('http') < 2:
+            failures.append(f"{project['repo']}: missing at least two official source links")
+    if failures:
+        raise SystemExit('Deep-dive validation failed: ' + ' | '.join(failures))
+
+def main():
+    token=os.environ.get('GH_TOKEN') or os.environ.get('GITHUB_TOKEN')
+    config=json.loads((DATA/'projects.json').read_text(encoding='utf-8')); categories=config['categories']; projects=[dict(p,category_id=c['id'],category_title=c['title']) for c in categories for p in c['projects']]
+    validate_deep_dives(projects)
+    previous_path=DATA/'latest.json'; previous=json.loads(previous_path.read_text(encoding='utf-8')) if previous_path.exists() else {}; oldmap={p.get('repo'):p for p in previous.get('projects',[])}
+    generated=dt.datetime.now(dt.timezone.utc).replace(microsecond=0); result=[]
+    for project in projects:
+        repo=project['repo']; meta=api('https://api.github.com/repos/'+repo,token) or {}; old=oldmap.get(repo,{}); stars=int(meta.get('stargazers_count',old.get('stars',0)) or 0)
+        enriched=dict(project); enriched.update({'name':meta.get('name') or repo.rsplit('/',1)[-1],'description':meta.get('description') or project.get('role',''),'language':meta.get('language') or '','stars':stars,'forks':int(meta.get('forks_count',old.get('forks',0)) or 0),'pushed_at':meta.get('pushed_at') or old.get('pushed_at',''),'updated_at':meta.get('updated_at') or old.get('updated_at',''),'license':((meta.get('license') or {}).get('spdx_id') or ''),'delta_stars':stars-int(old.get('stars',stars) or stars),'weekly_stars':old.get('weekly_stars',0)})
+        result.append(enriched)
+    trends=trending(text('https://github.com/trending?since=weekly')); trendmap={x['repo']:x for x in trends}
+    for project in result: project['weekly_stars']=trendmap.get(project['repo'],{}).get('stars_this_week',0)
+    total=sum(p['stars'] for p in result); delta=sum(p['delta_stars'] for p in result); now=generated.isoformat().replace('+00:00','Z')
+    report={'generated_at':now,'sequence':int(previous.get('sequence',0))+1,'analysis':f'本次快照跟踪 {len(result)} 个项目；四个方向合计 {total:,} Stars。GitHub Trending 本周榜抓到 {len(trends)} 个公开条目，项目卡片同时显示累计 Stars、采集以来变化与近期推送信号。当前快照相对上次采集变化 {delta:+,} Stars。','categories':categories,'projects':result,'weekly_trending':trends,'source':{'api':'https://api.github.com','trending':'https://github.com/trending?since=weekly'}}
+    DATA.mkdir(exist_ok=True); REPORTS.mkdir(exist_ok=True); latest=generated.strftime('%Y-%m-%dT%H-%M-%SZ.json'); (REPORTS/latest).write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8'); previous_path.write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+    files=sorted(REPORTS.glob('*.json'),reverse=True)
+    for old in files[168:]: old.unlink()
+    index={'latest_file':latest,'reports':[{'file':p.name,'generated_at':json.loads(p.read_text(encoding='utf-8')).get('generated_at'),'label':'小时趋势报告'} for p in sorted(REPORTS.glob('*.json'),reverse=True)[:168]]}; (DATA/'reports-index.json').write_text(json.dumps(index,ensure_ascii=False,indent=2)+'\n',encoding='utf-8'); print(json.dumps({'latest':latest,'projects':len(result),'trending':len(trends),'stars_delta':delta},ensure_ascii=False))
+
+if __name__ == '__main__': main()

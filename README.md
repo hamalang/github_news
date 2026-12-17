@@ -1,2 +1,44 @@
-# github_news
-github上排行趋势
+# GitHub Radar
+
+一个中文开源项目趋势观察应用，聚焦 AI、智能代理、游戏制作和开发工具。网站展示 20 个跨领域项目的深度分析、GitHub Stars 与 Forks、逐小时变化、近期推送信号、GitHub 官方本周 Trending 列表，以及最近七天的历史快照。
+
+项目清单是每个方向 5 个项目组成的观察样本，不代表 GitHub 全站前 20 名。报告把短期 Trending Stars 与累计 Stars 分开显示，并链接到每个项目的官方仓库和文档。20 篇中文深度分析分别依据各自仓库的 README、官方文档和当前仓库信息整理；采集脚本会在每次更新前校验报告存在、长度、使用章节与官方来源链接。
+
+## 本地运行
+
+需要 Python 3.10 或更高版本。采集脚本只使用 Python 标准库。
+
+使用已登录的 GitHub CLI 为公开 API 查询提供较高请求额度，然后生成数据：
+
+    GH_TOKEN="$(gh auth token)" python3 scripts/update_data.py
+
+也可以省略 GH_TOKEN；GitHub 的未认证公开 API 额度较低。打开网页需要通过 HTTP 服务，不能直接以 file URL 运行：
+
+    python3 -m http.server 8000
+
+然后访问 http://localhost:8000。
+
+## 自动更新和部署
+
+GitHub Actions 在每小时第 23 分钟读取 20 个仓库的公开元数据和 GitHub 官方本周 Trending 页面，生成新报告并保存逐小时快照。历史数据保留最近 168 份报告。推送网站代码或报告更新后，工作流也会刷新数据并部署 GitHub Pages。
+
+工作流使用公开 GitHub API，不依赖模型服务密钥。第一次启用 Pages 时，将仓库 Pages 的构建来源设为 GitHub Actions，再运行 Hourly report 工作流。工作流需要 contents: write、pages: write 与 id-token: write 权限。若仓库尚未启用 Pages，先在仓库 Settings → Pages 将 Source 设为 GitHub Actions；之后可用 gh workflow run 执行首次部署。
+
+## 数据口径
+
+- GitHub Trending 本周榜：官方 Trending 页面中显示的 stars this week，表示短期关注信号。
+- 项目卡片 Stars：GitHub REST API 当前返回的累计 Stars。
+- 采集以来变化：与上一份小时报告的累计 Stars 差值；首次采集没有前序值时显示零。
+- 近期推送：仓库 API 的最近推送时间。它表示维护活动，不代表版本质量。
+- 深度分析：逐仓库研究报告给出可复核的使用方法、适用场景、技术路线、限制和官方来源。使用命令前，应以项目当前文档为准。
+
+## 文件结构
+
+- index.html、assets/：静态浏览应用。
+- content/deep-dives/：20 篇中文项目分析。
+- content/summary.md：四个方向的横向汇总与采用建议。
+- data/projects.json：四个分类和观察清单。
+- data/latest.json：最近一次报告。
+- data/reports/：最近 168 个逐小时快照。
+- scripts/update_data.py：GitHub 元数据和 Trending 采集器。
+- .github/workflows/hourly-report.yml：每小时更新与 Pages 部署。
