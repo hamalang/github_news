@@ -14,6 +14,10 @@ quick_summary: A persistent, model-agnostic personal agent with a terminal inter
 
 # Hermes Agent：可持续运行的通用个人代理
 
+![Hermes Agent 官方横幅](assets/article-images/hermes.png)
+
+*图片：Hermes Agent 官方仓库横幅（[查看原图](https://github.com/NousResearch/hermes-agent/blob/main/assets/banner.png)）。*
+
 ## 项目定位
 
 Hermes Agent 是 Nous Research 开发的开源通用代理。它把对话、模型调用、工具执行、记忆和渠道连接组织在一个能长期运行的 agent 中。它既能作为终端助手，也能通过后台 Gateway 接入聊天平台；项目强调跨会话记忆、把重复工作沉淀成 Skills，以及在本地、容器或远程终端中执行任务。仓库采用 MIT 许可证。

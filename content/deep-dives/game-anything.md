@@ -14,6 +14,10 @@ quick_summary: An agent-assisted game-making harness and community hub for turni
 
 # Game-Anything：把学习目标做成可玩的游戏
 
+![Game-Anything 的游戏制作工作流](assets/article-images/game-anything.webp)
+
+*图片：Game-Anything 官方仓库工作流图（[查看原图](https://github.com/HKUDS/Game-Anything/blob/main/assets/readme/workflow.webp)）。*
+
 ## 项目定位
 
 Game-Anything 是一套围绕 AI 编程助手构建浏览器游戏的工具链，并提供 GameHub 社区目录。它把“学一个概念”变成可以反复做决策、观察结果、复盘和修改的游戏。仓库还包含面向 AI 玩家使用的游戏环境接口；这是可选的训练和评估路径，不是普通浏览器玩家必须配置的部分。

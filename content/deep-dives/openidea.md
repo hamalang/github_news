@@ -14,6 +14,10 @@ quick_summary: 以 Rust 和 Tauri 2 为核心、兼容 IntelliJ 使用习惯的�
 
 # OpenIDEA：以 Rust 重做 IntelliJ 使用方式的原生 IDE
 
+![OpenIDEA 的原生 IDE 界面](assets/article-images/openidea.webp)
+
+*图片：OpenIDEA 官方仓库截图（[查看原图](https://github.com/l0ng-ai/openidea/blob/main/docs/images/ide-dark.webp)）。*
+
 ## 项目定位
 
 OpenIDEA 是 l0ng-ai 开源的桌面 IDE，目标是把 IntelliJ IDEA 用户熟悉的快捷键、工具窗口和随处搜索带到一个原生应用中。官方 README 将它定位为 Rust 核心的编辑器，内置代码洞察、调试器、Git、终端、数据库客户端和 HTTP 客户端，覆盖 60 多种语言，并提供 macOS、Windows、Linux 构建。项目使用 Apache 2.0 许可证，明确声明与 JetBrains 没有隶属关系。

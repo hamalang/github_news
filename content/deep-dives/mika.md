@@ -14,6 +14,10 @@ quick_summary: 面向 Android 的本地优先 AI 手机代理，可在后台操�
 
 # Mika：住在手机里的 Android AI 代理
 
+![Mika 的 Android 手机代理界面](assets/article-images/mika.webp)
+
+*图片：Mika 官方仓库演示图（[查看原图](https://github.com/wangzan101/Mika/blob/main/docs/media/readme/app-ask-screen-save.webp)）。*
+
 ## 项目定位
 
 Mika 把自然语言任务交给手机上的代理执行：它能在后台屏幕打开应用、读取界面、点击和输入，访问网页，运行 Python/Node/shell，处理文件，拨打或接听电话，并把结果回到聊天中。项目强调“没有 Mika 中继服务器”：对话、屏幕内容和截图只发送到用户配置的模型提供商；代理本身免费，采用 Apache-2.0。

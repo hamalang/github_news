@@ -14,6 +14,10 @@ quick_summary: Cross-device open-source AI agent for coding and everyday compute
 
 # Cindy：跨设备的个人 AI 工作代理
 
+![Cindy 的桌面代理工作区](assets/article-images/cindy.webp)
+
+*图片：Cindy 官方仓库 README 展示图（[查看原图](https://github.com/makecindy/cindy/blob/main/.github/assets/hero-en.webp)）。*
+
 ## 项目定位
 
 Cindy 是一个面向桌面和手机的开源 AI agent 应用，目标是让同一套工作流覆盖代码、文件、浏览器和桌面任务。它把任务工作区、模型连接、执行引擎、工具插件和跨设备控制放在一个产品里。仓库采用 Apache-2.0 许可证，包含桌面端、移动端及共享组件；普通使用者安装发行版即可，不需要先自行编译。

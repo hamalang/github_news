@@ -14,6 +14,10 @@ quick_summary: An open-source AI game-making studio that connects an agent, game
 
 # OhMyGame：把 AI 代理、资产和试玩放进同一个游戏工作室
 
+![OhMyGame 的游戏工作室界面](assets/article-images/ohmygame.webp)
+
+*图片：OhMyGame 官方仓库截图（[查看原图](https://github.com/WhiteTowerAI/ohmygame/blob/main/docs/assets/screenshot.webp)）。*
+
 ## 一句话判断
 
 OhMyGame 面向想用自然语言启动游戏原型、再在可视化画布与代码间迭代的个人开发者。它把设计文档、代码、生成的图片／视频／3D／音频、浏览器试玩和发布入口接到同一个本地引擎；可接入自带模型密钥和现有编码代理，发布后也能为网页游戏提供多人房间、登录、存档和排行榜。它更像一个“代理驱动的游戏工作台”，不是一个单独的游戏引擎或基础模型。

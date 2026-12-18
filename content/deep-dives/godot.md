@@ -14,6 +14,10 @@ quick_summary: "开源的跨平台 2D 与 3D 游戏引擎，提供完整编辑�
 
 # Godot Engine：开源的 2D 与 3D 游戏制作引擎
 
+![Godot Engine 的 3D 编辑器场景](assets/article-images/godot.jpg)
+
+*图片：Godot 官方设计仓库截图（[查看原图](https://github.com/godotengine/godot-design/blob/master/screenshots/editor_tps_demo_1920x1080.jpg)）。*
+
 ## 一句话总结
 
 Godot 是一款用 C++ 编写、以 MIT 许可证发布的跨平台游戏引擎。它把场景编辑、脚本、素材管理、运行调试和导出放在同一个编辑器里，面向独立开发者、小型团队、教学与原型制作。项目的游戏逻辑可以用 GDScript、C# 或 C/C++ 扩展编写；大部分初学者从 GDScript 开始最直接。

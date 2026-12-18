@@ -14,6 +14,10 @@ quick_summary: 本地运行的 Agent 上下文节省插件，把大段工具输�
 
 # Context Mode：把工具输出留在本地索引中
 
+![Context Mode 的上下文压缩流程图](assets/article-images/context-mode.png)
+
+*图片：Context Mode 官方仓库流程图（[查看原图](https://github.com/mksglu/context-mode/blob/main/docs/assets/readme/fig-flow-dark.png)）。*
+
 ## 项目定位
 
 Context Mode 是一个面向编码代理的本地插件。它拦截或引导容易产生大输出的工具调用，把完整结果写入用户目录下的 .context-mode/context.db，再把摘要或检索片段返回给 Agent。这样，读取网页、日志、测试输出、Git 历史或 API JSON 时，模型上下文不会被整份结果占满。项目 README 称插件支持 11 个编码 Agent，包括 Claude Code、Codex、Gemini CLI、Qwen Code、Pi、OMP、OpenCode、Copilot CLI、Kiro、VS Code Copilot 和 ZCode；插件本身免费、本地运行，并声明不发送使用遥测。

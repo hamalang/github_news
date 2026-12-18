@@ -14,6 +14,10 @@ quick_summary: A book-aligned, notebook-first implementation of a small GPT lang
 
 # LLMs-from-scratch：从张量开始理解 GPT
 
+![Build a Large Language Model (From Scratch) 封面](assets/article-images/llms-from-scratch.jpg)
+
+*图片：项目作者 Sebastian Raschka 的官方书籍封面（[查看原图](https://sebastianraschka.com/images/LLMs-from-scratch-images/cover.jpg)）。*
+
 ## 一句话判断
 
 这是 Sebastian Raschka 的《Build a Large Language Model (From Scratch)》配套代码库，适合用 PyTorch 动手理解 GPT 的组件和训练流程。它把语言模型拆成可读、可运行的章节笔记本，并提供精简 Python 脚本、练习和选读扩展；它是学习与实验材料，不是可直接替换生产推理服务的模型包。

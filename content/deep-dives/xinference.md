@@ -14,6 +14,10 @@ quick_summary: 在本机到多机集群部署多类开源模型，并用 Web UI�
 
 # Xinference（Xorbits Inference）
 
+![Xinference 的模型服务控制台](assets/article-images/xinference.png)
+
+*图片：Xinference 官方仓库截图（[查看原图](https://github.com/xorbitsai/inference/blob/main/assets/screenshot.png)）。*
+
 **一句话判断：** Xinference 是一个自托管的模型推理与服务平台。它把模型目录、模型启动、硬件/推理引擎选择、API 服务和运行管理放到同一个控制面，适合希望在自己的机器或集群里统一运行多种模型的团队。
 
 > 本分析基于项目 README、官方文档入口和 GitHub 仓库元数据。仓库元数据快照时间为 2026-12-17；没有在本机安装 Xinference，也没有复测 README 中的性能数据。

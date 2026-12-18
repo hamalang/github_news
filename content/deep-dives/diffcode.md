@@ -14,6 +14,10 @@ quick_summary: 面向代码审查和精确提交的轻量原生 Git diff 客户�
 
 # DiffCode：把代码审查和精确提交单独做好
 
+![DiffCode 的代码 diff 审查界面](assets/article-images/diffcode.png)
+
+*图片：DiffCode 官方仓库截图（[查看原图](https://github.com/ihou/DiffCode/blob/main/docs/images/hero.png)）。*
+
 ## 项目定位
 
 DiffCode 是一个面向 Git 工作树的原生桌面应用。它保留 IDE 中最常用的审查部分：并排或统一 diff、文件树、历史、分支图、终端和提交；不要求先建立语言服务器索引，也不把代码补全、构建系统和插件市场一起装进来。项目 README 将它定位为“没有 IDE 的 IDE 级 Git diff”，重点是看清楚改动并只提交确实审核过的内容。

@@ -14,6 +14,10 @@ quick_summary: 面向编码代理的可组合工程实践 Skills，覆盖需求�
 
 # Matt Pocock 的 Skills：把工程方法写成可复用的代理工作流
 
+![Matt Pocock Skills 的工程工作流图](assets/article-images/skills.png)
+
+*图片：Skills 官方仓库 README 配图（[查看原图](https://github.com/mattpocock/skills)）。*
+
 ## 项目定位
 
 mattpocock/skills 是 Matt Pocock 日常使用的一组 coding-agent Skills。它不是模型，也不是托管代码的服务，而是一批放在仓库中的 Markdown 指令文件：每个 Skill 描述一个工程流程、检查清单或决策方法，代理在任务合适时读取并执行。项目强调“小、可改、可组合”，希望把需求对齐、反馈循环和代码审查重新放回代理开发的日常流程。

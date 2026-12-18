@@ -14,6 +14,10 @@ quick_summary: "A no-code, open-source editor and engine for 2D, 3D and multipla
 
 # GDevelop：用事件和行为制作跨平台游戏
 
+![GDevelop 的游戏编辑器界面](assets/article-images/gdevelop.png)
+
+*图片：GDevelop 官方仓库编辑器截图（[查看原图](https://github.com/4ian/GDevelop/blob/master/newIDE/GDevelop%20screenshot.png)）。*
+
 ## 项目定位
 
 GDevelop 是面向新手和专业开发者的开源游戏制作工具。它把场景、对象、行为和事件放在可视化编辑器里，让创作者用条件和动作描述游戏逻辑；也支持扩展、脚本和源码开发。仓库将它定位为无需编写代码即可开始的 2D、3D 与多人游戏引擎，编辑器还提供 AI 辅助创作功能。

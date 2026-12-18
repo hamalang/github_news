@@ -14,6 +14,10 @@ quick_summary: 面向 AI agent 的长期记忆系统，提供 retain、recall、
 
 # Hindsight：让 Agent 从长期记忆中学习
 
+![Hindsight 长期记忆系统概览](assets/article-images/hindsight.webp)
+
+*图片：Hindsight 官方仓库概览图（[查看原图](https://github.com/hindsightai/hindsight/blob/main/hindsight-docs/static/img/hindsight-overview.webp)）。*
+
 > 数据快照：GitHub 仓库 API，2026-12-17。功能、安装方式和集成情况以项目 README 与官方文档为准；星标数和推送时间会继续变化。
 
 ## 项目解决什么问题

@@ -14,6 +14,10 @@ quick_summary: 自托管的多模型 AI 对话平台，把云端和本地模型�
 
 # LibreChat 深度分析
 
+![LibreChat 官方标志](assets/article-images/librechat.svg)
+
+*图片：LibreChat 官方仓库标志（[查看原图](https://github.com/LibreChat-AI/LibreChat/blob/main/client/public/assets/logo.svg)）。*
+
 > 数据快照：2026-12-17 UTC。GitHub 指标会变化；仪表板会按小时更新实时星标数、分支数和最近推送时间。本文的使用步骤依据项目 README 与官方文档整理，未在本机部署验证。
 
 ## 项目定位

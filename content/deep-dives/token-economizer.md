@@ -14,6 +14,10 @@ quick_summary: 通过跨会话经验、工具裁剪和失败循环干预，减�
 
 # TokenEconomizer 深度分析
 
+![TokenEconomizer 的框架概览图](assets/article-images/token-economizer.png)
+
+*图片：TokenEconomizer 官方仓库框架图（[查看原图](https://github.com/microsoft/TokenEconomizer/blob/main/docs/assets/framework_overview.png)）。*
+
 > 取证日期：2026-12-17。星标、分叉与最近推送来自 GitHub API；安装方式、支持范围与实验结果来自项目官方文档。本报告核对了文档，未实际安装插件或独立复现实验。
 
 ## 它解决什么问题

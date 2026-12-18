@@ -15,6 +15,10 @@ quick_summary: Open-source C# game engine with a visual editor, asset pipeline, 
 
 # Stride：面向 C# 的开源游戏引擎
 
+![Stride 的 C# 脚本编辑器](assets/article-images/stride.png)
+
+*图片：Stride 官方网站截图（[查看原图](https://stride3d.net/images/external/script-editor.png)）。*
+
 ## 项目定位
 
 Stride（早期名称 Xenko）是一套使用 C# 与 .NET 的开源游戏引擎，包含 Game Studio 场景/资产编辑器、C# 项目、运行时和资源编译流程。它的特点是把场景编辑和 .NET 工程放在一起：设计师可以用编辑器组织实体与资源，程序员可以直接在 C# 项目中实现游戏逻辑。

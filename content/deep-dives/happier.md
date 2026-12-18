@@ -14,6 +14,10 @@ quick_summary: Web, Desktop & Mobile client and orchestrator for Codex, Claude C
 
 # Happier：跨设备编排编程代理的控制中心
 
+![Happier 的桌面多代理会话控制台](assets/article-images/happier.png)
+
+*图片：Happier 官方仓库桌面截图（[查看原图](https://github.com/happier-dev/happier/blob/dev/.github/desktop-2000.png)）。*
+
 ## 项目定位
 
 Happier 把运行在自己电脑、服务器或 dev box 上的编程代理集中到一个多设备控制台。桌面端、手机端和网页端共享会话列表；用户可以从任意设备启动、跟进、审批和引导 Claude Code、Codex、OpenCode、Pi 等代理，也可以在同一会话中切换代理、派生子代理、审查 diff 和提交 Git 变更。项目是 MIT 许可证的开源软件，提供托管云和自托管中继两种部署路线。

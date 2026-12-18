@@ -14,6 +14,10 @@ quick_summary: 自托管的编码 Agent 控制台，可连接本机、Docker、�
 
 # OpenHands Agent Canvas：自托管的编码 Agent 控制中心
 
+![OpenHands Agent Canvas 的自动化界面](assets/article-images/openhands.png)
+
+*图片：OpenHands 官方站点截图（[查看原图](https://assets.openhands.dev/screenshot/automation-preview.png)）。*
+
 > 数据快照：2026-12-17。星标数、Fork 数和最近推送时间来自 GitHub 仓库 API；会随上游变化。安装与安全说明依据项目 README、架构文档和自托管指南整理，未在本机安装或复现。
 
 ## 项目解决什么问题

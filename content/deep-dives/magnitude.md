@@ -11,6 +11,10 @@ quick_summary: 本地开源推理引擎，把模型权重分布在 GPU 显存、
 
 # Magnitude：面向本地硬件的模型推理引擎
 
+![Magnitude 的本地模型与代理生态图](assets/article-images/magnitude.png)
+
+*图片：Magnitude 官方仓库生态图（[查看原图](https://github.com/magnitudedev/magnitude/blob/main/assets/readme/ecosystem-light.png)）。*
+
 ## 项目定位
 
 Magnitude 当前是本地模型推理工具，不是浏览器自动化 Agent。桌面应用负责发现模型、下载、连接编码 Agent；无桌面环境可用 CLI 或 Docker 运行服务。项目 README 列出的系统包括 macOS、Windows、Linux，硬件覆盖 Apple Silicon、NVIDIA、AMD、Intel GPU 和 CPU。许可证为 Apache-2.0。本文按官方仓库和文档于 2026-12-17 核对。
