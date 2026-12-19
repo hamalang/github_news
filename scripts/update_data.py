@@ -181,8 +181,15 @@ def main():
     analysis = build_analysis(result, trends, news, generated, total, delta)
     report={'generated_at':now,'sequence':int(previous.get('sequence',0))+1,'analysis':analysis,'categories':categories,'projects':result,'weekly_trending':trends,'news':news,'source':{'api':'https://api.github.com','trending':'https://github.com/trending?since=weekly','news':['https://github.blog/feed/','https://github.blog/changelog/feed/']}}
     DATA.mkdir(exist_ok=True); REPORTS.mkdir(exist_ok=True); latest=generated.strftime('%Y-%m-%dT%H-%M-%SZ.json'); (REPORTS/latest).write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8'); previous_path.write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
-    files=sorted(REPORTS.glob('*.json'),reverse=True)
-    for old in files[168:]: old.unlink()
-    index={'latest_file':latest,'reports':[{'file':p.name,'generated_at':json.loads(p.read_text(encoding='utf-8')).get('generated_at'),'label':'小时趋势报告'} for p in sorted(REPORTS.glob('*.json'),reverse=True)[:168]]}; (DATA/'reports-index.json').write_text(json.dumps(index,ensure_ascii=False,indent=2)+'\n',encoding='utf-8'); print(json.dumps({'latest':latest,'projects':len(result),'trending':len(trends),'stars_delta':delta},ensure_ascii=False))
+    cutoff=generated-dt.timedelta(days=7)
+    retained=[]
+    for path in sorted(REPORTS.glob('*.json'),reverse=True):
+        archived_at=dt.datetime.strptime(path.stem,'%Y-%m-%dT%H-%M-%SZ').replace(tzinfo=dt.timezone.utc)
+        if archived_at < cutoff:
+            path.unlink()
+            continue
+        snapshot=json.loads(path.read_text(encoding='utf-8'))
+        retained.append({'file':path.name,'generated_at':snapshot.get('generated_at'),'label':'小时趋势报告'})
+    index={'latest_file':latest,'reports':retained}; (DATA/'reports-index.json').write_text(json.dumps(index,ensure_ascii=False,indent=2)+'\n',encoding='utf-8'); print(json.dumps({'latest':latest,'projects':len(result),'trending':len(trends),'stars_delta':delta,'retained_reports':len(retained)},ensure_ascii=False))
 
 if __name__ == '__main__': main()
