@@ -217,6 +217,9 @@ def article_image_path(project):
     match = image_pattern.search(path.read_text(encoding='utf-8'))
     return match.group(1) if match else ''
 
+def article_image_manifest(projects):
+    return {project['deep_dive']: article_image_path(project) for project in projects}
+
 def prune_report_archive(reports_dir, generated):
     """Return a newest-first index after removing snapshots older than seven days."""
     cutoff = generated - dt.timedelta(days=7)
@@ -246,7 +249,7 @@ def main():
     total=sum(p['stars'] for p in result); delta=sum(p['delta_stars'] for p in result); now=generated.isoformat().replace('+00:00','Z')
     analysis = build_analysis(result, trends, news, generated, total, delta)
     report={'generated_at':now,'sequence':int(previous.get('sequence',0))+1,'analysis':analysis,'categories':categories,'projects':result,'weekly_trending':trends,'news':news,'source':{'api':'https://api.github.com','trending':'https://github.com/trending?since=weekly','news':['https://github.blog/feed/','https://github.blog/changelog/feed/']}}
-    DATA.mkdir(exist_ok=True); REPORTS.mkdir(exist_ok=True); latest=generated.strftime('%Y-%m-%dT%H-%M-%SZ.json'); (REPORTS/latest).write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8'); previous_path.write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
+    DATA.mkdir(exist_ok=True); REPORTS.mkdir(exist_ok=True); latest=generated.strftime('%Y-%m-%dT%H-%M-%SZ.json'); (DATA/'article-images.json').write_text(json.dumps(article_image_manifest(projects),ensure_ascii=False,indent=2)+'\n',encoding='utf-8'); (REPORTS/latest).write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8'); previous_path.write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     retained=prune_report_archive(REPORTS,generated)
     index={'latest_file':latest,'reports':retained}; (DATA/'reports-index.json').write_text(json.dumps(index,ensure_ascii=False,indent=2)+'\n',encoding='utf-8'); print(json.dumps({'latest':latest,'projects':len(result),'trending':len(trends),'stars_delta':delta,'retained_reports':len(retained)},ensure_ascii=False))
 

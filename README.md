@@ -45,6 +45,7 @@ GitHub Actions 在每小时第 23 分钟读取 20 个仓库的公开元数据、
 - content/deep-dives/：20 篇中文项目分析。
 - content/summary.md：四个方向的横向汇总与采用建议。
 - data/projects.json：四个分类和观察清单。
+- data/article-images.json：深度分析到本地文章图片的映射，供历史报告复用。
 - data/latest.json：最近一次项目、趋势和新闻报告。
 - data/reports/：最近 7 天的逐小时快照。
 - scripts/update_data.py：GitHub 仓库元数据、Trending 和 RSS 新闻采集器。

@@ -76,8 +76,10 @@ class ReportArchiveTests(unittest.TestCase):
         expired = self.write_report(generated - dt.timedelta(days=8), reports)
         self.write_report(generated - dt.timedelta(days=7), reports)
         latest_path = repository / 'data' / 'latest.json'
+        image_manifest_path = repository / 'data' / 'article-images.json'
         index_path = repository / 'data' / 'reports-index.json'
         latest_path.write_text('{}\n', encoding='utf-8')
+        image_manifest_path.write_text('{}\n', encoding='utf-8')
         index_path.write_text('{}\n', encoding='utf-8')
 
         def git(*args):
