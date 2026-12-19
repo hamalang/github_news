@@ -164,6 +164,13 @@ def validate_deep_dives(projects):
     if failures:
         raise SystemExit('Deep-dive validation failed: ' + ' | '.join(failures))
 
+def article_image_path(project):
+    """Return the first local image referenced by a project's deep-dive."""
+    path = ROOT / 'content' / 'deep-dives' / project['deep_dive']
+    image_pattern = re.compile(r'!\[[^]]*\]\(([^)\s]+)')
+    match = image_pattern.search(path.read_text(encoding='utf-8'))
+    return match.group(1) if match else ''
+
 def prune_report_archive(reports_dir, generated):
     """Return a newest-first index after removing snapshots older than seven days."""
     cutoff = generated - dt.timedelta(days=7)
@@ -185,7 +192,7 @@ def main():
     generated=dt.datetime.now(dt.timezone.utc).replace(microsecond=0); result=[]
     for project in projects:
         repo=project['repo']; meta=api('https://api.github.com/repos/'+repo,token) or {}; old=oldmap.get(repo,{}); stars=int(meta.get('stargazers_count',old.get('stars',0)) or 0)
-        enriched=dict(project); enriched.update({'name':meta.get('name') or repo.rsplit('/',1)[-1],'description':meta.get('description') or project.get('role',''),'language':meta.get('language') or '','stars':stars,'forks':int(meta.get('forks_count',old.get('forks',0)) or 0),'pushed_at':meta.get('pushed_at') or old.get('pushed_at',''),'updated_at':meta.get('updated_at') or old.get('updated_at',''),'license':((meta.get('license') or {}).get('spdx_id') or ''),'delta_stars':stars-int(old.get('stars',stars) or stars),'weekly_stars':old.get('weekly_stars',0)})
+        enriched=dict(project); enriched.update({'name':meta.get('name') or repo.rsplit('/',1)[-1],'description':meta.get('description') or project.get('role',''),'language':meta.get('language') or '','stars':stars,'forks':int(meta.get('forks_count',old.get('forks',0)) or 0),'pushed_at':meta.get('pushed_at') or old.get('pushed_at',''),'updated_at':meta.get('updated_at') or old.get('updated_at',''),'license':((meta.get('license') or {}).get('spdx_id') or ''),'delta_stars':stars-int(old.get('stars',stars) or stars),'weekly_stars':old.get('weekly_stars',0),'image':article_image_path(project)})
         result.append(enriched)
     trends=trending(text('https://github.com/trending?since=weekly')); trendmap={x['repo']:x for x in trends}
     for project in result: project['weekly_stars']=trendmap.get(project['repo'],{}).get('stars_this_week',0)
