@@ -198,6 +198,7 @@ button { color: inherit; }
 
 .trend-section, .projects-section, .reports-section { margin: 0 0 61px; }
 .news-section { margin: 0 0 61px; }
+.news-status { margin: 5px 0 0; color: var(--tone-5); font: 9px var(--mono); }
 .section-heading { display: flex; justify-content: space-between; align-items: flex-end; gap: 15px; margin-bottom: 18px; }
 .section-heading h2, .method-panel h2 { margin: 6px 0 0; font: 700 25px var(--display); letter-spacing: -.04em; }
 .source-badge { padding: 6px 9px; color: var(--tone-6); border: 1px solid var(--line-bright); border-radius: 4px; font: 9px var(--mono); }
