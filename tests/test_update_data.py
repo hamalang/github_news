@@ -7,7 +7,7 @@ import unittest
 from unittest.mock import patch
 from pathlib import Path
 
-from scripts.update_data import news_items, prune_report_archive, select_news_items
+from scripts.update_data import article_image_manifest, news_items, prune_report_archive, select_news_items
 
 
 class ReportArchiveTests(unittest.TestCase):
@@ -125,6 +125,16 @@ class ReportArchiveTests(unittest.TestCase):
         self.assertEqual(items[0]['url'], 'https://github.blog/atom-release')
         self.assertEqual(items[0]['published_at'], '2026-12-19T08:00:00Z')
         self.assertEqual(items[0]['summary'], 'Short summary.')
+
+    def test_article_image_manifest_matches_all_deep_dives(self):
+        root = Path(__file__).resolve().parents[1]
+        config = json.loads((root / 'data' / 'projects.json').read_text(encoding='utf-8'))
+        projects = [project for category in config['categories'] for project in category['projects']]
+        manifest = json.loads((root / 'data' / 'article-images.json').read_text(encoding='utf-8'))
+
+        self.assertEqual(manifest, article_image_manifest(projects))
+        self.assertEqual(len(manifest), 20)
+        self.assertTrue(all((root / image).is_file() for image in manifest.values()))
 
     def test_news_selection_keeps_each_available_source(self):
         items = [
