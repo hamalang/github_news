@@ -35,4 +35,4 @@ Happier 关注跨设备的终端会话和多代理交接；OpenIDEA 提供 Rust/
 
 ## 数据与报告口径
 
-网站每小时读取 GitHub 公共仓库 API、官方 Trending 页面、GitHub Blog 和 GitHub Changelog，保存最近 168 份快照。项目报告依据仓库 README、官方文档、发行说明和仓库元数据整理；命令和能力会随上游变化，使用前应打开报告中的官方来源复核。项目清单是跨四个方向的观察样本，不代表 GitHub 全站排名。
+网站每小时读取 GitHub 公共仓库 API、官方 Trending 页面、GitHub Blog 和 GitHub Changelog，保存最近 7 天的逐小时快照。项目报告依据仓库 README、官方文档、发行说明和仓库元数据整理；命令和能力会随上游变化，使用前应打开报告中的官方来源复核。项目清单是跨四个方向的观察样本，不代表 GitHub 全站排名。
