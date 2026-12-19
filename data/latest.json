@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19T07:30:44Z",
-  "sequence": 54,
-  "analysis": "本次快照跟踪 20 个项目；四个方向合计 1,257,807 Stars。GitHub Trending 本周榜抓到 16 个公开条目，项目卡片同时显示累计 Stars、采集以来变化与近期推送信号。当前快照相对上次采集变化 +8 Stars。",
+  "generated_at": "2026-12-19T07:32:48Z",
+  "sequence": 55,
+  "analysis": "本次快照跟踪 20 个项目；四个方向合计 1,257,812 Stars。GitHub Trending 本周榜抓到 16 个公开条目，项目卡片同时显示累计 Stars、采集以来变化与近期推送信号。当前快照相对上次采集变化 +5 Stars。",
   "categories": [
     {
       "id": "ai",
@@ -168,7 +168,7 @@
       "pushed_at": "2026-12-18T23:52:36Z",
       "updated_at": "2026-12-19T07:28:37Z",
       "license": "MIT",
-      "delta_stars": -1,
+      "delta_stars": 0,
       "weekly_stars": 0
     },
     {
@@ -214,10 +214,10 @@
       "name": "hindsight",
       "description": "Hindsight: Agent Memory That Learns",
       "language": "Python",
-      "stars": 74892,
+      "stars": 74893,
       "forks": 9250,
       "pushed_at": "2026-12-19T00:54:58Z",
-      "updated_at": "2026-12-19T07:30:45Z",
+      "updated_at": "2026-12-19T07:32:35Z",
       "license": "MIT",
       "delta_stars": 1,
       "weekly_stars": 0
@@ -231,10 +231,10 @@
       "name": "hermes-agent",
       "description": "The agent that grows with you",
       "language": "Python",
-      "stars": 274350,
+      "stars": 274349,
       "forks": 62689,
-      "pushed_at": "2026-12-19T07:29:35Z",
-      "updated_at": "2026-12-19T07:26:59Z",
+      "pushed_at": "2026-12-19T07:31:31Z",
+      "updated_at": "2026-12-19T07:31:04Z",
       "license": "NOASSERTION",
       "delta_stars": -1,
       "weekly_stars": 3924
@@ -270,7 +270,7 @@
       "pushed_at": "2026-12-18T15:18:32Z",
       "updated_at": "2026-12-19T07:27:16Z",
       "license": "Apache-2.0",
-      "delta_stars": 1,
+      "delta_stars": 0,
       "weekly_stars": 0
     },
     {
@@ -304,7 +304,7 @@
       "pushed_at": "2026-12-19T05:15:59Z",
       "updated_at": "2026-12-19T07:26:29Z",
       "license": "Apache-2.0",
-      "delta_stars": 1,
+      "delta_stars": 0,
       "weekly_stars": 4978
     },
     {
@@ -316,12 +316,12 @@
       "name": "ohmygame",
       "description": "The open-source studio for making games with AI. Your own one-person game studio. Everything you need to make games with AI, in one app. Game canvas.  Bring your own key.",
       "language": "TypeScript",
-      "stars": 6521,
+      "stars": 6523,
       "forks": 759,
       "pushed_at": "2026-12-19T07:12:24Z",
-      "updated_at": "2026-12-19T06:50:28Z",
+      "updated_at": "2026-12-19T07:31:12Z",
       "license": "Apache-2.0",
-      "delta_stars": 0,
+      "delta_stars": 2,
       "weekly_stars": 0
     },
     {
@@ -338,7 +338,7 @@
       "pushed_at": "2026-12-18T16:19:26Z",
       "updated_at": "2026-12-19T07:28:26Z",
       "license": "MIT",
-      "delta_stars": 2,
+      "delta_stars": 0,
       "weekly_stars": 0
     },
     {
@@ -418,12 +418,12 @@
       "name": "openidea",
       "description": "The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
       "language": "TypeScript",
-      "stars": 15653,
+      "stars": 15654,
       "forks": 1531,
-      "pushed_at": "2026-12-19T07:30:49Z",
-      "updated_at": "2026-12-19T06:55:35Z",
+      "pushed_at": "2026-12-19T07:31:29Z",
+      "updated_at": "2026-12-19T07:31:24Z",
       "license": "Apache-2.0",
-      "delta_stars": 0,
+      "delta_stars": 1,
       "weekly_stars": 0
     },
     {
@@ -452,12 +452,12 @@
       "name": "skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
-      "stars": 352327,
+      "stars": 352329,
       "forks": 29880,
       "pushed_at": "2026-12-18T14:01:40Z",
-      "updated_at": "2026-12-19T07:30:35Z",
+      "updated_at": "2026-12-19T07:32:13Z",
       "license": "MIT",
-      "delta_stars": 4,
+      "delta_stars": 2,
       "weekly_stars": 0
     },
     {
@@ -474,7 +474,7 @@
       "pushed_at": "2026-12-19T07:09:46Z",
       "updated_at": "2026-12-19T07:29:09Z",
       "license": "NOASSERTION",
-      "delta_stars": 1,
+      "delta_stars": 0,
       "weekly_stars": 6346
     }
   ],
