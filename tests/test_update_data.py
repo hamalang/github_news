@@ -1,0 +1,108 @@
+import datetime as dt
+import json
+import shlex
+import subprocess
+import tempfile
+import unittest
+from pathlib import Path
+
+from scripts.update_data import prune_report_archive
+
+
+class ReportArchiveTests(unittest.TestCase):
+    def setUp(self):
+        directory = tempfile.TemporaryDirectory()
+        self.addCleanup(directory.cleanup)
+        self.reports = Path(directory.name)
+
+    def write_report(self, timestamp, directory=None):
+        path = (directory or self.reports) / timestamp.strftime('%Y-%m-%dT%H-%M-%SZ.json')
+        generated_at = timestamp.isoformat().replace('+00:00', 'Z')
+        path.write_text(json.dumps({'generated_at': generated_at}), encoding='utf-8')
+        return path
+
+    def test_seven_day_cutoff_is_inclusive_and_sorted_in_utc(self):
+        for hour in (0, 8):
+            with self.subTest(hour=hour):
+                reports = self.reports / str(hour)
+                reports.mkdir()
+                generated = dt.datetime(2026, 12, 19, hour, tzinfo=dt.timezone.utc)
+                cutoff = generated - dt.timedelta(days=7)
+                expired = self.write_report(cutoff - dt.timedelta(seconds=1), reports)
+                boundary = self.write_report(cutoff, reports)
+                recent = self.write_report(cutoff + dt.timedelta(seconds=1), reports)
+                latest = self.write_report(generated, reports)
+
+                index = prune_report_archive(reports, generated)
+
+                self.assertFalse(expired.exists())
+                self.assertTrue(boundary.exists())
+                self.assertTrue(recent.exists())
+                self.assertTrue(latest.exists())
+                self.assertEqual([entry['file'] for entry in index], [latest.name, recent.name, boundary.name])
+                for entry in index:
+                    snapshot = json.loads((reports / entry['file']).read_text(encoding='utf-8'))
+                    self.assertEqual(entry['generated_at'], snapshot['generated_at'])
+                    self.assertEqual(entry['label'], '小时趋势报告')
+
+    def test_recent_reports_are_not_limited_to_168_files(self):
+        generated = dt.datetime(2026, 12, 19, tzinfo=dt.timezone.utc)
+        snapshots = [self.write_report(generated - dt.timedelta(minutes=minute)) for minute in range(170)]
+
+        index = prune_report_archive(self.reports, generated)
+
+        self.assertEqual(len(index), 170)
+        self.assertEqual([entry['file'] for entry in index], [path.name for path in snapshots])
+        self.assertTrue(all(path.exists() for path in snapshots))
+
+    def test_all_expired_reports_are_removed_without_deleting_other_files(self):
+        generated = dt.datetime(2026, 12, 19, tzinfo=dt.timezone.utc)
+        expired = self.write_report(generated - dt.timedelta(days=8))
+        other_file = self.reports / 'README.md'
+        other_file.write_text('Archive notes', encoding='utf-8')
+
+        index = prune_report_archive(self.reports, generated)
+
+        self.assertEqual(index, [])
+        self.assertFalse(expired.exists())
+        self.assertEqual(other_file.read_text(encoding='utf-8'), 'Archive notes')
+
+    def test_workflow_stages_expired_report_deletions(self):
+        repository = self.reports
+        reports = repository / 'data' / 'reports'
+        reports.mkdir(parents=True)
+        generated = dt.datetime(2026, 12, 19, tzinfo=dt.timezone.utc)
+        expired = self.write_report(generated - dt.timedelta(days=8), reports)
+        self.write_report(generated - dt.timedelta(days=7), reports)
+        latest_path = repository / 'data' / 'latest.json'
+        index_path = repository / 'data' / 'reports-index.json'
+        latest_path.write_text('{}\n', encoding='utf-8')
+        index_path.write_text('{}\n', encoding='utf-8')
+
+        def git(*args):
+            return subprocess.run(['git', *args], cwd=repository, check=True, capture_output=True, text=True).stdout
+
+        git('init', '-q')
+        git('add', '.')
+        git('-c', 'user.name=Archive Test', '-c', 'user.email=archive-test@example.invalid',
+            '-c', 'commit.gpgsign=false', 'commit', '-qm', 'Initial archive fixture')
+
+        latest = self.write_report(generated, reports)
+        retained = prune_report_archive(reports, generated)
+        latest_path.write_text(latest.read_text(encoding='utf-8'), encoding='utf-8')
+        index_path.write_text(json.dumps({'latest_file': latest.name, 'reports': retained}), encoding='utf-8')
+        workflow = Path(__file__).resolve().parents[1] / '.github' / 'workflows' / 'hourly-report.yml'
+        staging_command = next(line.strip() for line in workflow.read_text(encoding='utf-8').splitlines()
+                               if line.strip().startswith('git add '))
+        subprocess.run(shlex.split(staging_command), cwd=repository, check=True, capture_output=True, text=True)
+
+        staged = git('diff', '--cached', '--name-status').splitlines()
+        self.assertIn('D\t' + expired.relative_to(repository).as_posix(), staged)
+        self.assertIn('A\t' + latest.relative_to(repository).as_posix(), staged)
+        self.assertIn('M\tdata/latest.json', staged)
+        self.assertIn('M\tdata/reports-index.json', staged)
+        self.assertEqual(git('diff', '--name-only'), '')
+
+
+if __name__ == '__main__':
+    unittest.main()

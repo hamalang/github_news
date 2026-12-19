@@ -12,6 +12,7 @@ on:
       - 'content/**'
       - 'data/projects.json'
       - 'scripts/**'
+      - 'tests/**'
       - '.github/workflows/hourly-report.yml'
 
 permissions:
@@ -40,6 +41,9 @@ jobs:
         with:
           python-version: '3.12'
 
+      - name: Verify report archive retention
+        run: python -B -m unittest discover -s tests -v
+
       - name: Refresh repository and Trending data
         env:
           GH_TOKEN: ${{ github.token }}
@@ -49,7 +53,7 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/latest.json data/reports-index.json data/reports/*.json
+          git add -A data/latest.json data/reports-index.json data/reports/
           if git diff --cached --quiet; then
             echo "No generated data changes to commit."
           else
