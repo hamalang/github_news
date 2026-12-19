@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19T08:02:42Z",
-  "sequence": 60,
-  "analysis": "观察清单中有 3 个项目进入 GitHub Trending 本周榜，覆盖 2 个方向；mksglu/context-mode 以周增 6,346 Stars 领跑。抓取到 16 个公开榜单条目；榜单周增最高的是 stablyai/orca（19,242 Stars）。GitHub 官方新闻源今天（UTC）暂无新文章；最新收录日期为 2026-12-18。20 个观察项目累计 1,257,914 Stars，较上一份快照变化 +7。",
+  "generated_at": "2026-12-19T08:08:13Z",
+  "sequence": 61,
+  "analysis": "观察清单中有 3 个项目进入 GitHub Trending 本周榜，覆盖 2 个方向；mksglu/context-mode 以周增 6,346 Stars 领跑。抓取到 16 个公开榜单条目；榜单周增最高的是 stablyai/orca（19,242 Stars）。GitHub 官方新闻源今天（UTC）暂无新文章；最新收录日期为 2026-12-18。20 个观察项目累计 1,257,928 Stars，较上一份快照变化 +14。",
   "categories": [
     {
       "id": "ai",
@@ -219,7 +219,7 @@
       "pushed_at": "2026-12-19T00:54:58Z",
       "updated_at": "2026-12-19T08:02:04Z",
       "license": "MIT",
-      "delta_stars": 1,
+      "delta_stars": 0,
       "weekly_stars": 0
     },
     {
@@ -231,12 +231,12 @@
       "name": "hermes-agent",
       "description": "The agent that grows with you",
       "language": "Python",
-      "stars": 274358,
+      "stars": 274359,
       "forks": 62690,
-      "pushed_at": "2026-12-19T07:57:42Z",
-      "updated_at": "2026-12-19T07:57:46Z",
+      "pushed_at": "2026-12-19T08:06:06Z",
+      "updated_at": "2026-12-19T08:06:47Z",
       "license": "NOASSERTION",
-      "delta_stars": 0,
+      "delta_stars": 1,
       "weekly_stars": 3924
     },
     {
@@ -250,7 +250,7 @@
       "language": "TypeScript",
       "stars": 11321,
       "forks": 1565,
-      "pushed_at": "2026-12-19T07:57:58Z",
+      "pushed_at": "2026-12-19T08:06:55Z",
       "updated_at": "2026-12-19T07:33:17Z",
       "license": "Apache-2.0",
       "delta_stars": 0,
@@ -299,12 +299,12 @@
       "name": "magnitude",
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
-      "stars": 22508,
-      "forks": 1865,
+      "stars": 22512,
+      "forks": 1866,
       "pushed_at": "2026-12-19T07:37:11Z",
-      "updated_at": "2026-12-19T08:02:03Z",
+      "updated_at": "2026-12-19T08:07:46Z",
       "license": "Apache-2.0",
-      "delta_stars": 2,
+      "delta_stars": 4,
       "weekly_stars": 4978
     },
     {
@@ -384,12 +384,12 @@
       "name": "godot",
       "description": "Godot Engine – Multi-platform 2D and 3D game engine",
       "language": "C++",
-      "stars": 122460,
+      "stars": 122461,
       "forks": 28026,
       "pushed_at": "2026-12-18T21:57:18Z",
-      "updated_at": "2026-12-19T07:43:05Z",
+      "updated_at": "2026-12-19T08:08:03Z",
       "license": "MIT",
-      "delta_stars": 0,
+      "delta_stars": 1,
       "weekly_stars": 0
     },
     {
@@ -418,12 +418,12 @@
       "name": "openidea",
       "description": "The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
       "language": "TypeScript",
-      "stars": 15660,
-      "forks": 1532,
-      "pushed_at": "2026-12-19T07:53:08Z",
-      "updated_at": "2026-12-19T07:58:31Z",
+      "stars": 15661,
+      "forks": 1535,
+      "pushed_at": "2026-12-19T08:04:26Z",
+      "updated_at": "2026-12-19T08:06:24Z",
       "license": "Apache-2.0",
-      "delta_stars": 0,
+      "delta_stars": 1,
       "weekly_stars": 0
     },
     {
@@ -452,12 +452,12 @@
       "name": "skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
-      "stars": 352363,
+      "stars": 352368,
       "forks": 29882,
       "pushed_at": "2026-12-18T14:01:40Z",
-      "updated_at": "2026-12-19T08:02:22Z",
+      "updated_at": "2026-12-19T08:08:19Z",
       "license": "MIT",
-      "delta_stars": 4,
+      "delta_stars": 5,
       "weekly_stars": 0
     },
     {
@@ -469,12 +469,12 @@
       "name": "context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
-      "stars": 42636,
+      "stars": 42638,
       "forks": 2809,
       "pushed_at": "2026-12-19T07:09:46Z",
-      "updated_at": "2026-12-19T07:59:41Z",
+      "updated_at": "2026-12-19T08:07:09Z",
       "license": "NOASSERTION",
-      "delta_stars": 0,
+      "delta_stars": 2,
       "weekly_stars": 6346
     }
   ],
