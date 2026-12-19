@@ -268,6 +268,7 @@ button { color: inherit; }
 .history-toggle { padding: 6px 9px; border: 1px solid var(--line-bright); border-radius: 4px; background: var(--panel); color: var(--muted); cursor: pointer; font: 9px var(--mono); transition: border-color .2s, color .2s, background .2s; }
 .history-toggle:hover, .history-toggle:focus-visible { outline: none; border-color: var(--mint); color: var(--text); background: var(--panel-2); }
 .history-list { display: flex; flex-wrap: wrap; gap: 8px; }
+.history-status { min-height: 16px; margin: 10px 0 0; color: var(--muted); font-size: 10px; }
 .history-item { min-width: 144px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 5px; background: var(--blend-24); cursor: pointer; text-align: left; transition: border-color .2s; }
 .history-item:hover, .history-item.active { border-color: var(--blend-17); }
 .history-item strong { display: block; color: var(--tone-8); font: 11px var(--mono); }
