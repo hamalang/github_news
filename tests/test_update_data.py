@@ -7,7 +7,7 @@ import unittest
 from unittest.mock import patch
 from pathlib import Path
 
-from scripts.update_data import news_items, prune_report_archive
+from scripts.update_data import news_items, prune_report_archive, select_news_items
 
 
 class ReportArchiveTests(unittest.TestCase):
@@ -123,6 +123,21 @@ class ReportArchiveTests(unittest.TestCase):
         self.assertEqual(items[0]['url'], 'https://github.blog/atom-release')
         self.assertEqual(items[0]['published_at'], '2026-12-19T08:00:00Z')
         self.assertEqual(items[0]['summary'], 'Short summary.')
+
+    def test_news_selection_keeps_each_available_source(self):
+        items = [
+            {'source': 'GitHub Changelog', 'url': f'https://example.invalid/change-{index}', 'published_at': f'2026-12-19T08:{index:02d}:00Z'}
+            for index in range(8, 0, -1)
+        ] + [
+            {'source': 'GitHub Blog', 'url': 'https://example.invalid/blog', 'published_at': '2026-12-18T23:00:00Z'}
+        ]
+
+        selected = select_news_items(items)
+
+        self.assertEqual(len(selected), 8)
+        self.assertEqual({item['source'] for item in selected}, {'GitHub Blog', 'GitHub Changelog'})
+        self.assertEqual(selected[0]['published_at'], '2026-12-19T08:08:00Z')
+        self.assertEqual(selected[-1]['source'], 'GitHub Blog')
 
 
 if __name__ == '__main__':

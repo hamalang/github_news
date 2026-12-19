@@ -80,6 +80,27 @@ def child_link(element):
             return value
     return ''
 
+def select_news_items(items, limit=8):
+    """Keep the newest item from each source, then fill remaining slots by recency."""
+    ordered = sorted(items, key=lambda item: item.get('published_at', ''), reverse=True)
+    selected = []
+    selected_urls = set()
+    for item in ordered:
+        if item.get('source') in {entry.get('source') for entry in selected}:
+            continue
+        selected.append(item)
+        selected_urls.add(item.get('url'))
+        if len(selected) >= limit:
+            break
+    for item in ordered:
+        if len(selected) >= limit:
+            break
+        if item.get('url') in selected_urls:
+            continue
+        selected.append(item)
+        selected_urls.add(item.get('url'))
+    return sorted(selected, key=lambda item: item.get('published_at', ''), reverse=True)
+
 def news_items(previous=None):
     items = []
     for source, feed_url in NEWS_FEEDS:
@@ -107,9 +128,8 @@ def news_items(previous=None):
                 'url': link,
                 'published_at': published_at,
             })
-    items.sort(key=lambda item: item['published_at'], reverse=True)
     if items:
-        return items[:8]
+        return select_news_items(items)
     return (previous or [])[:8]
 
 def build_analysis(projects, trends, news, generated, total_stars, stars_delta):
