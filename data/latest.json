@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19T06:37:46Z",
-  "sequence": 48,
-  "analysis": "本次快照跟踪 20 个项目；四个方向合计 1,257,677 Stars。GitHub Trending 本周榜抓到 16 个公开条目，项目卡片同时显示累计 Stars、采集以来变化与近期推送信号。当前快照相对上次采集变化 +80 Stars。",
+  "generated_at": "2026-12-19T06:47:51Z",
+  "sequence": 49,
+  "analysis": "本次快照跟踪 20 个项目；四个方向合计 1,257,703 Stars。GitHub Trending 本周榜抓到 16 个公开条目，项目卡片同时显示累计 Stars、采集以来变化与近期推送信号。当前快照相对上次采集变化 +26 Stars。",
   "categories": [
     {
       "id": "ai",
@@ -151,7 +151,7 @@
       "pushed_at": "2026-12-19T04:37:43Z",
       "updated_at": "2026-12-19T06:26:48Z",
       "license": "MIT",
-      "delta_stars": 1,
+      "delta_stars": 0,
       "weekly_stars": 0
     },
     {
@@ -163,10 +163,10 @@
       "name": "TokenEconomizer",
       "description": "Experience-Driven Black-Box Cost Control for Coding Agents",
       "language": "Python",
-      "stars": 9471,
+      "stars": 9472,
       "forks": 688,
       "pushed_at": "2026-12-18T23:52:36Z",
-      "updated_at": "2026-12-19T06:37:44Z",
+      "updated_at": "2026-12-19T06:39:37Z",
       "license": "MIT",
       "delta_stars": 1,
       "weekly_stars": 0
@@ -182,7 +182,7 @@
       "language": "Python",
       "stars": 9730,
       "forks": 939,
-      "pushed_at": "2026-12-19T06:31:57Z",
+      "pushed_at": "2026-12-19T06:47:09Z",
       "updated_at": "2026-12-18T09:40:50Z",
       "license": "Apache-2.0",
       "delta_stars": 0,
@@ -200,9 +200,9 @@
       "stars": 110183,
       "forks": 17047,
       "pushed_at": "2026-12-17T03:22:48Z",
-      "updated_at": "2026-12-19T06:07:09Z",
+      "updated_at": "2026-12-19T06:46:46Z",
       "license": "NOASSERTION",
-      "delta_stars": 1,
+      "delta_stars": 0,
       "weekly_stars": 0
     },
     {
@@ -214,12 +214,12 @@
       "name": "hindsight",
       "description": "Hindsight: Agent Memory That Learns",
       "language": "Python",
-      "stars": 74881,
+      "stars": 74883,
       "forks": 9247,
       "pushed_at": "2026-12-19T00:54:58Z",
-      "updated_at": "2026-12-19T06:35:54Z",
+      "updated_at": "2026-12-19T06:43:22Z",
       "license": "MIT",
-      "delta_stars": 8,
+      "delta_stars": 2,
       "weekly_stars": 0
     },
     {
@@ -233,10 +233,10 @@
       "language": "Python",
       "stars": 274345,
       "forks": 62687,
-      "pushed_at": "2026-12-19T06:37:09Z",
-      "updated_at": "2026-12-19T06:36:54Z",
+      "pushed_at": "2026-12-19T06:47:48Z",
+      "updated_at": "2026-12-19T06:38:53Z",
       "license": "NOASSERTION",
-      "delta_stars": 4,
+      "delta_stars": 0,
       "weekly_stars": 3924
     },
     {
@@ -248,12 +248,12 @@
       "name": "cindy",
       "description": "Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开源、开箱即用的 AI Agent。",
       "language": "TypeScript",
-      "stars": 11319,
+      "stars": 11320,
       "forks": 1565,
-      "pushed_at": "2026-12-19T06:35:05Z",
-      "updated_at": "2026-12-19T05:44:36Z",
+      "pushed_at": "2026-12-19T06:42:36Z",
+      "updated_at": "2026-12-19T06:45:19Z",
       "license": "Apache-2.0",
-      "delta_stars": 0,
+      "delta_stars": 1,
       "weekly_stars": 0
     },
     {
@@ -270,7 +270,7 @@
       "pushed_at": "2026-12-18T15:18:32Z",
       "updated_at": "2026-12-19T06:06:02Z",
       "license": "Apache-2.0",
-      "delta_stars": 2,
+      "delta_stars": 0,
       "weekly_stars": 0
     },
     {
@@ -282,10 +282,10 @@
       "name": "OpenHands",
       "description": "🙌 OpenHands: AI-Driven Development",
       "language": "TypeScript",
-      "stars": 95856,
+      "stars": 95857,
       "forks": 12892,
-      "pushed_at": "2026-12-19T05:04:29Z",
-      "updated_at": "2026-12-19T06:24:26Z",
+      "pushed_at": "2026-12-19T06:46:54Z",
+      "updated_at": "2026-12-19T06:40:42Z",
       "license": "MIT",
       "delta_stars": 1,
       "weekly_stars": 0
@@ -299,12 +299,12 @@
       "name": "magnitude",
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
-      "stars": 22468,
+      "stars": 22472,
       "forks": 1863,
       "pushed_at": "2026-12-19T05:15:59Z",
-      "updated_at": "2026-12-19T06:35:24Z",
+      "updated_at": "2026-12-19T06:47:15Z",
       "license": "Apache-2.0",
-      "delta_stars": 13,
+      "delta_stars": 4,
       "weekly_stars": 4978
     },
     {
@@ -316,12 +316,12 @@
       "name": "ohmygame",
       "description": "The open-source studio for making games with AI. Your own one-person game studio. Everything you need to make games with AI, in one app. Game canvas.  Bring your own key.",
       "language": "TypeScript",
-      "stars": 6519,
+      "stars": 6520,
       "forks": 759,
       "pushed_at": "2026-12-19T06:30:27Z",
-      "updated_at": "2026-12-19T05:01:45Z",
+      "updated_at": "2026-12-19T06:44:55Z",
       "license": "Apache-2.0",
-      "delta_stars": 0,
+      "delta_stars": 1,
       "weekly_stars": 0
     },
     {
@@ -333,12 +333,12 @@
       "name": "Game-Anything",
       "description": "Game-Anything: Play Games. Learn Anything",
       "language": "JavaScript",
-      "stars": 8420,
+      "stars": 8421,
       "forks": 810,
       "pushed_at": "2026-12-18T16:19:26Z",
-      "updated_at": "2026-12-19T06:36:43Z",
+      "updated_at": "2026-12-19T06:38:02Z",
       "license": "MIT",
-      "delta_stars": 4,
+      "delta_stars": 1,
       "weekly_stars": 0
     },
     {
@@ -350,12 +350,12 @@
       "name": "GDevelop",
       "description": "🎮 Open-source, cross-platform 2D/3D/multiplayer game engine designed for everyone.",
       "language": "JavaScript",
-      "stars": 30245,
+      "stars": 30244,
       "forks": 1743,
       "pushed_at": "2026-12-18T23:51:18Z",
-      "updated_at": "2026-12-19T05:29:48Z",
+      "updated_at": "2026-12-19T06:38:31Z",
       "license": "NOASSERTION",
-      "delta_stars": 0,
+      "delta_stars": -1,
       "weekly_stars": 0
     },
     {
@@ -418,12 +418,12 @@
       "name": "openidea",
       "description": "The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
       "language": "TypeScript",
-      "stars": 15651,
+      "stars": 15652,
       "forks": 1531,
-      "pushed_at": "2026-12-19T06:35:43Z",
-      "updated_at": "2026-12-19T06:35:00Z",
+      "pushed_at": "2026-12-19T06:39:35Z",
+      "updated_at": "2026-12-19T06:47:10Z",
       "license": "Apache-2.0",
-      "delta_stars": 7,
+      "delta_stars": 1,
       "weekly_stars": 0
     },
     {
@@ -452,12 +452,12 @@
       "name": "skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
-      "stars": 352280,
-      "forks": 29874,
+      "stars": 352292,
+      "forks": 29875,
       "pushed_at": "2026-12-18T14:01:40Z",
-      "updated_at": "2026-12-19T06:36:59Z",
+      "updated_at": "2026-12-19T06:46:57Z",
       "license": "MIT",
-      "delta_stars": 25,
+      "delta_stars": 12,
       "weekly_stars": 0
     },
     {
@@ -469,12 +469,12 @@
       "name": "context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
-      "stars": 42608,
+      "stars": 42611,
       "forks": 2805,
       "pushed_at": "2026-12-19T03:25:02Z",
-      "updated_at": "2026-12-19T06:35:12Z",
+      "updated_at": "2026-12-19T06:47:35Z",
       "license": "NOASSERTION",
-      "delta_stars": 13,
+      "delta_stars": 3,
       "weekly_stars": 6346
     }
   ],
