@@ -262,6 +262,9 @@ button { color: inherit; }
 .loading-card { grid-column: 1 / -1; min-height: 90px; display: grid; place-items: center; border: 1px dashed var(--line-bright); border-radius: 6px; color: var(--muted); font-size: 12px; }
 
 .reports-section { padding: 21px 0 34px; border-top: 1px solid var(--blend-20); border-bottom: 1px solid var(--blend-20); }
+.history-actions { display: flex; align-items: center; gap: 12px; }
+.history-toggle { padding: 6px 9px; border: 1px solid var(--line-bright); border-radius: 4px; background: var(--panel); color: var(--muted); cursor: pointer; font: 9px var(--mono); transition: border-color .2s, color .2s, background .2s; }
+.history-toggle:hover, .history-toggle:focus-visible { outline: none; border-color: var(--mint); color: var(--text); background: var(--panel-2); }
 .history-list { display: flex; flex-wrap: wrap; gap: 8px; }
 .history-item { min-width: 144px; padding: 10px 12px; border: 1px solid var(--line); border-radius: 5px; background: var(--blend-24); cursor: pointer; text-align: left; transition: border-color .2s; }
 .history-item:hover, .history-item.active { border-color: var(--blend-17); }
