@@ -51,7 +51,13 @@ def parse_feed_date(value):
     if not value:
         return ''
     try:
-        parsed = email.utils.parsedate_to_datetime(value)
+        iso_value = value.strip()
+        if iso_value.endswith(('Z', 'z')):
+            iso_value = iso_value[:-1] + '+00:00'
+        try:
+            parsed = dt.datetime.fromisoformat(iso_value)
+        except ValueError:
+            parsed = email.utils.parsedate_to_datetime(value)
         if parsed.tzinfo is None:
             parsed = parsed.replace(tzinfo=dt.timezone.utc)
         return parsed.astimezone(dt.timezone.utc).replace(microsecond=0).isoformat().replace('+00:00', 'Z')
@@ -69,16 +75,31 @@ def child_value(element, names):
     return ''
 
 def child_link(element):
+    links = []
     for child in list(element):
         if local_name(child.tag) != 'link':
             continue
         href = (child.attrib.get('href') or '').strip()
+        if not href:
+            href = ''.join(child.itertext()).strip()
         if href:
-            return href
-        value = ''.join(child.itertext()).strip()
-        if value:
-            return value
-    return ''
+            links.append((child, href))
+    if not links:
+        return ''
+
+    def rank(link):
+        element, _ = link
+        relation = element.attrib.get('rel', 'alternate').strip().lower()
+        media_type = element.attrib.get('type', '').strip().lower().split(';', 1)[0]
+        if relation == 'alternate' and media_type in ('text/html', 'application/xhtml+xml'):
+            return 0
+        if relation == 'alternate' and not media_type:
+            return 1
+        if relation == 'alternate':
+            return 2
+        return 3
+
+    return min(links, key=rank)[1]
 
 def select_news_items(items, limit=8):
     """Keep the newest item from each source, then fill remaining slots by recency."""

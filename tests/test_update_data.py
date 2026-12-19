@@ -107,24 +107,78 @@ class ReportArchiveTests(unittest.TestCase):
         self.assertEqual(git('diff', '--name-only'), '')
 
     def test_atom_news_feed_entries_are_supported(self):
-        atom = '''<?xml version="1.0" encoding="utf-8"?>
-        <feed xmlns="http://www.w3.org/2005/Atom">
-          <entry>
-            <title>Atom release note</title>
-            <link href="https://github.blog/atom-release" />
-            <published>Sat, 19 Dec 2026 08:00:00 GMT</published>
-            <summary><![CDATA[<p>Short <strong>summary</strong>.</p>]]></summary>
-          </entry>
-        </feed>'''
+        cases = (
+            ('published', '2026-12-19T08:00:00Z', '2026-12-19T08:00:00Z'),
+            ('published', '2026-12-18T23:30:00-05:00', '2026-12-19T04:30:00Z'),
+            ('published', '2026-12-19T09:00:00.125+01:00', '2026-12-19T08:00:00Z'),
+            ('updated', '2026-12-19T08:00:00Z', '2026-12-19T08:00:00Z'),
+        )
+        for field, timestamp, expected in cases:
+            with self.subTest(field=field, timestamp=timestamp):
+                atom = f'''<?xml version="1.0" encoding="utf-8"?>
+                <feed xmlns="http://www.w3.org/2005/Atom">
+                  <entry>
+                    <title>Atom release note</title>
+                    <link href="https://github.blog/atom-release" />
+                    <{field}>{timestamp}</{field}>
+                    <summary><![CDATA[<p>Short <strong>summary</strong>.</p>]]></summary>
+                  </entry>
+                </feed>'''
 
-        with patch('scripts.update_data.text', side_effect=[atom, '']):
+                with patch('scripts.update_data.text', side_effect=[atom, '']):
+                    items = news_items([])
+
+                self.assertEqual(len(items), 1)
+                self.assertEqual(items[0]['title'], 'Atom release note')
+                self.assertEqual(items[0]['url'], 'https://github.blog/atom-release')
+                self.assertEqual(items[0]['published_at'], expected)
+                self.assertEqual(items[0]['summary'], 'Short summary.')
+
+    def test_atom_news_links_to_the_article_before_feed_or_attachment(self):
+        for attributes in ('rel="alternate" type="text/html"',
+                           'rel="alternate" type="application/xhtml+xml"',
+                           'type="text/html"', ''):
+            with self.subTest(attributes=attributes):
+                atom = f'''<feed xmlns="http://www.w3.org/2005/Atom">
+                  <entry>
+                    <title>Article with multiple links</title>
+                    <link rel="self" href="https://github.blog/feed/entry.xml" />
+                    <link rel="enclosure" href="https://github.blog/attachment.mp3" />
+                    <link rel="alternate" type="application/atom+xml"
+                          href="https://github.blog/entry.atom" />
+                    <link {attributes} href="https://github.blog/article" />
+                    <published>Sat, 19 Dec 2026 08:00:00 GMT</published>
+                  </entry>
+                </feed>'''
+
+                with patch('scripts.update_data.text', side_effect=[atom, '']):
+                    items = news_items([])
+
+                self.assertEqual(len(items), 1)
+                self.assertEqual(items[0]['url'], 'https://github.blog/article')
+
+    def test_rss_news_keeps_email_dates_and_skips_invalid_entries(self):
+        rss = '''<rss version="2.0"><channel>
+          <item>
+            <title>RSS release note</title>
+            <link>https://github.blog/rss-release</link>
+            <pubDate>Sat, 19 Dec 2026 03:00:00 -0500</pubDate>
+            <description><![CDATA[<p>RSS <strong>summary</strong>.</p>]]></description>
+          </item>
+          <item>
+            <title>Invalid date</title>
+            <link>https://github.blog/invalid</link>
+            <pubDate>not a timestamp</pubDate>
+          </item>
+        </channel></rss>'''
+
+        with patch('scripts.update_data.text', side_effect=[rss, '']):
             items = news_items([])
 
         self.assertEqual(len(items), 1)
-        self.assertEqual(items[0]['title'], 'Atom release note')
-        self.assertEqual(items[0]['url'], 'https://github.blog/atom-release')
+        self.assertEqual(items[0]['url'], 'https://github.blog/rss-release')
         self.assertEqual(items[0]['published_at'], '2026-12-19T08:00:00Z')
-        self.assertEqual(items[0]['summary'], 'Short summary.')
+        self.assertEqual(items[0]['summary'], 'RSS summary.')
 
     def test_article_image_manifest_matches_all_deep_dives(self):
         root = Path(__file__).resolve().parents[1]
