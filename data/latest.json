@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19T10:20:33Z",
-  "sequence": 74,
-  "analysis": "观察清单中有 3 个项目进入 GitHub Trending 本周榜，覆盖 2 个方向；mksglu/context-mode 以周增 6,346 Stars 领跑。抓取到 16 个公开榜单条目；榜单周增最高的是 stablyai/orca（19,242 Stars）。GitHub 官方新闻源今天（UTC）暂无新文章；最新收录日期为 2026-12-18。20 个观察项目累计 1,258,271 Stars，较上一份快照变化 +28。",
+  "generated_at": "2026-12-19T10:51:32Z",
+  "sequence": 75,
+  "analysis": "观察清单中有 3 个项目进入 GitHub Trending 本周榜，覆盖 2 个方向；mksglu/context-mode 以周增 6,346 Stars 领跑。抓取到 16 个公开榜单条目；榜单周增最高的是 stablyai/orca（19,242 Stars）。GitHub 官方新闻源今天（UTC）暂无新文章；最新收录日期为 2026-12-18。20 个观察项目累计 1,258,350 Stars，较上一份快照变化 +79。",
   "categories": [
     {
       "id": "ai",
@@ -203,7 +203,7 @@
       "stars": 110184,
       "forks": 17047,
       "pushed_at": "2026-12-17T03:22:48Z",
-      "updated_at": "2026-12-19T09:48:09Z",
+      "updated_at": "2026-12-19T10:47:56Z",
       "license": "NOASSERTION",
       "delta_stars": 0,
       "weekly_stars": 0,
@@ -218,12 +218,12 @@
       "name": "hindsight",
       "description": "Hindsight: Agent Memory That Learns",
       "language": "Python",
-      "stars": 74930,
-      "forks": 9254,
+      "stars": 74937,
+      "forks": 9251,
       "pushed_at": "2026-12-19T00:54:58Z",
-      "updated_at": "2026-12-19T10:18:53Z",
+      "updated_at": "2026-12-19T10:46:58Z",
       "license": "MIT",
-      "delta_stars": 2,
+      "delta_stars": 7,
       "weekly_stars": 0,
       "image": "assets/article-images/hindsight.webp"
     },
@@ -236,12 +236,12 @@
       "name": "hermes-agent",
       "description": "The agent that grows with you",
       "language": "Python",
-      "stars": 274383,
-      "forks": 62692,
-      "pushed_at": "2026-12-19T10:19:37Z",
-      "updated_at": "2026-12-19T10:10:24Z",
+      "stars": 274390,
+      "forks": 62698,
+      "pushed_at": "2026-12-19T10:51:25Z",
+      "updated_at": "2026-12-19T10:49:18Z",
       "license": "NOASSERTION",
-      "delta_stars": 0,
+      "delta_stars": 7,
       "weekly_stars": 3924,
       "image": "assets/article-images/hermes.png"
     },
@@ -256,7 +256,7 @@
       "language": "TypeScript",
       "stars": 11322,
       "forks": 1565,
-      "pushed_at": "2026-12-19T10:16:42Z",
+      "pushed_at": "2026-12-19T10:50:50Z",
       "updated_at": "2026-12-19T08:31:44Z",
       "license": "Apache-2.0",
       "delta_stars": 0,
@@ -272,12 +272,12 @@
       "name": "Mika",
       "description": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
       "language": "Kotlin",
-      "stars": 11742,
-      "forks": 2619,
+      "stars": 11745,
+      "forks": 2621,
       "pushed_at": "2026-12-19T08:31:54Z",
-      "updated_at": "2026-12-19T09:36:29Z",
+      "updated_at": "2026-12-19T10:46:48Z",
       "license": "Apache-2.0",
-      "delta_stars": 0,
+      "delta_stars": 3,
       "weekly_stars": 0,
       "image": "assets/article-images/mika.webp"
     },
@@ -293,7 +293,7 @@
       "stars": 95862,
       "forks": 12893,
       "pushed_at": "2026-12-19T09:50:55Z",
-      "updated_at": "2026-12-19T10:08:59Z",
+      "updated_at": "2026-12-19T10:35:16Z",
       "license": "MIT",
       "delta_stars": 0,
       "weekly_stars": 0,
@@ -308,12 +308,12 @@
       "name": "magnitude",
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
-      "stars": 22582,
+      "stars": 22596,
       "forks": 1870,
       "pushed_at": "2026-12-19T07:37:11Z",
-      "updated_at": "2026-12-19T10:18:17Z",
+      "updated_at": "2026-12-19T10:50:41Z",
       "license": "Apache-2.0",
-      "delta_stars": 3,
+      "delta_stars": 14,
       "weekly_stars": 4978,
       "image": "assets/article-images/magnitude.png"
     },
@@ -328,8 +328,8 @@
       "language": "TypeScript",
       "stars": 6526,
       "forks": 759,
-      "pushed_at": "2026-12-19T10:13:26Z",
-      "updated_at": "2026-12-19T09:23:51Z",
+      "pushed_at": "2026-12-19T10:42:48Z",
+      "updated_at": "2026-12-19T10:37:22Z",
       "license": "Apache-2.0",
       "delta_stars": 0,
       "weekly_stars": 0,
@@ -344,12 +344,12 @@
       "name": "Game-Anything",
       "description": "Game-Anything: Play Games. Learn Anything",
       "language": "JavaScript",
-      "stars": 8450,
+      "stars": 8457,
       "forks": 813,
       "pushed_at": "2026-12-18T16:19:26Z",
-      "updated_at": "2026-12-19T10:13:04Z",
+      "updated_at": "2026-12-19T10:47:32Z",
       "license": "MIT",
-      "delta_stars": 1,
+      "delta_stars": 7,
       "weekly_stars": 0,
       "image": "assets/article-images/game-anything.webp"
     },
@@ -365,7 +365,7 @@
       "stars": 30247,
       "forks": 1743,
       "pushed_at": "2026-12-18T23:51:18Z",
-      "updated_at": "2026-12-19T09:09:25Z",
+      "updated_at": "2026-12-19T10:45:46Z",
       "license": "NOASSERTION",
       "delta_stars": 0,
       "weekly_stars": 0,
@@ -398,12 +398,12 @@
       "name": "godot",
       "description": "Godot Engine – Multi-platform 2D and 3D game engine",
       "language": "C++",
-      "stars": 122468,
+      "stars": 122469,
       "forks": 28027,
       "pushed_at": "2026-12-18T21:57:18Z",
-      "updated_at": "2026-12-19T10:20:04Z",
+      "updated_at": "2026-12-19T10:26:33Z",
       "license": "MIT",
-      "delta_stars": 2,
+      "delta_stars": 1,
       "weekly_stars": 0,
       "image": "assets/article-images/godot.jpg"
     },
@@ -434,12 +434,12 @@
       "name": "openidea",
       "description": "The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
       "language": "TypeScript",
-      "stars": 15685,
-      "forks": 1539,
-      "pushed_at": "2026-12-19T10:11:57Z",
-      "updated_at": "2026-12-19T10:20:23Z",
+      "stars": 15689,
+      "forks": 1541,
+      "pushed_at": "2026-12-19T10:45:55Z",
+      "updated_at": "2026-12-19T10:34:21Z",
       "license": "Apache-2.0",
-      "delta_stars": 3,
+      "delta_stars": 4,
       "weekly_stars": 0,
       "image": "assets/article-images/openidea.webp"
     },
@@ -470,12 +470,12 @@
       "name": "skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
-      "stars": 352483,
-      "forks": 29897,
+      "stars": 352512,
+      "forks": 29900,
       "pushed_at": "2026-12-19T08:55:17Z",
-      "updated_at": "2026-12-19T10:19:36Z",
+      "updated_at": "2026-12-19T10:49:30Z",
       "license": "MIT",
-      "delta_stars": 14,
+      "delta_stars": 29,
       "weekly_stars": 0,
       "image": "assets/article-images/skills.png"
     },
@@ -488,12 +488,12 @@
       "name": "context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
-      "stars": 42677,
+      "stars": 42684,
       "forks": 2811,
-      "pushed_at": "2026-12-19T09:43:36Z",
-      "updated_at": "2026-12-19T10:19:36Z",
+      "pushed_at": "2026-12-19T10:50:30Z",
+      "updated_at": "2026-12-19T10:50:24Z",
       "license": "NOASSERTION",
-      "delta_stars": 3,
+      "delta_stars": 7,
       "weekly_stars": 6346,
       "image": "assets/article-images/context-mode.png"
     }
@@ -510,29 +510,14 @@
       "language": "TypeScript"
     },
     {
-      "repo": "mksglu/context-mode",
-      "stars_this_week": 6346,
-      "language": "JavaScript"
-    },
-    {
       "repo": "openai/plugins",
       "stars_this_week": 3250,
       "language": "JavaScript"
     },
     {
-      "repo": "langbot-app/LangBot",
-      "stars_this_week": 3197,
-      "language": "Python"
-    },
-    {
-      "repo": "Ray-lea/Argus",
-      "stars_this_week": 11510,
-      "language": "Rust"
-    },
-    {
-      "repo": "zed-industries/gpui",
-      "stars_this_week": 2593,
-      "language": "Rust"
+      "repo": "mksglu/context-mode",
+      "stars_this_week": 6346,
+      "language": "JavaScript"
     },
     {
       "repo": "shanraisshan/claude-code-best-practice",
@@ -540,9 +525,14 @@
       "language": "HTML"
     },
     {
-      "repo": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
-      "stars_this_week": 293,
-      "language": "Lua"
+      "repo": "Ray-lea/Argus",
+      "stars_this_week": 11510,
+      "language": "Rust"
+    },
+    {
+      "repo": "langbot-app/LangBot",
+      "stars_this_week": 3197,
+      "language": "Python"
     },
     {
       "repo": "magnitudedev/magnitude",
@@ -550,19 +540,9 @@
       "language": "Rust"
     },
     {
-      "repo": "koala73/worldmonitor",
-      "stars_this_week": 2963,
-      "language": "TypeScript"
-    },
-    {
       "repo": "NousResearch/hermes-agent",
       "stars_this_week": 3924,
       "language": "Python"
-    },
-    {
-      "repo": "Leonxlnx/cinetic",
-      "stars_this_week": 1599,
-      "language": "TypeScript"
     },
     {
       "repo": "shiyu-coder/Kronos",
@@ -570,13 +550,33 @@
       "language": "Python"
     },
     {
+      "repo": "google-gemini/gemini-skills",
+      "stars_this_week": 1173,
+      "language": "Python"
+    },
+    {
+      "repo": "zed-industries/gpui",
+      "stars_this_week": 2593,
+      "language": "Rust"
+    },
+    {
+      "repo": "stablyai/orca",
+      "stars_this_week": 19242,
+      "language": "TypeScript"
+    },
+    {
+      "repo": "DietrichGebert/ponytail",
+      "stars_this_week": 7072,
+      "language": "JavaScript"
+    },
+    {
       "repo": "jesdga95/basalt",
       "stars_this_week": 2300,
       "language": "C++"
     },
     {
-      "repo": "stablyai/orca",
-      "stars_this_week": 19242,
+      "repo": "koala73/worldmonitor",
+      "stars_this_week": 2963,
       "language": "TypeScript"
     }
   ],
