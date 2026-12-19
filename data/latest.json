@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19T07:49:01Z",
-  "sequence": 57,
-  "analysis": "观察清单中有 3 个项目进入 GitHub Trending 本周榜，覆盖 2 个方向；mksglu/context-mode 以周增 6,346 Stars 领跑。抓取到 16 个公开榜单条目；榜单周增最高的是 stablyai/orca（19,242 Stars）。GitHub 官方新闻源今天（UTC）暂无新文章；最新收录日期为 2026-12-18。20 个观察项目累计 1,257,863 Stars，较上一份快照变化 +11。",
+  "generated_at": "2026-12-19T07:51:42Z",
+  "sequence": 58,
+  "analysis": "观察清单中有 3 个项目进入 GitHub Trending 本周榜，覆盖 2 个方向；mksglu/context-mode 以周增 6,346 Stars 领跑。抓取到 16 个公开榜单条目；榜单周增最高的是 stablyai/orca（19,242 Stars）。GitHub 官方新闻源今天（UTC）暂无新文章；最新收录日期为 2026-12-18。20 个观察项目累计 1,257,875 Stars，较上一份快照变化 +12。",
   "categories": [
     {
       "id": "ai",
@@ -214,12 +214,12 @@
       "name": "hindsight",
       "description": "Hindsight: Agent Memory That Learns",
       "language": "Python",
-      "stars": 74899,
+      "stars": 74900,
       "forks": 9251,
       "pushed_at": "2026-12-19T00:54:58Z",
-      "updated_at": "2026-12-19T07:48:57Z",
+      "updated_at": "2026-12-19T07:50:54Z",
       "license": "MIT",
-      "delta_stars": 2,
+      "delta_stars": 1,
       "weekly_stars": 0
     },
     {
@@ -233,7 +233,7 @@
       "language": "Python",
       "stars": 274356,
       "forks": 62690,
-      "pushed_at": "2026-12-19T07:48:58Z",
+      "pushed_at": "2026-12-19T07:51:27Z",
       "updated_at": "2026-12-19T07:47:05Z",
       "license": "NOASSERTION",
       "delta_stars": 0,
@@ -250,7 +250,7 @@
       "language": "TypeScript",
       "stars": 11321,
       "forks": 1565,
-      "pushed_at": "2026-12-19T07:39:29Z",
+      "pushed_at": "2026-12-19T07:50:29Z",
       "updated_at": "2026-12-19T07:33:17Z",
       "license": "Apache-2.0",
       "delta_stars": 0,
@@ -299,10 +299,10 @@
       "name": "magnitude",
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
-      "stars": 22498,
+      "stars": 22500,
       "forks": 1865,
       "pushed_at": "2026-12-19T07:37:11Z",
-      "updated_at": "2026-12-19T07:48:43Z",
+      "updated_at": "2026-12-19T07:51:32Z",
       "license": "Apache-2.0",
       "delta_stars": 2,
       "weekly_stars": 4978
@@ -333,12 +333,12 @@
       "name": "Game-Anything",
       "description": "Game-Anything: Play Games. Learn Anything",
       "language": "JavaScript",
-      "stars": 8431,
+      "stars": 8432,
       "forks": 813,
       "pushed_at": "2026-12-18T16:19:26Z",
-      "updated_at": "2026-12-19T07:41:48Z",
+      "updated_at": "2026-12-19T07:50:49Z",
       "license": "MIT",
-      "delta_stars": 0,
+      "delta_stars": 1,
       "weekly_stars": 0
     },
     {
@@ -418,12 +418,12 @@
       "name": "openidea",
       "description": "The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
       "language": "TypeScript",
-      "stars": 15656,
+      "stars": 15658,
       "forks": 1532,
-      "pushed_at": "2026-12-19T07:40:58Z",
-      "updated_at": "2026-12-19T07:46:00Z",
+      "pushed_at": "2026-12-19T07:51:46Z",
+      "updated_at": "2026-12-19T07:50:42Z",
       "license": "Apache-2.0",
-      "delta_stars": 1,
+      "delta_stars": 2,
       "weekly_stars": 0
     },
     {
@@ -435,12 +435,12 @@
       "name": "DiffCode",
       "description": "An IDE-grade Git diff, without the IDE. A lightweight native app for Mac, Windows and Linux (about 5 MB to download, 30–50 MB of memory) for reviewing changes — yours, your teammates' or your coding agent's — and committing exactly what you mean.",
       "language": "Rust",
-      "stars": 306,
+      "stars": 307,
       "forks": 38,
       "pushed_at": "2026-12-19T04:00:30Z",
-      "updated_at": "2026-12-19T05:27:40Z",
+      "updated_at": "2026-12-19T07:51:28Z",
       "license": "GPL-3.0",
-      "delta_stars": 0,
+      "delta_stars": 1,
       "weekly_stars": 0
     },
     {
@@ -452,10 +452,10 @@
       "name": "skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
-      "stars": 352343,
+      "stars": 352348,
       "forks": 29882,
       "pushed_at": "2026-12-18T14:01:40Z",
-      "updated_at": "2026-12-19T07:47:19Z",
+      "updated_at": "2026-12-19T07:51:25Z",
       "license": "MIT",
       "delta_stars": 5,
       "weekly_stars": 0
@@ -474,7 +474,7 @@
       "pushed_at": "2026-12-19T07:09:46Z",
       "updated_at": "2026-12-19T07:48:53Z",
       "license": "NOASSERTION",
-      "delta_stars": 1,
+      "delta_stars": 0,
       "weekly_stars": 6346
     }
   ],
