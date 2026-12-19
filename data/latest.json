@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19T06:47:51Z",
-  "sequence": 49,
-  "analysis": "本次快照跟踪 20 个项目；四个方向合计 1,257,703 Stars。GitHub Trending 本周榜抓到 16 个公开条目，项目卡片同时显示累计 Stars、采集以来变化与近期推送信号。当前快照相对上次采集变化 +26 Stars。",
+  "generated_at": "2026-12-19T06:51:27Z",
+  "sequence": 50,
+  "analysis": "本次快照跟踪 20 个项目；四个方向合计 1,257,712 Stars。GitHub Trending 本周榜抓到 16 个公开条目，项目卡片同时显示累计 Stars、采集以来变化与近期推送信号。当前快照相对上次采集变化 +9 Stars。",
   "categories": [
     {
       "id": "ai",
@@ -168,7 +168,7 @@
       "pushed_at": "2026-12-18T23:52:36Z",
       "updated_at": "2026-12-19T06:39:37Z",
       "license": "MIT",
-      "delta_stars": 1,
+      "delta_stars": 0,
       "weekly_stars": 0
     },
     {
@@ -182,7 +182,7 @@
       "language": "Python",
       "stars": 9730,
       "forks": 939,
-      "pushed_at": "2026-12-19T06:47:09Z",
+      "pushed_at": "2026-12-19T06:49:42Z",
       "updated_at": "2026-12-18T09:40:50Z",
       "license": "Apache-2.0",
       "delta_stars": 0,
@@ -215,11 +215,11 @@
       "description": "Hindsight: Agent Memory That Learns",
       "language": "Python",
       "stars": 74883,
-      "forks": 9247,
+      "forks": 9248,
       "pushed_at": "2026-12-19T00:54:58Z",
       "updated_at": "2026-12-19T06:43:22Z",
       "license": "MIT",
-      "delta_stars": 2,
+      "delta_stars": 0,
       "weekly_stars": 0
     },
     {
@@ -231,12 +231,12 @@
       "name": "hermes-agent",
       "description": "The agent that grows with you",
       "language": "Python",
-      "stars": 274345,
+      "stars": 274349,
       "forks": 62687,
-      "pushed_at": "2026-12-19T06:47:48Z",
-      "updated_at": "2026-12-19T06:38:53Z",
+      "pushed_at": "2026-12-19T06:51:20Z",
+      "updated_at": "2026-12-19T06:50:49Z",
       "license": "NOASSERTION",
-      "delta_stars": 0,
+      "delta_stars": 4,
       "weekly_stars": 3924
     },
     {
@@ -253,7 +253,7 @@
       "pushed_at": "2026-12-19T06:42:36Z",
       "updated_at": "2026-12-19T06:45:19Z",
       "license": "Apache-2.0",
-      "delta_stars": 1,
+      "delta_stars": 0,
       "weekly_stars": 0
     },
     {
@@ -284,10 +284,10 @@
       "language": "TypeScript",
       "stars": 95857,
       "forks": 12892,
-      "pushed_at": "2026-12-19T06:46:54Z",
+      "pushed_at": "2026-12-19T06:50:00Z",
       "updated_at": "2026-12-19T06:40:42Z",
       "license": "MIT",
-      "delta_stars": 1,
+      "delta_stars": 0,
       "weekly_stars": 0
     },
     {
@@ -304,7 +304,7 @@
       "pushed_at": "2026-12-19T05:15:59Z",
       "updated_at": "2026-12-19T06:47:15Z",
       "license": "Apache-2.0",
-      "delta_stars": 4,
+      "delta_stars": 0,
       "weekly_stars": 4978
     },
     {
@@ -316,10 +316,10 @@
       "name": "ohmygame",
       "description": "The open-source studio for making games with AI. Your own one-person game studio. Everything you need to make games with AI, in one app. Game canvas.  Bring your own key.",
       "language": "TypeScript",
-      "stars": 6520,
+      "stars": 6521,
       "forks": 759,
       "pushed_at": "2026-12-19T06:30:27Z",
-      "updated_at": "2026-12-19T06:44:55Z",
+      "updated_at": "2026-12-19T06:50:28Z",
       "license": "Apache-2.0",
       "delta_stars": 1,
       "weekly_stars": 0
@@ -338,7 +338,7 @@
       "pushed_at": "2026-12-18T16:19:26Z",
       "updated_at": "2026-12-19T06:38:02Z",
       "license": "MIT",
-      "delta_stars": 1,
+      "delta_stars": 0,
       "weekly_stars": 0
     },
     {
@@ -355,7 +355,7 @@
       "pushed_at": "2026-12-18T23:51:18Z",
       "updated_at": "2026-12-19T06:38:31Z",
       "license": "NOASSERTION",
-      "delta_stars": -1,
+      "delta_stars": 0,
       "weekly_stars": 0
     },
     {
@@ -384,12 +384,12 @@
       "name": "godot",
       "description": "Godot Engine – Multi-platform 2D and 3D game engine",
       "language": "C++",
-      "stars": 122455,
+      "stars": 122456,
       "forks": 28026,
       "pushed_at": "2026-12-18T21:57:18Z",
-      "updated_at": "2026-12-19T05:40:42Z",
+      "updated_at": "2026-12-19T06:50:39Z",
       "license": "MIT",
-      "delta_stars": 0,
+      "delta_stars": 1,
       "weekly_stars": 0
     },
     {
@@ -423,7 +423,7 @@
       "pushed_at": "2026-12-19T06:39:35Z",
       "updated_at": "2026-12-19T06:47:10Z",
       "license": "Apache-2.0",
-      "delta_stars": 1,
+      "delta_stars": 0,
       "weekly_stars": 0
     },
     {
@@ -452,12 +452,12 @@
       "name": "skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
-      "stars": 352292,
-      "forks": 29875,
+      "stars": 352293,
+      "forks": 29876,
       "pushed_at": "2026-12-18T14:01:40Z",
-      "updated_at": "2026-12-19T06:46:57Z",
+      "updated_at": "2026-12-19T06:50:25Z",
       "license": "MIT",
-      "delta_stars": 12,
+      "delta_stars": 1,
       "weekly_stars": 0
     },
     {
@@ -469,12 +469,12 @@
       "name": "context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
-      "stars": 42611,
-      "forks": 2805,
+      "stars": 42613,
+      "forks": 2807,
       "pushed_at": "2026-12-19T03:25:02Z",
-      "updated_at": "2026-12-19T06:47:35Z",
+      "updated_at": "2026-12-19T06:50:29Z",
       "license": "NOASSERTION",
-      "delta_stars": 3,
+      "delta_stars": 2,
       "weekly_stars": 6346
     }
   ],
