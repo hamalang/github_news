@@ -42,6 +42,7 @@ def clean_markup(value, limit=240):
     value = html_lib.unescape(value or '')
     value = re.sub(r'<[^>]+>', ' ', value)
     value = re.sub(r'\s+', ' ', value).strip()
+    value = re.sub(r'\s+([,.;:!?%。，；：！？、])', r'\1', value)
     if len(value) > limit:
         return value[:limit - 1].rstrip() + '…'
     return value
@@ -57,6 +58,28 @@ def parse_feed_date(value):
     except (TypeError, ValueError, OverflowError):
         return ''
 
+def local_name(tag):
+    return tag.rsplit('}', 1)[-1]
+
+def child_value(element, names):
+    for name in names:
+        for child in list(element):
+            if local_name(child.tag) == name:
+                return ''.join(child.itertext()).strip()
+    return ''
+
+def child_link(element):
+    for child in list(element):
+        if local_name(child.tag) != 'link':
+            continue
+        href = (child.attrib.get('href') or '').strip()
+        if href:
+            return href
+        value = ''.join(child.itertext()).strip()
+        if value:
+            return value
+    return ''
+
 def news_items(previous=None):
     items = []
     for source, feed_url in NEWS_FEEDS:
@@ -68,16 +91,19 @@ def news_items(previous=None):
         except ET.ParseError as exc:
             print('warning: unable to parse news feed', feed_url, exc, file=sys.stderr)
             continue
-        for item in root.findall('./channel/item'):
-            title = clean_markup(item.findtext('title'), 180)
-            link = (item.findtext('link') or '').strip()
-            published_at = parse_feed_date(item.findtext('pubDate'))
+        entries = root.findall('./channel/item')
+        if not entries:
+            entries = [node for node in root.iter() if local_name(node.tag) == 'entry']
+        for item in entries:
+            title = clean_markup(child_value(item, ('title',)), 180)
+            link = child_link(item)
+            published_at = parse_feed_date(child_value(item, ('pubDate', 'published', 'updated', 'date')))
             if not title or not link or not published_at:
                 continue
             items.append({
                 'source': source,
                 'title': title,
-                'summary': clean_markup(item.findtext('description')),
+                'summary': clean_markup(child_value(item, ('description', 'summary', 'content'))),
                 'url': link,
                 'published_at': published_at,
             })

@@ -4,9 +4,10 @@ import shlex
 import subprocess
 import tempfile
 import unittest
+from unittest.mock import patch
 from pathlib import Path
 
-from scripts.update_data import prune_report_archive
+from scripts.update_data import news_items, prune_report_archive
 
 
 class ReportArchiveTests(unittest.TestCase):
@@ -102,6 +103,26 @@ class ReportArchiveTests(unittest.TestCase):
         self.assertIn('M\tdata/latest.json', staged)
         self.assertIn('M\tdata/reports-index.json', staged)
         self.assertEqual(git('diff', '--name-only'), '')
+
+    def test_atom_news_feed_entries_are_supported(self):
+        atom = '''<?xml version="1.0" encoding="utf-8"?>
+        <feed xmlns="http://www.w3.org/2005/Atom">
+          <entry>
+            <title>Atom release note</title>
+            <link href="https://github.blog/atom-release" />
+            <published>Sat, 19 Dec 2026 08:00:00 GMT</published>
+            <summary><![CDATA[<p>Short <strong>summary</strong>.</p>]]></summary>
+          </entry>
+        </feed>'''
+
+        with patch('scripts.update_data.text', side_effect=[atom, '']):
+            items = news_items([])
+
+        self.assertEqual(len(items), 1)
+        self.assertEqual(items[0]['title'], 'Atom release note')
+        self.assertEqual(items[0]['url'], 'https://github.blog/atom-release')
+        self.assertEqual(items[0]['published_at'], '2026-12-19T08:00:00Z')
+        self.assertEqual(items[0]['summary'], 'Short summary.')
 
 
 if __name__ == '__main__':
