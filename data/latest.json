@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19T06:51:27Z",
-  "sequence": 50,
-  "analysis": "本次快照跟踪 20 个项目；四个方向合计 1,257,712 Stars。GitHub Trending 本周榜抓到 16 个公开条目，项目卡片同时显示累计 Stars、采集以来变化与近期推送信号。当前快照相对上次采集变化 +9 Stars。",
+  "generated_at": "2026-12-19T06:53:13Z",
+  "sequence": 51,
+  "analysis": "本次快照跟踪 20 个项目；四个方向合计 1,257,716 Stars。GitHub Trending 本周榜抓到 16 个公开条目，项目卡片同时显示累计 Stars、采集以来变化与近期推送信号。当前快照相对上次采集变化 +4 Stars。",
   "categories": [
     {
       "id": "ai",
@@ -236,7 +236,7 @@
       "pushed_at": "2026-12-19T06:51:20Z",
       "updated_at": "2026-12-19T06:50:49Z",
       "license": "NOASSERTION",
-      "delta_stars": 4,
+      "delta_stars": 0,
       "weekly_stars": 3924
     },
     {
@@ -299,12 +299,12 @@
       "name": "magnitude",
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
-      "stars": 22472,
+      "stars": 22474,
       "forks": 1863,
       "pushed_at": "2026-12-19T05:15:59Z",
-      "updated_at": "2026-12-19T06:47:15Z",
+      "updated_at": "2026-12-19T06:53:02Z",
       "license": "Apache-2.0",
-      "delta_stars": 0,
+      "delta_stars": 2,
       "weekly_stars": 4978
     },
     {
@@ -321,7 +321,7 @@
       "pushed_at": "2026-12-19T06:30:27Z",
       "updated_at": "2026-12-19T06:50:28Z",
       "license": "Apache-2.0",
-      "delta_stars": 1,
+      "delta_stars": 0,
       "weekly_stars": 0
     },
     {
@@ -389,7 +389,7 @@
       "pushed_at": "2026-12-18T21:57:18Z",
       "updated_at": "2026-12-19T06:50:39Z",
       "license": "MIT",
-      "delta_stars": 1,
+      "delta_stars": 0,
       "weekly_stars": 0
     },
     {
@@ -420,7 +420,7 @@
       "language": "TypeScript",
       "stars": 15652,
       "forks": 1531,
-      "pushed_at": "2026-12-19T06:39:35Z",
+      "pushed_at": "2026-12-19T06:52:56Z",
       "updated_at": "2026-12-19T06:47:10Z",
       "license": "Apache-2.0",
       "delta_stars": 0,
@@ -452,12 +452,12 @@
       "name": "skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
-      "stars": 352293,
+      "stars": 352295,
       "forks": 29876,
       "pushed_at": "2026-12-18T14:01:40Z",
-      "updated_at": "2026-12-19T06:50:25Z",
+      "updated_at": "2026-12-19T06:53:08Z",
       "license": "MIT",
-      "delta_stars": 1,
+      "delta_stars": 2,
       "weekly_stars": 0
     },
     {
@@ -474,7 +474,7 @@
       "pushed_at": "2026-12-19T03:25:02Z",
       "updated_at": "2026-12-19T06:50:29Z",
       "license": "NOASSERTION",
-      "delta_stars": 2,
+      "delta_stars": 0,
       "weekly_stars": 6346
     }
   ],
