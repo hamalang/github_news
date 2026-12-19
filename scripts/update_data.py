@@ -1,11 +1,16 @@
 #!/usr/bin/env python3
-import datetime as dt, json, os, re, sys, urllib.error, urllib.request
+import datetime as dt, email.utils, html as html_lib, json, os, re, sys, urllib.error, urllib.request
+import xml.etree.ElementTree as ET
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
 DATA = ROOT / 'data'
 REPORTS = DATA / 'reports'
 UA = 'github-news-radar/1.0'
+NEWS_FEEDS = (
+    ('GitHub Blog', 'https://github.blog/feed/'),
+    ('GitHub Changelog', 'https://github.blog/changelog/feed/'),
+)
 
 def api(url, token=None):
     headers = {'Accept': 'application/vnd.github+json', 'User-Agent': UA}
@@ -32,6 +37,54 @@ def trending(html):
         lang = re.search(r'itemprop="programmingLanguage">([^<]+)', article)
         items.append({'repo':match.group(1).strip(),'stars_this_week':int((stars.group(1) if stars else '0').replace(',','')),'language':lang.group(1).strip() if lang else ''})
     return items
+
+def clean_markup(value, limit=240):
+    value = html_lib.unescape(value or '')
+    value = re.sub(r'<[^>]+>', ' ', value)
+    value = re.sub(r'\s+', ' ', value).strip()
+    if len(value) > limit:
+        return value[:limit - 1].rstrip() + '…'
+    return value
+
+def parse_feed_date(value):
+    if not value:
+        return ''
+    try:
+        parsed = email.utils.parsedate_to_datetime(value)
+        if parsed.tzinfo is None:
+            parsed = parsed.replace(tzinfo=dt.timezone.utc)
+        return parsed.astimezone(dt.timezone.utc).replace(microsecond=0).isoformat().replace('+00:00', 'Z')
+    except (TypeError, ValueError, OverflowError):
+        return ''
+
+def news_items(previous=None):
+    items = []
+    for source, feed_url in NEWS_FEEDS:
+        payload = text(feed_url)
+        if not payload:
+            continue
+        try:
+            root = ET.fromstring(payload)
+        except ET.ParseError as exc:
+            print('warning: unable to parse news feed', feed_url, exc, file=sys.stderr)
+            continue
+        for item in root.findall('./channel/item'):
+            title = clean_markup(item.findtext('title'), 180)
+            link = (item.findtext('link') or '').strip()
+            published_at = parse_feed_date(item.findtext('pubDate'))
+            if not title or not link or not published_at:
+                continue
+            items.append({
+                'source': source,
+                'title': title,
+                'summary': clean_markup(item.findtext('description')),
+                'url': link,
+                'published_at': published_at,
+            })
+    items.sort(key=lambda item: item['published_at'], reverse=True)
+    if items:
+        return items[:8]
+    return (previous or [])[:8]
 
 def validate_deep_dives(projects):
     failures = []
@@ -82,8 +135,9 @@ def main():
         result.append(enriched)
     trends=trending(text('https://github.com/trending?since=weekly')); trendmap={x['repo']:x for x in trends}
     for project in result: project['weekly_stars']=trendmap.get(project['repo'],{}).get('stars_this_week',0)
+    news = news_items(previous.get('news', []))
     total=sum(p['stars'] for p in result); delta=sum(p['delta_stars'] for p in result); now=generated.isoformat().replace('+00:00','Z')
-    report={'generated_at':now,'sequence':int(previous.get('sequence',0))+1,'analysis':f'本次快照跟踪 {len(result)} 个项目；四个方向合计 {total:,} Stars。GitHub Trending 本周榜抓到 {len(trends)} 个公开条目，项目卡片同时显示累计 Stars、采集以来变化与近期推送信号。当前快照相对上次采集变化 {delta:+,} Stars。','categories':categories,'projects':result,'weekly_trending':trends,'source':{'api':'https://api.github.com','trending':'https://github.com/trending?since=weekly'}}
+    report={'generated_at':now,'sequence':int(previous.get('sequence',0))+1,'analysis':f'本次快照跟踪 {len(result)} 个项目；四个方向合计 {total:,} Stars。GitHub Trending 本周榜抓到 {len(trends)} 个公开条目，项目卡片同时显示累计 Stars、采集以来变化与近期推送信号。当前快照相对上次采集变化 {delta:+,} Stars。','categories':categories,'projects':result,'weekly_trending':trends,'news':news,'source':{'api':'https://api.github.com','trending':'https://github.com/trending?since=weekly','news':['https://github.blog/feed/','https://github.blog/changelog/feed/']}}
     DATA.mkdir(exist_ok=True); REPORTS.mkdir(exist_ok=True); latest=generated.strftime('%Y-%m-%dT%H-%M-%SZ.json'); (REPORTS/latest).write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8'); previous_path.write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     files=sorted(REPORTS.glob('*.json'),reverse=True)
     for old in files[168:]: old.unlink()

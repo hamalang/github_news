@@ -39,7 +39,7 @@
         <div class="hero-copy">
           <div class="eyebrow"><span>OPEN SOURCE SIGNALS</span><span class="eyebrow-line"></span><span id="report-date">正在读取最新报告</span></div>
           <h1>看见开源趋势<br><em>从项目开始</em></h1>
-          <p class="hero-intro">追踪 AI、智能代理、游戏制作与开发工具。每小时刷新 GitHub 数据，深读 20 个项目的使用方式、技术路线与适用场景。</p>
+          <p class="hero-intro">追踪 AI、智能代理、游戏制作与开发工具。每小时刷新 GitHub 数据和官方新闻，深读 20 个项目的使用方式、技术路线与适用场景。</p>
           <div class="hero-actions">
             <a class="button button-primary" href="#projects">浏览项目 <span>↓</span></a>
             <a class="button button-quiet" href="#summary">四方向汇总</a>
@@ -69,6 +69,11 @@
         <div class="insight-symbol" aria-hidden="true">✳</div>
         <div class="insight-body"><div class="section-kicker">RADAR NOTE <span id="report-sequence"></span></div><h2 id="insight-title">本期观察</h2><p id="insight-text" aria-live="polite">正在整理最新趋势信号…</p></div>
         <div class="insight-side"><span class="pulse"></span><span>PUBLIC DATA<br><b>AUTO REFRESH</b></span></div>
+      </section>
+
+      <section class="news-section" aria-labelledby="news-title">
+        <div class="section-heading"><div><div class="section-kicker">OFFICIAL OPEN SOURCE NEWS</div><h2 id="news-title">今日 GitHub 新闻</h2><p class="section-subtitle">优先显示今天的官方文章；没有新文章时显示最近更新。</p></div><span class="source-badge">GitHub Blog · Changelog</span></div>
+        <div class="news-list" id="news-list"><div class="loading-card">正在加载今日新闻…</div></div>
       </section>
 
       <section id="summary" class="method-panel summary-panel" aria-labelledby="summary-title">
@@ -104,7 +109,7 @@
 
       <section id="method" class="method-panel">
         <div><div class="section-kicker">HOW TO READ THE RADAR</div><h2>趋势数据的口径</h2></div>
-        <div class="method-copy"><p>GitHub Trending 的“本周 Stars”反映短期关注；仓库总 Stars 反映长期采用规模。页面同时显示上次采集以来的 Stars 变化。活跃度和关注度是不同信号，不将仓库总量误作增长速度。</p><p>项目清单是跨四个方向的观察样本，不是 GitHub 全站排名。数据来自公开 GitHub 仓库 API 与官方 Trending 页面。详细分析由项目 README、官方文档及仓库信息整理，并链接回原始来源。</p></div>
+        <div class="method-copy"><p>GitHub Trending 的“本周 Stars”反映短期关注；仓库总 Stars 反映长期采用规模。页面同时显示上次采集以来的 Stars 变化。活跃度和关注度是不同信号，不将仓库总量误作增长速度。</p><p>项目清单是跨四个方向的观察样本，不是 GitHub 全站排名。项目数据来自公开 GitHub 仓库 API，趋势来自官方 Trending 页面，新闻来自 GitHub Blog 与 Changelog。详细分析由项目 README、官方文档及仓库信息整理，并链接回原始来源。</p></div>
       </section>
 
       <footer class="footer"><a class="brand brand-footer" href="./"><span class="brand-mark" aria-hidden="true">◉</span><span>GITHUB <b>RADAR</b></span></a><span>Built around public open-source signals.</span><a href="https://github.com/hamalang/github_news" target="_blank" rel="noreferrer">Source on GitHub ↗</a></footer>

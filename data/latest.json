@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19T07:15:04Z",
-  "sequence": 52,
-  "analysis": "本次快照跟踪 20 个项目；四个方向合计 1,257,770 Stars。GitHub Trending 本周榜抓到 16 个公开条目，项目卡片同时显示累计 Stars、采集以来变化与近期推送信号。当前快照相对上次采集变化 +54 Stars。",
+  "generated_at": "2026-12-19T07:26:18Z",
+  "sequence": 53,
+  "analysis": "本次快照跟踪 20 个项目；四个方向合计 1,257,799 Stars。GitHub Trending 本周榜抓到 16 个公开条目，项目卡片同时显示累计 Stars、采集以来变化与近期推送信号。当前快照相对上次采集变化 +4 Stars。",
   "categories": [
     {
       "id": "ai",
@@ -151,7 +151,7 @@
       "pushed_at": "2026-12-19T04:37:43Z",
       "updated_at": "2026-12-19T07:00:21Z",
       "license": "MIT",
-      "delta_stars": 1,
+      "delta_stars": 0,
       "weekly_stars": 0
     },
     {
@@ -214,12 +214,12 @@
       "name": "hindsight",
       "description": "Hindsight: Agent Memory That Learns",
       "language": "Python",
-      "stars": 74890,
-      "forks": 9249,
+      "stars": 74891,
+      "forks": 9250,
       "pushed_at": "2026-12-19T00:54:58Z",
-      "updated_at": "2026-12-19T07:14:33Z",
+      "updated_at": "2026-12-19T07:15:39Z",
       "license": "MIT",
-      "delta_stars": 7,
+      "delta_stars": 0,
       "weekly_stars": 0
     },
     {
@@ -231,12 +231,12 @@
       "name": "hermes-agent",
       "description": "The agent that grows with you",
       "language": "Python",
-      "stars": 274352,
+      "stars": 274351,
       "forks": 62689,
-      "pushed_at": "2026-12-19T07:14:41Z",
-      "updated_at": "2026-12-19T07:04:57Z",
+      "pushed_at": "2026-12-19T07:22:54Z",
+      "updated_at": "2026-12-19T07:23:46Z",
       "license": "NOASSERTION",
-      "delta_stars": 3,
+      "delta_stars": 0,
       "weekly_stars": 3924
     },
     {
@@ -250,7 +250,7 @@
       "language": "TypeScript",
       "stars": 11320,
       "forks": 1565,
-      "pushed_at": "2026-12-19T07:13:55Z",
+      "pushed_at": "2026-12-19T07:21:10Z",
       "updated_at": "2026-12-19T06:45:19Z",
       "license": "Apache-2.0",
       "delta_stars": 0,
@@ -265,12 +265,12 @@
       "name": "Mika",
       "description": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
       "language": "Kotlin",
-      "stars": 11731,
+      "stars": 11736,
       "forks": 2619,
       "pushed_at": "2026-12-18T15:18:32Z",
-      "updated_at": "2026-12-19T07:06:51Z",
+      "updated_at": "2026-12-19T07:24:07Z",
       "license": "Apache-2.0",
-      "delta_stars": 4,
+      "delta_stars": 0,
       "weekly_stars": 0
     },
     {
@@ -299,12 +299,12 @@
       "name": "magnitude",
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
-      "stars": 22481,
+      "stars": 22490,
       "forks": 1865,
       "pushed_at": "2026-12-19T05:15:59Z",
-      "updated_at": "2026-12-19T07:10:24Z",
+      "updated_at": "2026-12-19T07:26:14Z",
       "license": "Apache-2.0",
-      "delta_stars": 7,
+      "delta_stars": 1,
       "weekly_stars": 4978
     },
     {
@@ -333,12 +333,12 @@
       "name": "Game-Anything",
       "description": "Game-Anything: Play Games. Learn Anything",
       "language": "JavaScript",
-      "stars": 8422,
+      "stars": 8424,
       "forks": 811,
       "pushed_at": "2026-12-18T16:19:26Z",
-      "updated_at": "2026-12-19T07:05:21Z",
+      "updated_at": "2026-12-19T07:25:03Z",
       "license": "MIT",
-      "delta_stars": 1,
+      "delta_stars": 0,
       "weekly_stars": 0
     },
     {
@@ -384,12 +384,12 @@
       "name": "godot",
       "description": "Godot Engine – Multi-platform 2D and 3D game engine",
       "language": "C++",
-      "stars": 122459,
+      "stars": 122460,
       "forks": 28026,
       "pushed_at": "2026-12-18T21:57:18Z",
-      "updated_at": "2026-12-19T07:02:55Z",
+      "updated_at": "2026-12-19T07:21:12Z",
       "license": "MIT",
-      "delta_stars": 3,
+      "delta_stars": 0,
       "weekly_stars": 0
     },
     {
@@ -406,7 +406,7 @@
       "pushed_at": "2026-12-19T04:54:34Z",
       "updated_at": "2026-12-19T07:01:13Z",
       "license": "MIT",
-      "delta_stars": 1,
+      "delta_stars": 0,
       "weekly_stars": 0
     },
     {
@@ -420,10 +420,10 @@
       "language": "TypeScript",
       "stars": 15653,
       "forks": 1531,
-      "pushed_at": "2026-12-19T07:14:48Z",
+      "pushed_at": "2026-12-19T07:23:45Z",
       "updated_at": "2026-12-19T06:55:35Z",
       "license": "Apache-2.0",
-      "delta_stars": 1,
+      "delta_stars": 0,
       "weekly_stars": 0
     },
     {
@@ -452,12 +452,12 @@
       "name": "skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
-      "stars": 352314,
-      "forks": 29877,
+      "stars": 352323,
+      "forks": 29880,
       "pushed_at": "2026-12-18T14:01:40Z",
-      "updated_at": "2026-12-19T07:14:57Z",
+      "updated_at": "2026-12-19T07:26:06Z",
       "license": "MIT",
-      "delta_stars": 19,
+      "delta_stars": 3,
       "weekly_stars": 0
     },
     {
@@ -469,12 +469,12 @@
       "name": "context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
-      "stars": 42620,
+      "stars": 42623,
       "forks": 2809,
       "pushed_at": "2026-12-19T07:09:46Z",
-      "updated_at": "2026-12-19T07:14:35Z",
+      "updated_at": "2026-12-19T07:19:02Z",
       "license": "NOASSERTION",
-      "delta_stars": 7,
+      "delta_stars": 0,
       "weekly_stars": 6346
     }
   ],
@@ -560,8 +560,70 @@
       "language": "TypeScript"
     }
   ],
+  "news": [
+    {
+      "source": "GitHub Changelog",
+      "title": "GitHub Copilot models deprecated on December 18, 2026",
+      "summary": "As of today, December 18, 2026, we have deprecated the following models across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions). The post GitHub Copilot models deprecated on D…",
+      "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
+      "published_at": "2026-12-18T19:18:01Z"
+    },
+    {
+      "source": "GitHub Changelog",
+      "title": "GitHub Apps now trust Actions workflows as credentials",
+      "summary": "As part of our continued efforts to strengthen GitHub Actions security, GitHub Apps introduced workload federation support for GitHub Actions workflows, now in public preview. A trusted workflow can… The post GitHub Apps now trust Actions…",
+      "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
+      "published_at": "2026-12-18T19:13:01Z"
+    },
+    {
+      "source": "GitHub Changelog",
+      "title": "Gemini Helium in GitHub Copilot",
+      "summary": "Google's Gemini Helium is now generally available in GitHub Copilot. Its intended use includes agentic coding, working through a task using a sequence of tool calls. Try it for tool-assisted, multist… The post Gemini Helium in GitHub Copil…",
+      "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/",
+      "published_at": "2026-12-18T18:58:43Z"
+    },
+    {
+      "source": "GitHub Blog",
+      "title": "Adding custom CodeQL queries to Code Scanning",
+      "summary": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog .",
+      "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
+      "published_at": "2026-12-18T16:00:00Z"
+    },
+    {
+      "source": "GitHub Changelog",
+      "title": "AI Scan adds alerts for weak and classical cryptography",
+      "summary": "You can now use AI Scan for repositories in GitHub code scanning to spot weak cryptography and prepare for a move to post-quantum cryptography (PQC). The post AI Scan adds alerts for weak and classical cryptography appeared first on The Gi…",
+      "url": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/",
+      "published_at": "2026-12-18T13:37:18Z"
+    },
+    {
+      "source": "GitHub Changelog",
+      "title": "Separate policy for Copilot in GitHub Mobile",
+      "summary": "You can now control whether your teams can use GitHub Copilot in GitHub Mobile from an enterprise setting. The policy is generally available. The post Separate policy for Copilot in GitHub Mobile appeared first on The GitHub Blog .",
+      "url": "https://blog.github.com/changelog/2026-12-18-standalone-policy-for-copilot-in-github-mobile-ga/",
+      "published_at": "2026-12-18T13:32:36Z"
+    },
+    {
+      "source": "GitHub Changelog",
+      "title": "Corrected VS Code agent counts in Copilot usage metrics",
+      "summary": "We fixed a bug in Copilot usage metrics that counted Copilot agent activity in Visual Studio Code twice. Your developers' actual Copilot usage hasn't changed. Only how it's counted has. The post Corrected VS Code agent counts in Copilot us…",
+      "url": "https://blog.github.com/changelog/2026-12-17-corrected-vs-code-agent-counts-in-copilot-usage-metrics/",
+      "published_at": "2026-12-18T00:58:37Z"
+    },
+    {
+      "source": "GitHub Changelog",
+      "title": "GitHub Copilot app versions now available in the usage metrics API",
+      "summary": "You can now see the latest Copilot app version recorded for each user in per-user Copilot usage metrics reports. The post GitHub Copilot app versions now available in the usage metrics API appeared first on The GitHub Blog .",
+      "url": "https://blog.github.com/changelog/2026-12-17-copilot-app-versions-now-available-in-the-usage-metrics-api-ga/",
+      "published_at": "2026-12-18T00:46:43Z"
+    }
+  ],
   "source": {
     "api": "https://api.github.com",
-    "trending": "https://github.com/trending?since=weekly"
+    "trending": "https://github.com/trending?since=weekly",
+    "news": [
+      "https://github.blog/feed/",
+      "https://github.blog/changelog/feed/"
+    ]
   }
 }
