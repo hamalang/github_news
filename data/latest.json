@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19T07:41:49Z",
-  "sequence": 56,
-  "analysis": "本次快照跟踪 20 个项目；四个方向合计 1,257,852 Stars。GitHub Trending 本周榜抓到 16 个公开条目，项目卡片同时显示累计 Stars、采集以来变化与近期推送信号。当前快照相对上次采集变化 +40 Stars。",
+  "generated_at": "2026-12-19T07:49:01Z",
+  "sequence": 57,
+  "analysis": "观察清单中有 3 个项目进入 GitHub Trending 本周榜，覆盖 2 个方向；mksglu/context-mode 以周增 6,346 Stars 领跑。抓取到 16 个公开榜单条目；榜单周增最高的是 stablyai/orca（19,242 Stars）。GitHub 官方新闻源今天（UTC）暂无新文章；最新收录日期为 2026-12-18。20 个观察项目累计 1,257,863 Stars，较上一份快照变化 +11。",
   "categories": [
     {
       "id": "ai",
@@ -168,7 +168,7 @@
       "pushed_at": "2026-12-18T23:52:36Z",
       "updated_at": "2026-12-19T07:33:04Z",
       "license": "MIT",
-      "delta_stars": 1,
+      "delta_stars": 0,
       "weekly_stars": 0
     },
     {
@@ -214,12 +214,12 @@
       "name": "hindsight",
       "description": "Hindsight: Agent Memory That Learns",
       "language": "Python",
-      "stars": 74897,
-      "forks": 9250,
+      "stars": 74899,
+      "forks": 9251,
       "pushed_at": "2026-12-19T00:54:58Z",
-      "updated_at": "2026-12-19T07:41:45Z",
+      "updated_at": "2026-12-19T07:48:57Z",
       "license": "MIT",
-      "delta_stars": 4,
+      "delta_stars": 2,
       "weekly_stars": 0
     },
     {
@@ -233,10 +233,10 @@
       "language": "Python",
       "stars": 274356,
       "forks": 62690,
-      "pushed_at": "2026-12-19T07:40:54Z",
-      "updated_at": "2026-12-19T07:41:09Z",
+      "pushed_at": "2026-12-19T07:48:58Z",
+      "updated_at": "2026-12-19T07:47:05Z",
       "license": "NOASSERTION",
-      "delta_stars": 7,
+      "delta_stars": 0,
       "weekly_stars": 3924
     },
     {
@@ -253,7 +253,7 @@
       "pushed_at": "2026-12-19T07:39:29Z",
       "updated_at": "2026-12-19T07:33:17Z",
       "license": "Apache-2.0",
-      "delta_stars": 1,
+      "delta_stars": 0,
       "weekly_stars": 0
     },
     {
@@ -266,11 +266,11 @@
       "description": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
       "language": "Kotlin",
       "stars": 11738,
-      "forks": 2620,
+      "forks": 2619,
       "pushed_at": "2026-12-18T15:18:32Z",
       "updated_at": "2026-12-19T07:38:55Z",
       "license": "Apache-2.0",
-      "delta_stars": 1,
+      "delta_stars": 0,
       "weekly_stars": 0
     },
     {
@@ -284,10 +284,10 @@
       "language": "TypeScript",
       "stars": 95858,
       "forks": 12892,
-      "pushed_at": "2026-12-19T06:50:00Z",
+      "pushed_at": "2026-12-19T07:45:35Z",
       "updated_at": "2026-12-19T07:41:03Z",
       "license": "MIT",
-      "delta_stars": 1,
+      "delta_stars": 0,
       "weekly_stars": 0
     },
     {
@@ -299,12 +299,12 @@
       "name": "magnitude",
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
-      "stars": 22496,
+      "stars": 22498,
       "forks": 1865,
       "pushed_at": "2026-12-19T07:37:11Z",
-      "updated_at": "2026-12-19T07:39:44Z",
+      "updated_at": "2026-12-19T07:48:43Z",
       "license": "Apache-2.0",
-      "delta_stars": 5,
+      "delta_stars": 2,
       "weekly_stars": 4978
     },
     {
@@ -338,7 +338,7 @@
       "pushed_at": "2026-12-18T16:19:26Z",
       "updated_at": "2026-12-19T07:41:48Z",
       "license": "MIT",
-      "delta_stars": 5,
+      "delta_stars": 0,
       "weekly_stars": 0
     },
     {
@@ -387,7 +387,7 @@
       "stars": 122460,
       "forks": 28026,
       "pushed_at": "2026-12-18T21:57:18Z",
-      "updated_at": "2026-12-19T07:21:12Z",
+      "updated_at": "2026-12-19T07:43:05Z",
       "license": "MIT",
       "delta_stars": 0,
       "weekly_stars": 0
@@ -418,10 +418,10 @@
       "name": "openidea",
       "description": "The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
       "language": "TypeScript",
-      "stars": 15655,
+      "stars": 15656,
       "forks": 1532,
       "pushed_at": "2026-12-19T07:40:58Z",
-      "updated_at": "2026-12-19T07:40:57Z",
+      "updated_at": "2026-12-19T07:46:00Z",
       "license": "Apache-2.0",
       "delta_stars": 1,
       "weekly_stars": 0
@@ -452,12 +452,12 @@
       "name": "skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
-      "stars": 352338,
+      "stars": 352343,
       "forks": 29882,
       "pushed_at": "2026-12-18T14:01:40Z",
-      "updated_at": "2026-12-19T07:41:26Z",
+      "updated_at": "2026-12-19T07:47:19Z",
       "license": "MIT",
-      "delta_stars": 9,
+      "delta_stars": 5,
       "weekly_stars": 0
     },
     {
@@ -469,12 +469,12 @@
       "name": "context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
-      "stars": 42629,
+      "stars": 42630,
       "forks": 2809,
       "pushed_at": "2026-12-19T07:09:46Z",
-      "updated_at": "2026-12-19T07:41:14Z",
+      "updated_at": "2026-12-19T07:48:53Z",
       "license": "NOASSERTION",
-      "delta_stars": 5,
+      "delta_stars": 1,
       "weekly_stars": 6346
     }
   ],

@@ -20,7 +20,7 @@
 
 ## 自动更新和部署
 
-GitHub Actions 在每小时第 23 分钟读取 20 个仓库的公开元数据、GitHub 官方本周 Trending 页面，以及 GitHub Blog 和 Changelog 的 RSS 新闻，生成新报告并保存逐小时快照。历史数据保留最近 168 份报告。首页按 UTC 日期优先显示当天新闻；若当天没有新文章，则显示最近文章并注明回退状态。推送网站代码或报告更新后，工作流也会刷新数据并部署 GitHub Pages。
+GitHub Actions 在每小时第 23 分钟读取 20 个仓库的公开元数据、GitHub 官方本周 Trending 页面，以及 GitHub Blog 和 Changelog 的 RSS 新闻，生成新报告并保存逐小时快照。每份报告会用本次榜单匹配、观察清单中周增 Stars 最高的项目和新闻日期生成趋势摘要。历史数据保留最近 168 份报告。首页按 UTC 日期优先显示当天新闻；若当天没有新文章，则显示最近文章并注明回退状态。推送网站代码或报告更新后，工作流也会刷新数据并部署 GitHub Pages。
 
 工作流使用公开 GitHub API，不依赖模型服务密钥。第一次启用 Pages 时，将仓库 Pages 的构建来源设为 GitHub Actions，再运行 Hourly report 工作流。工作流需要 contents: write、pages: write 与 id-token: write 权限。若仓库尚未启用 Pages，先在仓库 Settings → Pages 将 Source 设为 GitHub Actions；之后可用 gh workflow run 执行首次部署。
 

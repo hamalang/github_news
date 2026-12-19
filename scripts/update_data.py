@@ -86,6 +86,47 @@ def news_items(previous=None):
         return items[:8]
     return (previous or [])[:8]
 
+def build_analysis(projects, trends, news, generated, total_stars, stars_delta):
+    tracked_momentum = sorted(
+        (project for project in projects if project.get('weekly_stars', 0) > 0),
+        key=lambda project: project['weekly_stars'],
+        reverse=True,
+    )
+    if tracked_momentum:
+        coverage = len({project['category_id'] for project in tracked_momentum})
+        leader = tracked_momentum[0]
+        momentum_text = (
+            f"观察清单中有 {len(tracked_momentum)} 个项目进入 GitHub Trending 本周榜，"
+            f"覆盖 {coverage} 个方向；{leader['repo']} 以周增 {leader['weekly_stars']:,} Stars 领跑。"
+        )
+    else:
+        momentum_text = '本期观察清单中没有项目进入 GitHub Trending 本周榜。'
+
+    if trends:
+        board_leader = max(trends, key=lambda item: item['stars_this_week'])
+        trending_text = (
+            f"抓取到 {len(trends)} 个公开榜单条目；榜单周增最高的是 {board_leader['repo']}"
+            f"（{board_leader['stars_this_week']:,} Stars）。"
+        )
+    else:
+        trending_text = '本次无法读取 GitHub Trending 榜单。'
+
+    today = generated.date().isoformat()
+    today_news = [item for item in news if item.get('published_at', '')[:10] == today]
+    if today_news:
+        news_text = f"GitHub Blog 与 Changelog 今天（UTC）发布 {len(today_news)} 条新闻。"
+    elif news:
+        newest_news_date = max(item.get('published_at', '')[:10] for item in news)
+        news_text = f"GitHub 官方新闻源今天（UTC）暂无新文章；最新收录日期为 {newest_news_date}。"
+    else:
+        news_text = '当前没有可读取的 GitHub 官方新闻。'
+
+    totals_text = (
+        f"{len(projects)} 个观察项目累计 {total_stars:,} Stars，"
+        f"较上一份快照变化 {stars_delta:+,}。"
+    )
+    return ''.join((momentum_text, trending_text, news_text, totals_text))
+
 def validate_deep_dives(projects):
     failures = []
     source_headings = ('## 官方来源', '## 官方资料', '## 资料来源', '## 来源', '## 官方证据')
@@ -137,7 +178,8 @@ def main():
     for project in result: project['weekly_stars']=trendmap.get(project['repo'],{}).get('stars_this_week',0)
     news = news_items(previous.get('news', []))
     total=sum(p['stars'] for p in result); delta=sum(p['delta_stars'] for p in result); now=generated.isoformat().replace('+00:00','Z')
-    report={'generated_at':now,'sequence':int(previous.get('sequence',0))+1,'analysis':f'本次快照跟踪 {len(result)} 个项目；四个方向合计 {total:,} Stars。GitHub Trending 本周榜抓到 {len(trends)} 个公开条目，项目卡片同时显示累计 Stars、采集以来变化与近期推送信号。当前快照相对上次采集变化 {delta:+,} Stars。','categories':categories,'projects':result,'weekly_trending':trends,'news':news,'source':{'api':'https://api.github.com','trending':'https://github.com/trending?since=weekly','news':['https://github.blog/feed/','https://github.blog/changelog/feed/']}}
+    analysis = build_analysis(result, trends, news, generated, total, delta)
+    report={'generated_at':now,'sequence':int(previous.get('sequence',0))+1,'analysis':analysis,'categories':categories,'projects':result,'weekly_trending':trends,'news':news,'source':{'api':'https://api.github.com','trending':'https://github.com/trending?since=weekly','news':['https://github.blog/feed/','https://github.blog/changelog/feed/']}}
     DATA.mkdir(exist_ok=True); REPORTS.mkdir(exist_ok=True); latest=generated.strftime('%Y-%m-%dT%H-%M-%SZ.json'); (REPORTS/latest).write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8'); previous_path.write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     files=sorted(REPORTS.glob('*.json'),reverse=True)
     for old in files[168:]: old.unlink()
