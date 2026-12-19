@@ -107,6 +107,8 @@ def select_news_items(items, limit=8):
     selected = []
     selected_urls = set()
     for item in ordered:
+        if item.get('url') in selected_urls:
+            continue
         if item.get('source') in {entry.get('source') for entry in selected}:
             continue
         selected.append(item)

@@ -205,6 +205,23 @@ class ReportArchiveTests(unittest.TestCase):
         self.assertEqual(selected[0]['published_at'], '2026-12-19T08:08:00Z')
         self.assertEqual(selected[-1]['source'], 'GitHub Blog')
 
+    def test_news_selection_deduplicates_articles_across_sources(self):
+        items = [
+            {'source': 'GitHub Changelog', 'url': 'https://example.invalid/shared', 'published_at': '2026-12-19T09:00:00Z'},
+            {'source': 'GitHub Blog', 'url': 'https://example.invalid/shared', 'published_at': '2026-12-19T08:00:00Z'},
+            {'source': 'GitHub Blog', 'url': 'https://example.invalid/blog', 'published_at': '2026-12-19T07:00:00Z'},
+            {'source': 'GitHub Changelog', 'url': 'https://example.invalid/change', 'published_at': '2026-12-19T06:00:00Z'},
+        ]
+
+        selected = select_news_items(items)
+
+        self.assertEqual([item['url'] for item in selected], [
+            'https://example.invalid/shared',
+            'https://example.invalid/blog',
+            'https://example.invalid/change',
+        ])
+        self.assertEqual(len({item['url'] for item in selected}), len(selected))
+
 
 if __name__ == '__main__':
     unittest.main()
