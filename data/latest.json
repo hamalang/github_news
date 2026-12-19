@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-19T07:59:36Z",
-  "sequence": 59,
-  "analysis": "观察清单中有 3 个项目进入 GitHub Trending 本周榜，覆盖 2 个方向；mksglu/context-mode 以周增 6,346 Stars 领跑。抓取到 16 个公开榜单条目；榜单周增最高的是 stablyai/orca（19,242 Stars）。GitHub 官方新闻源今天（UTC）暂无新文章；最新收录日期为 2026-12-18。20 个观察项目累计 1,257,907 Stars，较上一份快照变化 +32。",
+  "generated_at": "2026-12-19T08:02:42Z",
+  "sequence": 60,
+  "analysis": "观察清单中有 3 个项目进入 GitHub Trending 本周榜，覆盖 2 个方向；mksglu/context-mode 以周增 6,346 Stars 领跑。抓取到 16 个公开榜单条目；榜单周增最高的是 stablyai/orca（19,242 Stars）。GitHub 官方新闻源今天（UTC）暂无新文章；最新收录日期为 2026-12-18。20 个观察项目累计 1,257,914 Stars，较上一份快照变化 +7。",
   "categories": [
     {
       "id": "ai",
@@ -151,7 +151,7 @@
       "pushed_at": "2026-12-19T04:37:43Z",
       "updated_at": "2026-12-19T07:56:28Z",
       "license": "MIT",
-      "delta_stars": 1,
+      "delta_stars": 0,
       "weekly_stars": 0
     },
     {
@@ -214,12 +214,12 @@
       "name": "hindsight",
       "description": "Hindsight: Agent Memory That Learns",
       "language": "Python",
-      "stars": 74900,
+      "stars": 74901,
       "forks": 9251,
       "pushed_at": "2026-12-19T00:54:58Z",
-      "updated_at": "2026-12-19T07:50:54Z",
+      "updated_at": "2026-12-19T08:02:04Z",
       "license": "MIT",
-      "delta_stars": 0,
+      "delta_stars": 1,
       "weekly_stars": 0
     },
     {
@@ -236,7 +236,7 @@
       "pushed_at": "2026-12-19T07:57:42Z",
       "updated_at": "2026-12-19T07:57:46Z",
       "license": "NOASSERTION",
-      "delta_stars": 2,
+      "delta_stars": 0,
       "weekly_stars": 3924
     },
     {
@@ -287,7 +287,7 @@
       "pushed_at": "2026-12-19T07:45:35Z",
       "updated_at": "2026-12-19T07:59:06Z",
       "license": "MIT",
-      "delta_stars": 1,
+      "delta_stars": 0,
       "weekly_stars": 0
     },
     {
@@ -299,12 +299,12 @@
       "name": "magnitude",
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
-      "stars": 22506,
+      "stars": 22508,
       "forks": 1865,
       "pushed_at": "2026-12-19T07:37:11Z",
-      "updated_at": "2026-12-19T07:59:38Z",
+      "updated_at": "2026-12-19T08:02:03Z",
       "license": "Apache-2.0",
-      "delta_stars": 6,
+      "delta_stars": 2,
       "weekly_stars": 4978
     },
     {
@@ -321,7 +321,7 @@
       "pushed_at": "2026-12-19T07:58:39Z",
       "updated_at": "2026-12-19T07:52:43Z",
       "license": "Apache-2.0",
-      "delta_stars": 1,
+      "delta_stars": 0,
       "weekly_stars": 0
     },
     {
@@ -338,7 +338,7 @@
       "pushed_at": "2026-12-18T16:19:26Z",
       "updated_at": "2026-12-19T07:59:11Z",
       "license": "MIT",
-      "delta_stars": 2,
+      "delta_stars": 0,
       "weekly_stars": 0
     },
     {
@@ -423,7 +423,7 @@
       "pushed_at": "2026-12-19T07:53:08Z",
       "updated_at": "2026-12-19T07:58:31Z",
       "license": "Apache-2.0",
-      "delta_stars": 2,
+      "delta_stars": 0,
       "weekly_stars": 0
     },
     {
@@ -452,12 +452,12 @@
       "name": "skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
-      "stars": 352359,
+      "stars": 352363,
       "forks": 29882,
       "pushed_at": "2026-12-18T14:01:40Z",
-      "updated_at": "2026-12-19T07:59:22Z",
+      "updated_at": "2026-12-19T08:02:22Z",
       "license": "MIT",
-      "delta_stars": 11,
+      "delta_stars": 4,
       "weekly_stars": 0
     },
     {
@@ -474,7 +474,7 @@
       "pushed_at": "2026-12-19T07:09:46Z",
       "updated_at": "2026-12-19T07:59:41Z",
       "license": "NOASSERTION",
-      "delta_stars": 6,
+      "delta_stars": 0,
       "weekly_stars": 6346
     }
   ],
