@@ -37,6 +37,7 @@ def validate_deep_dives(projects):
     failures = []
     source_headings = ('## 官方来源', '## 官方资料', '## 资料来源', '## 来源', '## 官方证据')
     usage_signals = ('## 使用方式', '## 主要使用方式', '## 实际使用方式', '## 快速开始', '## 安装与', '## 快速上手', '## 使用方式与快速开始', '## 安装和开始使用', '## 安装前提', '## 安装')
+    image_pattern = re.compile(r'!\[([^]]+)\]\(([^)\s]+)(?:\s+["\'][^)]*["\'])?\)')
     for project in projects:
         path = ROOT / 'content' / 'deep-dives' / project['deep_dive']
         if not path.is_file():
@@ -49,6 +50,20 @@ def validate_deep_dives(projects):
             failures.append(f"{project['repo']}: generic fallback report must be replaced with researched analysis")
         if not any(signal in content for signal in usage_signals):
             failures.append(f"{project['repo']}: missing concrete usage or installation section")
+        images = image_pattern.findall(content)
+        if not images:
+            failures.append(f"{project['repo']}: missing article image")
+        for alt, image in images:
+            if not alt.strip():
+                failures.append(f"{project['repo']}: article image is missing alt text")
+            image_path = (ROOT / image.lstrip('/')).resolve()
+            try:
+                image_path.relative_to(ROOT)
+            except ValueError:
+                failures.append(f"{project['repo']}: article image path escapes the repository: {image}")
+            else:
+                if not image_path.is_file():
+                    failures.append(f"{project['repo']}: article image file does not exist: {image}")
         source_section = next((content.split(heading, 1)[1] for heading in source_headings if heading in content), '')
         if not source_section or source_section.count('http') < 2:
             failures.append(f"{project['repo']}: missing at least two official source links")
