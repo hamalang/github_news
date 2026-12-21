@@ -198,12 +198,12 @@ class ReportArchiveTests(unittest.TestCase):
         self.assertEqual(items[0]['source'], 'OpenAI')
         self.assertEqual(items[0]['image'], NEWS_IMAGES['https://openai.com/index/voyager'])
 
-    def test_daily_research_has_six_source_linked_stories_and_local_art(self):
+    def test_daily_research_has_source_linked_stories_and_local_art(self):
         root = Path(__file__).resolve().parents[1]
         payload = json.loads((root / 'data' / 'daily-research-2026-12-21.json').read_text(encoding='utf-8'))
         stories = payload['stories']
         self.assertEqual(payload['date'], '2026-12-21')
-        self.assertEqual(len(stories), 6)
+        self.assertEqual(len(stories), 7)
         self.assertEqual({story['source'] for story in stories}, {'GitHub Blog', 'GitHub Changelog', 'OpenAI · Science', 'OpenAI'})
         for story in stories:
             self.assertTrue(story['url'].startswith(('https://blog.github.com/', 'https://openai.com/')))

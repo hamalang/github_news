@@ -13,6 +13,7 @@ NEWS_FEEDS = (
     ('OpenAI', 'https://openai.com/news/rss.xml'),
 )
 NEWS_IMAGES = {
+    'https://blog.github.com/open-source/git/highlights-from-git-2-98/': 'assets/article-images/news-git-298.svg',
     'https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/': 'assets/article-images/news-copilot-skills.svg',
     'https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/': 'assets/article-images/news-gpt-ada-preview.svg',
     'https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion/': 'assets/article-images/news-sarif-webhook.svg',

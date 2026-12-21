@@ -3,6 +3,17 @@
   "timezone": "UTC",
   "stories": [
     {
+      "title": "Git 2.98 优化大型仓库推送，并为 Git 3.0 迁移预热",
+      "source": "GitHub Blog",
+      "published_at": "2026-12-21T17:30:16Z",
+      "url": "https://blog.github.com/open-source/git/highlights-from-git-2-98/",
+      "image": "assets/article-images/news-git-298.svg",
+      "availability": "Git 2.98 · Git 3.0 迁移信号",
+      "finding": "可选的增量连通性检查减少大型树的重复遍历；共享对象库的读取、浅层抓取与推送检查也有针对性优化。",
+      "analysis": "价值集中在大型仓库和复用对象库的 CI；优化默认关闭且公开基准来自特定负载。Git 3.0 的默认值变化值得提前兼容性测试。",
+      "document": "git-298.md"
+    },
+    {
       "title": "GitHub 员工把 Copilot Skills 用在日常工程任务",
       "source": "GitHub Blog",
       "published_at": "2026-12-21T16:00:00Z",
