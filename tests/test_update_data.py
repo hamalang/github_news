@@ -7,7 +7,7 @@ import unittest
 from unittest.mock import patch
 from pathlib import Path
 
-from scripts.update_data import FEED_USER_AGENTS, NEWS_FEEDS, NEWS_IMAGES, article_image_manifest, news_items, prune_report_archive, select_news_items
+from scripts.update_data import DEFAULT_NEWS_IMAGE, FEED_USER_AGENTS, NEWS_FEEDS, NEWS_IMAGES, OPENAI_PUBLICATION_INDEX, article_image_manifest, news_items, prune_report_archive, select_news_items
 
 
 class ReportArchiveTests(unittest.TestCase):
@@ -125,7 +125,7 @@ class ReportArchiveTests(unittest.TestCase):
                   </entry>
                 </feed>'''
 
-                with patch('scripts.update_data.text', side_effect=[atom, '', '', '']):
+                with patch('scripts.update_data.text', side_effect=[atom, '', '', '', '']):
                     items = news_items([])
 
                 self.assertEqual(len(items), 1)
@@ -151,7 +151,7 @@ class ReportArchiveTests(unittest.TestCase):
                   </entry>
                 </feed>'''
 
-                with patch('scripts.update_data.text', side_effect=[atom, '', '', '']):
+                with patch('scripts.update_data.text', side_effect=[atom, '', '', '', '']):
                     items = news_items([])
 
                 self.assertEqual(len(items), 1)
@@ -172,7 +172,7 @@ class ReportArchiveTests(unittest.TestCase):
           </item>
         </channel></rss>'''
 
-        with patch('scripts.update_data.text', side_effect=[rss, '', '', '']):
+        with patch('scripts.update_data.text', side_effect=[rss, '', '', '', '']):
             items = news_items([])
 
         self.assertEqual(len(items), 1)
@@ -191,7 +191,7 @@ class ReportArchiveTests(unittest.TestCase):
           </item>
         </channel></rss>"""
 
-        with patch('scripts.update_data.text', side_effect=['', '', openai_feed, '']):
+        with patch('scripts.update_data.text', side_effect=['', '', openai_feed, '', '']):
             items = news_items([])
 
         self.assertEqual(len(items), 1)
@@ -206,7 +206,7 @@ class ReportArchiveTests(unittest.TestCase):
             <description>Focused issue timeline and draft issue status.</description>
           </item></channel></rss>"""
 
-        with patch('scripts.update_data.text', side_effect=['', changelog_feed, '', '']):
+        with patch('scripts.update_data.text', side_effect=['', changelog_feed, '', '', '']):
             items = news_items([])
 
         self.assertEqual(items[0]['url'], url)
@@ -223,24 +223,63 @@ class ReportArchiveTests(unittest.TestCase):
             <description>New runtime simulate_pointer, Game view details, and build activate_profile.</description>
           </item></channel></rss>"""
 
-        with patch('scripts.update_data.text', side_effect=['', '', '', unity_feed]) as fetch:
+        with patch('scripts.update_data.text', side_effect=['', '', '', unity_feed, '']) as fetch:
             items = news_items([])
 
-        self.assertEqual(fetch.call_args_list[-1].args, (feed_url, FEED_USER_AGENTS['Unity Editor']))
+        self.assertEqual(fetch.call_args_list[3].args, (feed_url, FEED_USER_AGENTS['Unity Editor']))
+        self.assertEqual(fetch.call_args_list[-1].args, (OPENAI_PUBLICATION_INDEX,))
         self.assertEqual(items[0]['source'], 'Unity Editor')
         self.assertEqual(items[0]['url'], url)
         self.assertEqual(items[0]['image'], NEWS_IMAGES[url])
         self.assertTrue((Path(__file__).resolve().parents[1] / items[0]['image']).is_file())
+
+    def test_openai_publication_index_adds_dated_system_card_missing_from_rss(self):
+        url = 'https://deploymentsafety.openai.com/gpt-ada'
+        publication_index = '''<main><a href="https://deploymentsafety.openai.com/gpt-ada"
+          aria-label="Addendum to GPT-6.3 Astra System Card: GPT-Ada - Publication - Dec 21, 2026">
+          <div>Addendum to GPT-Ada</div><time datetime="2026-12-21">Dec 21, 2026</time></a></main>'''
+        openai_feed = '''<rss version="2.0"><channel><item>
+          <title>Introducing OpenAI Voyager</title><link>https://openai.com/index/voyager</link>
+          <pubDate>Mon, 21 Dec 2026 14:00:00 GMT</pubDate></item></channel></rss>'''
+
+        with patch('scripts.update_data.text', side_effect=['', '', openai_feed, '', publication_index]):
+            items = news_items([])
+
+        self.assertEqual(items[0]['url'], url)
+        self.assertEqual(items[0]['published_at'], '2026-12-21')
+        self.assertEqual(items[0]['source'], 'OpenAI')
+        self.assertEqual(items[0]['image'], NEWS_IMAGES[url])
+        self.assertEqual(items[0]['title'], 'Addendum to GPT-6.3 Astra System Card: GPT-Ada')
+
+    def test_date_only_news_sorts_before_timed_items_on_the_same_day(self):
+        selected = select_news_items([
+            {'source': 'OpenAI', 'url': 'https://openai.com/index/voyager', 'published_at': '2026-12-21T14:00:00Z'},
+            {'source': 'OpenAI', 'url': 'https://deploymentsafety.openai.com/gpt-ada', 'published_at': '2026-12-21'},
+        ])
+
+        self.assertEqual(selected[0]['url'], 'https://deploymentsafety.openai.com/gpt-ada')
+
+    def test_unmapped_official_news_gets_a_local_fallback_image(self):
+        rss = '''<rss version="2.0"><channel><item>
+          <title>New official release</title><link>https://github.blog/new-release</link>
+          <pubDate>Mon, 21 Dec 2026 19:00:00 GMT</pubDate>
+        </item></channel></rss>'''
+
+        with patch('scripts.update_data.text', side_effect=[rss, '', '', '', '']):
+            items = news_items([])
+
+        self.assertEqual(items[0]['image'], DEFAULT_NEWS_IMAGE)
+        self.assertTrue((Path(__file__).resolve().parents[1] / DEFAULT_NEWS_IMAGE).is_file())
 
     def test_daily_research_has_source_linked_stories_and_local_art(self):
         root = Path(__file__).resolve().parents[1]
         payload = json.loads((root / 'data' / 'daily-research-2026-12-21.json').read_text(encoding='utf-8'))
         stories = payload['stories']
         self.assertEqual(payload['date'], '2026-12-21')
-        self.assertEqual(len(stories), 10)
+        self.assertEqual(len(stories), 11)
         self.assertEqual({story['source'] for story in stories}, {'GitHub Blog', 'GitHub Changelog', 'OpenAI · Science', 'OpenAI', 'Unity Multiplayer', 'Unity Editor'})
         for story in stories:
-            self.assertTrue(story['url'].startswith(('https://blog.github.com/', 'https://openai.com/', 'https://discussions.unity.com/')))
+            self.assertTrue(story['url'].startswith(('https://blog.github.com/', 'https://openai.com/', 'https://deploymentsafety.openai.com/', 'https://discussions.unity.com/')))
             self.assertTrue((root / story['image']).is_file())
             article = root / 'content' / 'daily-research' / payload['date'] / story['document']
             self.assertTrue(article.is_file())

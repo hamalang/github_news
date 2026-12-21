@@ -1,5 +1,7 @@
 #!/usr/bin/env python3
 import datetime as dt, email.utils, html as html_lib, json, os, re, sys, urllib.error, urllib.request
+from html.parser import HTMLParser
+from urllib.parse import urljoin, urlparse
 import xml.etree.ElementTree as ET
 from pathlib import Path
 
@@ -13,6 +15,8 @@ NEWS_FEEDS = (
     ('OpenAI', 'https://openai.com/news/rss.xml'),
     ('Unity Editor', 'https://discussions.unity.com/c/unity-editor/product-update/205.rss'),
 )
+OPENAI_PUBLICATION_INDEX = 'https://openai.com/research/index/publication/'
+DEFAULT_NEWS_IMAGE = 'assets/article-images/news-official-release.svg'
 FEED_USER_AGENTS = {
     'Unity Editor': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131 Safari/537.36',
 }
@@ -26,7 +30,47 @@ NEWS_IMAGES = {
     'https://openai.com/index/gpt-ada-physics': 'assets/article-images/news-physics.svg',
     'https://openai.com/index/next-generation-game-development': 'assets/article-images/news-game-development.svg',
     'https://discussions.unity.com/t/unity-pipeline-1-2-0-is-out/1744535': 'assets/article-images/news-unity-pipeline.svg',
+    'https://deploymentsafety.openai.com/gpt-ada': 'assets/article-images/news-gpt-ada-system-card.svg',
 }
+
+class OpenAIPublicationIndexParser(HTMLParser):
+    """Read dated publication cards that OpenAI does not include in its RSS feed."""
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.current = None
+        self.pending_published_at = ''
+        self.entries = []
+
+    def handle_starttag(self, tag, attrs):
+        attributes = dict(attrs)
+        if tag == 'a' and self.current is None:
+            label = attributes.get('aria-label', '')
+            marker = ' - Publication - '
+            href = attributes.get('href', '')
+            if marker not in label or not href:
+                if ' - ' in label:
+                    self.pending_published_at = ''
+                return
+            title = label.split(marker, 1)[0].strip()
+            url = urljoin('https://openai.com', href).rstrip('/')
+            hostname = urlparse(url).hostname or ''
+            if title and (hostname == 'openai.com' or hostname.endswith('.openai.com')):
+                self.current = {
+                    'title': title,
+                    'url': url,
+                    'published_at': self.pending_published_at,
+                }
+            self.pending_published_at = ''
+        elif tag == 'time' and self.current is not None:
+            self.current['published_at'] = attributes.get('datetime', '')
+        elif tag == 'time':
+            self.pending_published_at = attributes.get('datetime', '')
+
+    def handle_endtag(self, tag):
+        if tag == 'a' and self.current is not None:
+            if self.current.get('title') and self.current.get('published_at'):
+                self.entries.append(self.current)
+            self.current = None
 
 def api(url, token=None):
     headers = {'Accept': 'application/vnd.github+json', 'User-Agent': UA}
@@ -119,7 +163,7 @@ def child_link(element):
 
 def select_news_items(items, limit=8):
     """Keep the newest item from each source, then fill remaining slots by recency."""
-    ordered = sorted(items, key=lambda item: item.get('published_at', ''), reverse=True)
+    ordered = sorted(items, key=news_sort_key, reverse=True)
     selected = []
     selected_urls = set()
     for item in ordered:
@@ -138,7 +182,43 @@ def select_news_items(items, limit=8):
             continue
         selected.append(item)
         selected_urls.add(item.get('url'))
-    return sorted(selected, key=lambda item: item.get('published_at', ''), reverse=True)
+    return sorted(selected, key=news_sort_key, reverse=True)
+
+def news_sort_key(item):
+    """Sort by publication day, surfacing date-only items without inventing a time."""
+    published_at = item.get('published_at', '')
+    day = published_at[:10]
+    has_time = len(published_at) > 10 and published_at[10:11] == 'T'
+    return (day, 0 if has_time else 1, published_at[11:] if has_time else '')
+
+def openai_publication_items(payload):
+    parser = OpenAIPublicationIndexParser()
+    parser.feed(payload)
+    items = []
+    for entry in parser.entries:
+        raw_published_at = entry.get('published_at', '').strip()
+        published_at = (
+            raw_published_at
+            if re.fullmatch(r'\d{4}-\d{2}-\d{2}', raw_published_at)
+            else parse_feed_date(raw_published_at)
+        )
+        if not published_at:
+            continue
+        is_gpt_ada_card = entry['url'] == 'https://deploymentsafety.openai.com/gpt-ada'
+        summary = (
+            'OpenAI 的 GPT-Ada 系统卡补充材料，披露能力分层、安全评测与部署防护。'
+            if is_gpt_ada_card else
+            'OpenAI 官方出版物；打开原文查看研究方法、证据范围与限制。'
+        )
+        items.append({
+            'source': 'OpenAI',
+            'title': entry['title'],
+            'summary': summary,
+            'url': entry['url'],
+            'published_at': published_at,
+            'image': NEWS_IMAGES.get(entry['url'], DEFAULT_NEWS_IMAGE),
+        })
+    return items
 
 def news_items(previous=None):
     items = []
@@ -166,8 +246,11 @@ def news_items(previous=None):
                 'summary': clean_markup(child_value(item, ('description', 'summary', 'content'))),
                 'url': link,
                 'published_at': published_at,
-                'image': NEWS_IMAGES.get(link, ''),
+                'image': NEWS_IMAGES.get(link, DEFAULT_NEWS_IMAGE),
             })
+    publication_index = text(OPENAI_PUBLICATION_INDEX)
+    if publication_index:
+        items.extend(openai_publication_items(publication_index))
     if items:
         return select_news_items(items)
     return (previous or [])[:8]
@@ -289,7 +372,7 @@ def main():
     news = news_items(previous.get('news', []))
     total=sum(p['stars'] for p in result); delta=sum(p['delta_stars'] for p in result); now=generated.isoformat().replace('+00:00','Z')
     analysis = build_analysis(result, trends, news, generated, total, delta)
-    report={'generated_at':now,'sequence':int(previous.get('sequence',0))+1,'analysis':analysis,'categories':categories,'projects':result,'weekly_trending':trends,'news':news,'source':{'api':'https://api.github.com','trending':'https://github.com/trending?since=weekly','news':[feed_url for _,feed_url in NEWS_FEEDS]}}
+    report={'generated_at':now,'sequence':int(previous.get('sequence',0))+1,'analysis':analysis,'categories':categories,'projects':result,'weekly_trending':trends,'news':news,'source':{'api':'https://api.github.com','trending':'https://github.com/trending?since=weekly','news':[feed_url for _,feed_url in NEWS_FEEDS],'news_index':[OPENAI_PUBLICATION_INDEX]}}
     DATA.mkdir(exist_ok=True); REPORTS.mkdir(exist_ok=True); latest=generated.strftime('%Y-%m-%dT%H-%M-%SZ.json'); (DATA/'article-images.json').write_text(json.dumps(article_image_manifest(projects),ensure_ascii=False,indent=2)+'\n',encoding='utf-8'); (REPORTS/latest).write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8'); previous_path.write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     retained=prune_report_archive(REPORTS,generated)
     index={'latest_file':latest,'reports':retained}; (DATA/'reports-index.json').write_text(json.dumps(index,ensure_ascii=False,indent=2)+'\n',encoding='utf-8'); print(json.dumps({'latest':latest,'projects':len(result),'trending':len(trends),'stars_delta':delta,'retained_reports':len(retained)},ensure_ascii=False))

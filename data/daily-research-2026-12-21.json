@@ -14,6 +14,17 @@
       "document": "issue-timeline-draft-status.md"
     },
     {
+      "title": "GPT-Ada 系统卡：网络安全达到 Critical 能力阈值",
+      "source": "OpenAI",
+      "published_at": "2026-12-21",
+      "url": "https://deploymentsafety.openai.com/gpt-ada",
+      "image": "assets/article-images/news-gpt-ada-system-card.svg",
+      "availability": "邀请制企业预览 · OpenAI 报告的能力阈值",
+      "finding": "OpenAI 将 GPT-Ada 列为网络安全 Critical、生物与化学及 AI 自我改进 High；该卡同时说明部分能力评测未启用生产防护。",
+      "analysis": "这触发的是 OpenAI 准备度框架下的部署风险分层，不是现实攻击成功率或独立机构裁定。应把基准任务、脚手架和供应方自报结果与真实部署行为分开看。",
+      "document": "gpt-ada-system-card.md"
+    },
+    {
       "title": "Unity Cloud Behaviours 与多人游戏服务新免费档",
       "source": "Unity Multiplayer",
       "published_at": "2026-12-21",

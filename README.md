@@ -26,14 +26,14 @@
 
 ## 自动更新和部署
 
-GitHub Actions 在每小时第 23 分钟读取 20 个仓库的公开元数据、GitHub 官方本周 Trending 页面，以及 GitHub Blog、Changelog、OpenAI 和 Unity Editor Product Updates 的 RSS 新闻，生成新报告并保存逐小时快照。每份报告会用本次榜单匹配、观察清单中周增 Stars 最高的项目和新闻日期生成趋势摘要。历史数据按 UTC 时间保留最近 7 天。首页按 UTC 日期优先显示当天新闻；若当天没有新文章，则显示最近文章并注明回退状态。首页另有按日期归档的今日深度研究，区分私有预览、公共预览、研究预览、预印本和厂商自报结果。推送网站代码或报告更新后，工作流也会刷新数据并部署 GitHub Pages。
+GitHub Actions 在每小时第 23 分钟读取 20 个仓库的公开元数据、GitHub 官方本周 Trending 页面，以及 GitHub Blog、Changelog、OpenAI 和 Unity Editor Product Updates 的 RSS 新闻。OpenAI RSS 未收录的研究出版物还会从 OpenAI 官方 Publication 索引补充。工作流生成报告并保存逐小时快照；每份报告会用本次榜单匹配、观察清单中周增 Stars 最高的项目和新闻日期生成趋势摘要。历史数据按 UTC 时间保留最近 7 天。首页按 UTC 日期优先显示当天新闻；若当天没有新文章，则显示最近文章并注明回退状态。首页另有按日期归档的今日深度研究，区分私有预览、公共预览、研究预览、预印本和厂商自报结果。推送网站代码或报告更新后，工作流也会刷新数据并部署 GitHub Pages。
 
 工作流使用公开 GitHub API，不依赖模型服务密钥。第一次启用 Pages 时，将仓库 Pages 的构建来源设为 GitHub Actions，再运行 Hourly report 工作流。工作流需要 contents: write、pages: write 与 id-token: write 权限。若仓库尚未启用 Pages，先在仓库 Settings → Pages 将 Source 设为 GitHub Actions；之后可用 gh workflow run 执行首次部署。
 
 ## 数据口径
 
 - GitHub Trending 本周榜：官方 Trending 页面中显示的 stars this week，表示短期关注信号。
-- 官方新闻：GitHub Blog、Changelog、OpenAI 与 Unity Editor Product Updates RSS 中的官方文章，按发布时间转成 UTC；每小时快照最多保留最新 8 条。首页深度研究为编辑整理的一手来源分析，明确标注可用性和证据边界。
+- 官方新闻：GitHub Blog、Changelog、OpenAI 与 Unity Editor Product Updates RSS 中的官方文章，并补充 OpenAI Publication 官方索引中的出版物；保留来源给出的时间精度，按 UTC 日期排序，每小时快照最多保留最新 8 条。首页深度研究为编辑整理的一手来源分析，明确标注可用性和证据边界。
 - 项目卡片 Stars：GitHub REST API 当前返回的累计 Stars。
 - 采集以来变化：与上一份小时报告的累计 Stars 差值；首次采集没有前序值时显示零。
 - 近期推送：仓库 API 的最近推送时间。它表示维护活动，不代表版本质量。
