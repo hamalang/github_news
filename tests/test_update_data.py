@@ -203,10 +203,10 @@ class ReportArchiveTests(unittest.TestCase):
         payload = json.loads((root / 'data' / 'daily-research-2026-12-21.json').read_text(encoding='utf-8'))
         stories = payload['stories']
         self.assertEqual(payload['date'], '2026-12-21')
-        self.assertEqual(len(stories), 7)
-        self.assertEqual({story['source'] for story in stories}, {'GitHub Blog', 'GitHub Changelog', 'OpenAI · Science', 'OpenAI'})
+        self.assertEqual(len(stories), 8)
+        self.assertEqual({story['source'] for story in stories}, {'GitHub Blog', 'GitHub Changelog', 'OpenAI · Science', 'OpenAI', 'Unity Multiplayer'})
         for story in stories:
-            self.assertTrue(story['url'].startswith(('https://blog.github.com/', 'https://openai.com/')))
+            self.assertTrue(story['url'].startswith(('https://blog.github.com/', 'https://openai.com/', 'https://discussions.unity.com/')))
             self.assertTrue((root / story['image']).is_file())
             article = root / 'content' / 'daily-research' / payload['date'] / story['document']
             self.assertTrue(article.is_file())

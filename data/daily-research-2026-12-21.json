@@ -3,6 +3,17 @@
   "timezone": "UTC",
   "stories": [
     {
+      "title": "Unity Cloud Behaviours 与多人游戏服务新免费档",
+      "source": "Unity Multiplayer",
+      "published_at": "2026-12-21",
+      "url": "https://discussions.unity.com/t/latest-multiplayer-news-cloud-behaviours-is-live-and-some-multiplayer-services-are-now-free/1744492",
+      "image": "assets/article-images/news-unity-cloud-behaviours.svg",
+      "availability": "Unity Cloud Code 3.2 · Unity 6.7+",
+      "finding": "服务端 C# Cloud Behaviours 同步多人共享状态并提供 RPC；Lobby、Matchmaker、Friends 与 Leaderboards 加入受公平使用条款约束的免费档。",
+      "analysis": "适合把回合、会话状态和可验证的游戏规则放到服务端；它不是云端 Unity 场景模拟。Cloud Code 仍有单独配额，公开入口还须逐一做权限和输入校验。",
+      "document": "unity-cloud-behaviours.md"
+    },
+    {
       "title": "Git 2.98 优化大型仓库推送，并为 Git 3.0 迁移预热",
       "source": "GitHub Blog",
       "published_at": "2026-12-21T17:30:16Z",
