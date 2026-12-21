@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-21T20:55:47Z",
-  "sequence": 170,
-  "analysis": "观察清单中有 3 个项目进入 GitHub Trending 本周榜，覆盖 2 个方向；mattpocock/skills 以周增 7,773 Stars 领跑。抓取到 13 个公开榜单条目；榜单周增最高的是 Ray-lea/Argus（11,319 Stars）。GitHub Blog、GitHub Changelog、OpenAI、Unity Editor、Unity Official 官方源今天（UTC）共收录 8 条。20 个观察项目累计 1,266,132 Stars，较上一份快照变化 +62。",
+  "generated_at": "2026-12-21T20:59:35Z",
+  "sequence": 171,
+  "analysis": "观察清单中有 3 个项目进入 GitHub Trending 本周榜，覆盖 2 个方向；mattpocock/skills 以周增 7,773 Stars 领跑。抓取到 13 个公开榜单条目；榜单周增最高的是 Ray-lea/Argus（11,319 Stars）。GitHub Blog、GitHub Changelog、OpenAI、Unity Editor、Unity Official 官方源今天（UTC）共收录 8 条。20 个观察项目累计 1,266,136 Stars，较上一份快照变化 +4。",
   "categories": [
     {
       "id": "ai",
@@ -151,7 +151,7 @@
       "pushed_at": "2026-12-21T20:29:54Z",
       "updated_at": "2026-12-21T20:37:47Z",
       "license": "MIT",
-      "delta_stars": 1,
+      "delta_stars": 0,
       "weekly_stars": 0,
       "image": "assets/article-images/librechat.svg"
     },
@@ -205,7 +205,7 @@
       "pushed_at": "2026-12-17T03:22:48Z",
       "updated_at": "2026-12-21T20:40:01Z",
       "license": "NOASSERTION",
-      "delta_stars": 1,
+      "delta_stars": 0,
       "weekly_stars": 0,
       "image": "assets/article-images/llms-from-scratch.jpg"
     },
@@ -223,7 +223,7 @@
       "pushed_at": "2026-12-21T20:29:50Z",
       "updated_at": "2026-12-21T20:44:13Z",
       "license": "MIT",
-      "delta_stars": 3,
+      "delta_stars": 0,
       "weekly_stars": 0,
       "image": "assets/article-images/hindsight.webp"
     },
@@ -241,7 +241,7 @@
       "pushed_at": "2026-12-21T20:54:24Z",
       "updated_at": "2026-12-21T20:55:08Z",
       "license": "NOASSERTION",
-      "delta_stars": 8,
+      "delta_stars": 0,
       "weekly_stars": 3706,
       "image": "assets/article-images/hermes.png"
     },
@@ -277,7 +277,7 @@
       "pushed_at": "2026-12-21T16:38:14Z",
       "updated_at": "2026-12-21T20:35:42Z",
       "license": "Apache-2.0",
-      "delta_stars": 2,
+      "delta_stars": 0,
       "weekly_stars": 0,
       "image": "assets/article-images/mika.webp"
     },
@@ -295,7 +295,7 @@
       "pushed_at": "2026-12-21T19:02:11Z",
       "updated_at": "2026-12-21T20:35:25Z",
       "license": "MIT",
-      "delta_stars": 2,
+      "delta_stars": 0,
       "weekly_stars": 0,
       "image": "assets/article-images/openhands.png"
     },
@@ -308,12 +308,12 @@
       "name": "magnitude",
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
-      "stars": 23812,
+      "stars": 23814,
       "forks": 1999,
       "pushed_at": "2026-12-21T19:05:03Z",
-      "updated_at": "2026-12-21T20:54:40Z",
+      "updated_at": "2026-12-21T20:58:22Z",
       "license": "Apache-2.0",
-      "delta_stars": 18,
+      "delta_stars": 2,
       "weekly_stars": 4510,
       "image": "assets/article-images/magnitude.png"
     },
@@ -331,7 +331,7 @@
       "pushed_at": "2026-12-21T18:03:30Z",
       "updated_at": "2026-12-21T20:39:01Z",
       "license": "Apache-2.0",
-      "delta_stars": 2,
+      "delta_stars": 0,
       "weekly_stars": 0,
       "image": "assets/article-images/ohmygame.webp"
     },
@@ -349,7 +349,7 @@
       "pushed_at": "2026-12-21T18:02:10Z",
       "updated_at": "2026-12-21T20:45:52Z",
       "license": "MIT",
-      "delta_stars": 3,
+      "delta_stars": 0,
       "weekly_stars": 0,
       "image": "assets/article-images/game-anything.webp"
     },
@@ -367,7 +367,7 @@
       "pushed_at": "2026-12-21T12:19:35Z",
       "updated_at": "2026-12-21T20:48:04Z",
       "license": "NOASSERTION",
-      "delta_stars": 1,
+      "delta_stars": 0,
       "weekly_stars": 0,
       "image": "assets/article-images/gdevelop.png"
     },
@@ -398,12 +398,12 @@
       "name": "godot",
       "description": "Godot Engine – Multi-platform 2D and 3D game engine",
       "language": "C++",
-      "stars": 122630,
+      "stars": 122631,
       "forks": 28080,
       "pushed_at": "2026-12-21T20:08:00Z",
-      "updated_at": "2026-12-21T20:36:19Z",
+      "updated_at": "2026-12-21T20:57:02Z",
       "license": "MIT",
-      "delta_stars": 3,
+      "delta_stars": 1,
       "weekly_stars": 0,
       "image": "assets/article-images/godot.jpg"
     },
@@ -418,7 +418,7 @@
       "language": "TypeScript",
       "stars": 2857,
       "forks": 310,
-      "pushed_at": "2026-12-21T20:52:41Z",
+      "pushed_at": "2026-12-21T20:56:40Z",
       "updated_at": "2026-12-21T18:29:34Z",
       "license": "MIT",
       "delta_stars": 0,
@@ -439,7 +439,7 @@
       "pushed_at": "2026-12-21T19:50:37Z",
       "updated_at": "2026-12-21T20:33:17Z",
       "license": "Apache-2.0",
-      "delta_stars": 1,
+      "delta_stars": 0,
       "weekly_stars": 0,
       "image": "assets/article-images/openidea.webp"
     },
@@ -475,7 +475,7 @@
       "pushed_at": "2026-12-21T11:32:25Z",
       "updated_at": "2026-12-21T20:52:48Z",
       "license": "MIT",
-      "delta_stars": 9,
+      "delta_stars": 0,
       "weekly_stars": 7773,
       "image": "assets/article-images/skills.png"
     },
@@ -488,12 +488,12 @@
       "name": "context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
-      "stars": 43649,
+      "stars": 43650,
       "forks": 2877,
       "pushed_at": "2026-12-21T18:49:56Z",
-      "updated_at": "2026-12-21T20:53:59Z",
+      "updated_at": "2026-12-21T20:58:50Z",
       "license": "NOASSERTION",
-      "delta_stars": 8,
+      "delta_stars": 1,
       "weekly_stars": 0,
       "image": "assets/article-images/context-mode.png"
     }
