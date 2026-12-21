@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-21T17:35:00Z",
-  "sequence": 152,
-  "analysis": "观察清单中有 3 个项目进入 GitHub Trending 本周榜，覆盖 2 个方向；mattpocock/skills 以周增 7,773 Stars 领跑。抓取到 13 个公开榜单条目；榜单周增最高的是 Ray-lea/Argus（11,319 Stars）。GitHub Blog、Changelog 与 OpenAI 官方源今天（UTC）共收录 6 条，涉及 3 个来源。20 个观察项目累计 1,265,780 Stars，较上一份快照变化 +53。",
+  "generated_at": "2026-12-21T17:35:43Z",
+  "sequence": 153,
+  "analysis": "观察清单中有 3 个项目进入 GitHub Trending 本周榜，覆盖 2 个方向；mattpocock/skills 以周增 7,773 Stars 领跑。抓取到 13 个公开榜单条目；榜单周增最高的是 Ray-lea/Argus（11,319 Stars）。GitHub Blog、Changelog 与 OpenAI 官方源今天（UTC）共收录 6 条，涉及 3 个来源。20 个观察项目累计 1,265,780 Stars，较上一份快照变化 +0。",
   "categories": [
     {
       "id": "ai",
@@ -223,7 +223,7 @@
       "pushed_at": "2026-12-21T15:48:19Z",
       "updated_at": "2026-12-21T17:34:57Z",
       "license": "MIT",
-      "delta_stars": 7,
+      "delta_stars": 0,
       "weekly_stars": 0,
       "image": "assets/article-images/hindsight.webp"
     },
@@ -241,7 +241,7 @@
       "pushed_at": "2026-12-21T17:33:08Z",
       "updated_at": "2026-12-21T17:34:50Z",
       "license": "NOASSERTION",
-      "delta_stars": 6,
+      "delta_stars": 0,
       "weekly_stars": 3706,
       "image": "assets/article-images/hermes.png"
     },
@@ -256,7 +256,7 @@
       "language": "TypeScript",
       "stars": 11369,
       "forks": 1572,
-      "pushed_at": "2026-12-21T17:34:29Z",
+      "pushed_at": "2026-12-21T17:35:31Z",
       "updated_at": "2026-12-21T16:12:22Z",
       "license": "Apache-2.0",
       "delta_stars": 0,
@@ -295,7 +295,7 @@
       "pushed_at": "2026-12-21T17:19:11Z",
       "updated_at": "2026-12-21T17:27:51Z",
       "license": "MIT",
-      "delta_stars": 4,
+      "delta_stars": 0,
       "weekly_stars": 0,
       "image": "assets/article-images/openhands.png"
     },
@@ -313,7 +313,7 @@
       "pushed_at": "2026-12-21T08:45:04Z",
       "updated_at": "2026-12-21T17:34:20Z",
       "license": "Apache-2.0",
-      "delta_stars": 12,
+      "delta_stars": 0,
       "weekly_stars": 4510,
       "image": "assets/article-images/magnitude.png"
     },
@@ -331,7 +331,7 @@
       "pushed_at": "2026-12-21T16:56:19Z",
       "updated_at": "2026-12-21T17:07:05Z",
       "license": "Apache-2.0",
-      "delta_stars": 1,
+      "delta_stars": 0,
       "weekly_stars": 0,
       "image": "assets/article-images/ohmygame.webp"
     },
@@ -349,7 +349,7 @@
       "pushed_at": "2026-12-21T16:44:20Z",
       "updated_at": "2026-12-21T17:20:50Z",
       "license": "MIT",
-      "delta_stars": 1,
+      "delta_stars": 0,
       "weekly_stars": 0,
       "image": "assets/article-images/game-anything.webp"
     },
@@ -367,7 +367,7 @@
       "pushed_at": "2026-12-21T12:19:35Z",
       "updated_at": "2026-12-21T17:27:25Z",
       "license": "NOASSERTION",
-      "delta_stars": 2,
+      "delta_stars": 0,
       "weekly_stars": 0,
       "image": "assets/article-images/gdevelop.png"
     },
@@ -403,7 +403,7 @@
       "pushed_at": "2026-12-21T16:36:29Z",
       "updated_at": "2026-12-21T17:34:38Z",
       "license": "MIT",
-      "delta_stars": 2,
+      "delta_stars": 0,
       "weekly_stars": 0,
       "image": "assets/article-images/godot.jpg"
     },
@@ -418,7 +418,7 @@
       "language": "TypeScript",
       "stars": 2857,
       "forks": 310,
-      "pushed_at": "2026-12-21T17:35:06Z",
+      "pushed_at": "2026-12-21T17:35:27Z",
       "updated_at": "2026-12-21T15:36:48Z",
       "license": "MIT",
       "delta_stars": 0,
@@ -439,7 +439,7 @@
       "pushed_at": "2026-12-21T17:31:50Z",
       "updated_at": "2026-12-21T17:23:30Z",
       "license": "Apache-2.0",
-      "delta_stars": 2,
+      "delta_stars": 0,
       "weekly_stars": 0,
       "image": "assets/article-images/openidea.webp"
     },
@@ -475,7 +475,7 @@
       "pushed_at": "2026-12-21T11:32:25Z",
       "updated_at": "2026-12-21T17:31:14Z",
       "license": "MIT",
-      "delta_stars": 13,
+      "delta_stars": 0,
       "weekly_stars": 7773,
       "image": "assets/article-images/skills.png"
     },
@@ -493,7 +493,7 @@
       "pushed_at": "2026-12-21T13:26:18Z",
       "updated_at": "2026-12-21T17:30:59Z",
       "license": "NOASSERTION",
-      "delta_stars": 3,
+      "delta_stars": 0,
       "weekly_stars": 0,
       "image": "assets/article-images/context-mode.png"
     }
