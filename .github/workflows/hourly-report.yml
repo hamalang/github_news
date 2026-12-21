@@ -11,6 +11,7 @@ on:
       - 'assets/**'
       - 'content/**'
       - 'data/projects.json'
+      - 'data/daily-research-*.json'
       - 'scripts/**'
       - 'tests/**'
       - '.github/workflows/hourly-report.yml'

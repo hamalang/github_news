@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-21",
+  "timezone": "UTC",
+  "stories": [
+    {
+      "title": "GitHub 员工把 Copilot Skills 用在日常工程任务",
+      "source": "GitHub Blog",
+      "published_at": "2026-12-21T16:00:00Z",
+      "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
+      "image": "assets/article-images/news-copilot-skills.svg",
+      "availability": "用法指南 · SKILL.md",
+      "finding": "把稳定、重复的开发流程写成仓库可审查的技能文件，可供个人和团队复用。",
+      "analysis": "这更像提示工程的可维护化：任务边界和步骤进入版本控制，能随代码评审，也能复用；但输出质量仍需要验证。",
+      "document": "copilot-skills.md"
+    },
+    {
+      "title": "GPT-Ada 进入 Copilot 私有预览",
+      "source": "GitHub Changelog",
+      "published_at": "2026-12-21T14:43:59Z",
+      "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/",
+      "image": "assets/article-images/news-gpt-ada-preview.svg",
+      "availability": "私有预览 · Copilot Business / Enterprise",
+      "finding": "官方把目标任务定义为复杂、长时间编码工作：展开方案、协调多个代理、追踪失败并比较修复。",
+      "analysis": "产品叙事从补全单个片段转向持续推进问题；可用性仍由有限客户和组织策略控制，能力描述尚非普遍可用承诺。",
+      "document": "gpt-ada-copilot.md"
+    },
+    {
+      "title": "SARIF 处理完成后可触发代码扫描 Webhook",
+      "source": "GitHub Changelog",
+      "published_at": "2026-12-21T08:46:08Z",
+      "url": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion/",
+      "image": "assets/article-images/news-sarif-webhook.svg",
+      "availability": "公共预览 · code_scanning_analysis",
+      "finding": "上传成功或失败后发出处理完成事件；成功负载指向分析与警报，失败负载带经清理的错误信息。",
+      "analysis": "它补上了上传与扫描结果可消费之间的异步边界，能减少轮询以及过早读取警报造成的竞态。",
+      "document": "sarif-webhook.md"
+    },
+    {
+      "title": "OpenAI Voyager 公布 GPT-Ada 合作项目与工程演示",
+      "source": "OpenAI",
+      "published_at": "2026-12-21T14:00:00Z",
+      "url": "https://openai.com/index/voyager/",
+      "image": "assets/article-images/news-voyager.svg",
+      "availability": "精选合作伙伴计划 · 非公开普遍发布",
+      "finding": "披露覆盖芯片、GPU 内核、游戏、机器人、工程与软件的案例；公司称部分设计和代理测试达到显著提升。",
+      "analysis": "最值得审视的是可测试工件与约束：RTL 经 EDA/模拟检查，代码需对照测试；但公司自测结果不能直接外推到不同硬件和项目。",
+      "document": "openai-voyager.md"
+    },
+    {
+      "title": "GPT-Ada 参与两项物理论文预印本",
+      "source": "OpenAI · Science",
+      "published_at": "2026-12-21T06:00:00Z",
+      "url": "https://openai.com/index/gpt-ada-physics/",
+      "image": "assets/article-images/news-physics.svg",
+      "availability": "两篇预印本 · 尚待独立同行评审",
+      "finding": "一项研究 M 理论中的稳定加速膨胀模型，另一项提出空间格点、连续时间下避免非预期手征伙伴的原理证明。",
+      "analysis": "贡献集中在建模、构造和计算协作；研究可行性、物理意义及可复现性仍应以论文同行审查和后续验证为准。",
+      "document": "gpt-ada-physics.md"
+    },
+    {
+      "title": "OpenAI 展示两种 AI 辅助游戏制作流程",
+      "source": "OpenAI",
+      "published_at": "2026-12-21T05:44:00Z",
+      "url": "https://openai.com/index/next-generation-game-development/",
+      "image": "assets/article-images/news-game-development.svg",
+      "availability": "研究预览 · CRITTERZ 与 Bite Size Town",
+      "finding": "演示覆盖影片概念到可玩 Unreal 世界、任务工具、角色动画和可破坏资产；官方称项目组在两周内构建两款游戏。",
+      "analysis": "较可信的短期用途是快速制作可修改原型与资产，不是免除玩法设计、引擎集成、调试和性能验收的自动交付。",
+      "document": "ai-game-development.md"
+    }
+  ]
+}

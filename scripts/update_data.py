@@ -10,7 +10,16 @@ UA = 'github-news-radar/1.0'
 NEWS_FEEDS = (
     ('GitHub Blog', 'https://github.blog/feed/'),
     ('GitHub Changelog', 'https://github.blog/changelog/feed/'),
+    ('OpenAI', 'https://openai.com/news/rss.xml'),
 )
+NEWS_IMAGES = {
+    'https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/': 'assets/article-images/news-copilot-skills.svg',
+    'https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/': 'assets/article-images/news-gpt-ada-preview.svg',
+    'https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion/': 'assets/article-images/news-sarif-webhook.svg',
+    'https://openai.com/index/voyager': 'assets/article-images/news-voyager.svg',
+    'https://openai.com/index/gpt-ada-physics': 'assets/article-images/news-physics.svg',
+    'https://openai.com/index/next-generation-game-development': 'assets/article-images/news-game-development.svg',
+}
 
 def api(url, token=None):
     headers = {'Accept': 'application/vnd.github+json', 'User-Agent': UA}
@@ -150,6 +159,7 @@ def news_items(previous=None):
                 'summary': clean_markup(child_value(item, ('description', 'summary', 'content'))),
                 'url': link,
                 'published_at': published_at,
+                'image': NEWS_IMAGES.get(link, ''),
             })
     if items:
         return select_news_items(items)
@@ -183,12 +193,13 @@ def build_analysis(projects, trends, news, generated, total_stars, stars_delta):
     today = generated.date().isoformat()
     today_news = [item for item in news if item.get('published_at', '')[:10] == today]
     if today_news:
-        news_text = f"GitHub Blog 与 Changelog 今天（UTC）发布 {len(today_news)} 条新闻。"
+        sources = len({item.get('source') for item in today_news})
+        news_text = f"GitHub Blog、Changelog 与 OpenAI 官方源今天（UTC）共收录 {len(today_news)} 条，涉及 {sources} 个来源。"
     elif news:
         newest_news_date = max(item.get('published_at', '')[:10] for item in news)
-        news_text = f"GitHub 官方新闻源今天（UTC）暂无新文章；最新收录日期为 {newest_news_date}。"
+        news_text = f"追踪的 GitHub 与 OpenAI 官方新闻源今天（UTC）暂无新文章；最新收录日期为 {newest_news_date}。"
     else:
-        news_text = '当前没有可读取的 GitHub 官方新闻。'
+        news_text = '当前没有可读取的 GitHub 或 OpenAI 官方新闻。'
 
     totals_text = (
         f"{len(projects)} 个观察项目累计 {total_stars:,} Stars，"
@@ -271,7 +282,7 @@ def main():
     news = news_items(previous.get('news', []))
     total=sum(p['stars'] for p in result); delta=sum(p['delta_stars'] for p in result); now=generated.isoformat().replace('+00:00','Z')
     analysis = build_analysis(result, trends, news, generated, total, delta)
-    report={'generated_at':now,'sequence':int(previous.get('sequence',0))+1,'analysis':analysis,'categories':categories,'projects':result,'weekly_trending':trends,'news':news,'source':{'api':'https://api.github.com','trending':'https://github.com/trending?since=weekly','news':['https://github.blog/feed/','https://github.blog/changelog/feed/']}}
+    report={'generated_at':now,'sequence':int(previous.get('sequence',0))+1,'analysis':analysis,'categories':categories,'projects':result,'weekly_trending':trends,'news':news,'source':{'api':'https://api.github.com','trending':'https://github.com/trending?since=weekly','news':[feed_url for _,feed_url in NEWS_FEEDS]}}
     DATA.mkdir(exist_ok=True); REPORTS.mkdir(exist_ok=True); latest=generated.strftime('%Y-%m-%dT%H-%M-%SZ.json'); (DATA/'article-images.json').write_text(json.dumps(article_image_manifest(projects),ensure_ascii=False,indent=2)+'\n',encoding='utf-8'); (REPORTS/latest).write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8'); previous_path.write_text(json.dumps(report,ensure_ascii=False,indent=2)+'\n',encoding='utf-8')
     retained=prune_report_archive(REPORTS,generated)
     index={'latest_file':latest,'reports':retained}; (DATA/'reports-index.json').write_text(json.dumps(index,ensure_ascii=False,indent=2)+'\n',encoding='utf-8'); print(json.dumps({'latest':latest,'projects':len(result),'trending':len(trends),'stars_delta':delta,'retained_reports':len(retained)},ensure_ascii=False))

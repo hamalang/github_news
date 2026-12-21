@@ -51,9 +51,10 @@
         <div class="hero-copy">
           <div class="eyebrow"><span>OPEN SOURCE SIGNALS</span><span class="eyebrow-line"></span><span id="report-date">正在读取最新报告</span></div>
           <h1>看见开源趋势<br><em>从项目开始</em></h1>
-          <p class="hero-intro">追踪 AI、智能代理、游戏制作与开发工具。每小时刷新 GitHub 数据和官方新闻，深读 20 个项目的使用方式、技术路线与适用场景。</p>
+          <p class="hero-intro">追踪 AI、智能代理、游戏制作与开发工具。每小时刷新 GitHub 数据与官方动态，深读 20 个项目和每日重要技术发布。</p>
           <div class="hero-actions">
-            <a class="button button-primary" href="#projects">浏览项目 <span>↓</span></a>
+            <a class="button button-primary" href="#daily-research">今日深研 <span>↓</span></a>
+            <a class="button button-quiet" href="#projects">浏览项目</a>
             <a class="button button-quiet" href="#summary">四方向汇总</a>
             <a class="button button-quiet" href="#method">了解趋势口径</a>
           </div>
@@ -70,6 +71,13 @@
         </div>
       </section>
 
+      <section class="research-section" id="daily-research" aria-labelledby="daily-research-title">
+        <div class="section-heading"><div><div class="section-kicker">TODAY · PRIMARY SOURCE RESEARCH</div><h2 id="daily-research-title">12 月 21 日：开发型智能体进入长任务与复杂工程</h2><p class="section-subtitle">按 UTC 汇总 GitHub 与 OpenAI 官方发布；评测结果与能力主张均标注出处和可得性。</p></div><span class="source-badge">2026-12-21 · UTC</span></div>
+        <div class="research-thesis"><span class="research-thesis-mark" aria-hidden="true">∴</span><p><strong>今天的共同信号</strong>：产品公告把代理从单次代码补全推向连续探索、协调任务与交付原型；另一条更低调但更可落地的线，是把流程写成可复用技能、把扫描完成变成事件。真正有用的进展不只看模型能不能生成，而看长任务能否被约束、复核与接入现有工程流程。</p></div>
+        <div class="research-grid" id="research-list" aria-live="polite"><div class="loading-card">正在加载今日深度研究…</div></div>
+        <div class="research-synthesis"><div><div class="section-kicker">WHAT TO WATCH</div><h3>读这些发布时，重点看什么</h3></div><div class="research-checks"><p><b>可用性</b> · GPT-Ada 在 GitHub Copilot 是有限客户的私有预览；OpenAI Voyager 面向精选合作方，不能据此假定公开 API 可用。</p><p><b>证据</b> · 5× RISC-V 吞吐与代理构建案例是 OpenAI 报告的测试/内部演示结果；对照基准、复现脚本和独立验证决定其外推力度。</p><p><b>科学成熟度</b> · 宇宙学与格点标准模型工作仍为预印本或原理验证，不等于同行评审结论，也不等于完整物理模拟已实现。</p><p><b>工程落点</b> · SARIF 完成事件可立即接入自动化；技能文件可审查、版本化与测试，适合从范围清晰的重复任务试起。</p></div></div>
+      </section>
+
       <section class="stats-grid" aria-label="报告摘要">
         <article class="stat-card stat-featured"><span class="stat-label">跟踪项目</span><strong id="stat-projects">—</strong><span class="stat-foot">四个技术方向</span></article>
         <article class="stat-card"><span class="stat-label">本周趋势项目</span><strong id="stat-trending">—</strong><span class="stat-foot">GitHub Trending</span></article>
@@ -84,7 +92,7 @@
       </section>
 
       <section class="news-section" aria-labelledby="news-title">
-        <div class="section-heading"><div><div class="section-kicker">OFFICIAL OPEN SOURCE NEWS</div><h2 id="news-title">今日 GitHub 新闻</h2><p class="section-subtitle">按 UTC 发布日期筛选；今天没有文章时显示最近更新。</p><p class="news-status" id="news-status" aria-live="polite">正在整理新闻…</p></div><span class="source-badge">GitHub Blog · Changelog</span></div>
+        <div class="section-heading"><div><div class="section-kicker">OFFICIAL RELEASE STREAMS</div><h2 id="news-title">近期官方动态</h2><p class="section-subtitle">包含 GitHub Blog、Changelog 与 OpenAI 新闻源。</p><p class="news-status" id="news-status" aria-live="polite">正在整理新闻…</p></div><span class="source-badge">GitHub · OpenAI</span></div>
         <div class="news-list" id="news-list"><div class="loading-card">正在加载今日新闻…</div></div>
       </section>
 
@@ -122,7 +130,7 @@
 
       <section id="method" class="method-panel">
         <div><div class="section-kicker">HOW TO READ THE RADAR</div><h2>趋势数据的口径</h2></div>
-        <div class="method-copy"><p>GitHub Trending 的“本周 Stars”反映短期关注；仓库总 Stars 反映长期采用规模。页面同时显示上次采集以来的 Stars 变化。活跃度和关注度是不同信号，不将仓库总量误作增长速度。</p><p>项目清单是跨四个方向的观察样本，不是 GitHub 全站排名。项目数据来自公开 GitHub 仓库 API，趋势来自官方 Trending 页面，新闻来自 GitHub Blog 与 Changelog。详细分析由项目 README、官方文档及仓库信息整理，并链接回原始来源。</p></div>
+        <div class="method-copy"><p>GitHub Trending 的“本周 Stars”反映短期关注；仓库总 Stars 反映长期采用规模。页面同时显示上次采集以来的 Stars 变化。活跃度和关注度是不同信号，不将仓库总量误作增长速度。</p><p>项目清单是跨四个方向的观察样本，不是 GitHub 全站排名。项目数据来自公开 GitHub 仓库 API，趋势来自官方 Trending 页面，新闻来自 GitHub Blog、Changelog 与 OpenAI 官方新闻源。今日深研优先链接一手材料，并区分产品可用性、厂商报告结果与尚未评审的预印本。</p></div>
       </section>
 
       <footer class="footer"><a class="brand brand-footer" href="./"><span class="brand-mark" aria-hidden="true">◉</span><span>GITHUB <b>RADAR</b></span></a><span>Built around public open-source signals.</span><a href="https://github.com/hamalang/github_news" target="_blank" rel="noreferrer">Source on GitHub ↗</a></footer>

@@ -7,7 +7,7 @@ import unittest
 from unittest.mock import patch
 from pathlib import Path
 
-from scripts.update_data import article_image_manifest, news_items, prune_report_archive, select_news_items
+from scripts.update_data import NEWS_FEEDS, NEWS_IMAGES, article_image_manifest, news_items, prune_report_archive, select_news_items
 
 
 class ReportArchiveTests(unittest.TestCase):
@@ -125,7 +125,7 @@ class ReportArchiveTests(unittest.TestCase):
                   </entry>
                 </feed>'''
 
-                with patch('scripts.update_data.text', side_effect=[atom, '']):
+                with patch('scripts.update_data.text', side_effect=[atom, '', '']):
                     items = news_items([])
 
                 self.assertEqual(len(items), 1)
@@ -151,7 +151,7 @@ class ReportArchiveTests(unittest.TestCase):
                   </entry>
                 </feed>'''
 
-                with patch('scripts.update_data.text', side_effect=[atom, '']):
+                with patch('scripts.update_data.text', side_effect=[atom, '', '']):
                     items = news_items([])
 
                 self.assertEqual(len(items), 1)
@@ -172,13 +172,45 @@ class ReportArchiveTests(unittest.TestCase):
           </item>
         </channel></rss>'''
 
-        with patch('scripts.update_data.text', side_effect=[rss, '']):
+        with patch('scripts.update_data.text', side_effect=[rss, '', '']):
             items = news_items([])
 
         self.assertEqual(len(items), 1)
         self.assertEqual(items[0]['url'], 'https://github.blog/rss-release')
         self.assertEqual(items[0]['published_at'], '2026-12-19T08:00:00Z')
         self.assertEqual(items[0]['summary'], 'RSS summary.')
+
+    def test_official_openai_feed_is_included_and_illustrated_articles_are_mapped(self):
+        self.assertIn(('OpenAI', 'https://openai.com/news/rss.xml'), NEWS_FEEDS)
+        openai_feed = """<rss version="2.0"><channel>
+          <item>
+            <title>Introducing OpenAI Voyager</title>
+            <link>https://openai.com/index/voyager</link>
+            <pubDate>Mon, 21 Dec 2026 14:00:00 GMT</pubDate>
+            <description>A new partner research program.</description>
+          </item>
+        </channel></rss>"""
+
+        with patch('scripts.update_data.text', side_effect=['', '', openai_feed]):
+            items = news_items([])
+
+        self.assertEqual(len(items), 1)
+        self.assertEqual(items[0]['source'], 'OpenAI')
+        self.assertEqual(items[0]['image'], NEWS_IMAGES['https://openai.com/index/voyager'])
+
+    def test_daily_research_has_six_source_linked_stories_and_local_art(self):
+        root = Path(__file__).resolve().parents[1]
+        payload = json.loads((root / 'data' / 'daily-research-2026-12-21.json').read_text(encoding='utf-8'))
+        stories = payload['stories']
+        self.assertEqual(payload['date'], '2026-12-21')
+        self.assertEqual(len(stories), 6)
+        self.assertEqual({story['source'] for story in stories}, {'GitHub Blog', 'GitHub Changelog', 'OpenAI · Science', 'OpenAI'})
+        for story in stories:
+            self.assertTrue(story['url'].startswith(('https://blog.github.com/', 'https://openai.com/')))
+            self.assertTrue((root / story['image']).is_file())
+            article = root / 'content' / 'daily-research' / payload['date'] / story['document']
+            self.assertTrue(article.is_file())
+            self.assertIn(story['url'], article.read_text(encoding='utf-8'))
 
     def test_article_image_manifest_matches_all_deep_dives(self):
         root = Path(__file__).resolve().parents[1]
