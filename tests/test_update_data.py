@@ -125,7 +125,7 @@ class ReportArchiveTests(unittest.TestCase):
                   </entry>
                 </feed>'''
 
-                with patch('scripts.update_data.text', side_effect=[atom, '', '', '', '']):
+                with patch('scripts.update_data.text', side_effect=[atom, '', '', '', '', '']):
                     items = news_items([])
 
                 self.assertEqual(len(items), 1)
@@ -151,7 +151,7 @@ class ReportArchiveTests(unittest.TestCase):
                   </entry>
                 </feed>'''
 
-                with patch('scripts.update_data.text', side_effect=[atom, '', '', '', '']):
+                with patch('scripts.update_data.text', side_effect=[atom, '', '', '', '', '']):
                     items = news_items([])
 
                 self.assertEqual(len(items), 1)
@@ -172,7 +172,7 @@ class ReportArchiveTests(unittest.TestCase):
           </item>
         </channel></rss>'''
 
-        with patch('scripts.update_data.text', side_effect=[rss, '', '', '', '']):
+        with patch('scripts.update_data.text', side_effect=[rss, '', '', '', '', '']):
             items = news_items([])
 
         self.assertEqual(len(items), 1)
@@ -191,7 +191,7 @@ class ReportArchiveTests(unittest.TestCase):
           </item>
         </channel></rss>"""
 
-        with patch('scripts.update_data.text', side_effect=['', '', openai_feed, '', '']):
+        with patch('scripts.update_data.text', side_effect=['', '', openai_feed, '', '', '']):
             items = news_items([])
 
         self.assertEqual(len(items), 1)
@@ -206,7 +206,7 @@ class ReportArchiveTests(unittest.TestCase):
             <description>Focused issue timeline and draft issue status.</description>
           </item></channel></rss>"""
 
-        with patch('scripts.update_data.text', side_effect=['', changelog_feed, '', '', '']):
+        with patch('scripts.update_data.text', side_effect=['', changelog_feed, '', '', '', '']):
             items = news_items([])
 
         self.assertEqual(items[0]['url'], url)
@@ -223,7 +223,7 @@ class ReportArchiveTests(unittest.TestCase):
             <description>New runtime simulate_pointer, Game view details, and build activate_profile.</description>
           </item></channel></rss>"""
 
-        with patch('scripts.update_data.text', side_effect=['', '', '', unity_feed, '']) as fetch:
+        with patch('scripts.update_data.text', side_effect=['', '', '', unity_feed, '', '']) as fetch:
             items = news_items([])
 
         self.assertEqual(fetch.call_args_list[3].args, (feed_url, FEED_USER_AGENTS['Unity Editor']))
@@ -232,6 +232,32 @@ class ReportArchiveTests(unittest.TestCase):
         self.assertEqual(items[0]['url'], url)
         self.assertEqual(items[0]['image'], NEWS_IMAGES[url])
         self.assertTrue((Path(__file__).resolve().parents[1] / items[0]['image']).is_file())
+
+    def test_unity_official_feed_collects_new_posts_with_local_illustrations(self):
+        zstd_url = 'https://discussions.unity.com/t/introducing-zstandard-compression-for-windows-players/1744522'
+        atg_url = 'https://discussions.unity.com/t/advanced-text-generator-in-textmesh-pro/1744544'
+        feed_url = 'https://discussions.unity.com/tag/official.rss'
+        self.assertIn(('Unity Official', feed_url), NEWS_FEEDS)
+        unity_feed = f"""<rss version="2.0"><channel>
+          <item><title>Introducing Zstandard Compression for Windows Players</title>
+            <link>{zstd_url}</link><pubDate>Mon, 21 Dec 2026 13:56:52 GMT</pubDate>
+            <description>Zstandard compression for Windows players.</description>
+          </item>
+          <item><title>Advanced Text Generator in TextMesh Pro</title>
+            <link>{atg_url}</link><pubDate>Mon, 21 Dec 2026 19:51:17 GMT</pubDate>
+            <description>Experimental right-to-left and complex script support.</description>
+          </item></channel></rss>"""
+
+        with patch('scripts.update_data.text', side_effect=['', '', '', '', unity_feed, '']) as fetch:
+            items = news_items([])
+
+        self.assertEqual(fetch.call_args_list[4].args, (feed_url, FEED_USER_AGENTS['Unity Official']))
+        self.assertEqual(fetch.call_args_list[-1].args, (OPENAI_PUBLICATION_INDEX,))
+        self.assertEqual({item['source'] for item in items}, {'Unity Official'})
+        self.assertEqual({item['url'] for item in items}, {zstd_url, atg_url})
+        for item in items:
+            self.assertEqual(item['image'], NEWS_IMAGES[item['url']])
+            self.assertTrue((Path(__file__).resolve().parents[1] / item['image']).is_file())
 
     def test_openai_publication_index_adds_dated_system_card_missing_from_rss(self):
         url = 'https://deploymentsafety.openai.com/gpt-ada'
@@ -242,7 +268,7 @@ class ReportArchiveTests(unittest.TestCase):
           <title>Introducing OpenAI Voyager</title><link>https://openai.com/index/voyager</link>
           <pubDate>Mon, 21 Dec 2026 14:00:00 GMT</pubDate></item></channel></rss>'''
 
-        with patch('scripts.update_data.text', side_effect=['', '', openai_feed, '', publication_index]):
+        with patch('scripts.update_data.text', side_effect=['', '', openai_feed, '', '', publication_index]):
             items = news_items([])
 
         self.assertEqual(items[0]['url'], url)
@@ -265,7 +291,7 @@ class ReportArchiveTests(unittest.TestCase):
           <pubDate>Mon, 21 Dec 2026 19:00:00 GMT</pubDate>
         </item></channel></rss>'''
 
-        with patch('scripts.update_data.text', side_effect=[rss, '', '', '', '']):
+        with patch('scripts.update_data.text', side_effect=[rss, '', '', '', '', '']):
             items = news_items([])
 
         self.assertEqual(items[0]['image'], DEFAULT_NEWS_IMAGE)
@@ -276,8 +302,8 @@ class ReportArchiveTests(unittest.TestCase):
         payload = json.loads((root / 'data' / 'daily-research-2026-12-21.json').read_text(encoding='utf-8'))
         stories = payload['stories']
         self.assertEqual(payload['date'], '2026-12-21')
-        self.assertEqual(len(stories), 11)
-        self.assertEqual({story['source'] for story in stories}, {'GitHub Blog', 'GitHub Changelog', 'OpenAI · Science', 'OpenAI', 'Unity Multiplayer', 'Unity Editor'})
+        self.assertEqual(len(stories), 13)
+        self.assertEqual({story['source'] for story in stories}, {'GitHub Blog', 'GitHub Changelog', 'OpenAI · Science', 'OpenAI', 'Unity Multiplayer', 'Unity Editor', 'Unity Official'})
         for story in stories:
             self.assertTrue(story['url'].startswith(('https://blog.github.com/', 'https://openai.com/', 'https://deploymentsafety.openai.com/', 'https://discussions.unity.com/')))
             self.assertTrue((root / story['image']).is_file())
@@ -285,6 +311,10 @@ class ReportArchiveTests(unittest.TestCase):
             self.assertTrue(article.is_file())
             self.assertIn(story['url'], article.read_text(encoding='utf-8'))
         self.assertIn('https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status/',
+                      {story['url'] for story in stories})
+        self.assertIn('https://discussions.unity.com/t/introducing-zstandard-compression-for-windows-players/1744522',
+                      {story['url'] for story in stories})
+        self.assertIn('https://discussions.unity.com/t/advanced-text-generator-in-textmesh-pro/1744544',
                       {story['url'] for story in stories})
 
     def test_article_image_manifest_matches_all_deep_dives(self):

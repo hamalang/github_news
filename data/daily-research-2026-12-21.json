@@ -3,6 +3,17 @@
   "timezone": "UTC",
   "stories": [
     {
+      "title": "TextMesh Pro 开放高级文本生成器：复杂文字与双向排版",
+      "source": "Unity Official",
+      "published_at": "2026-12-21T19:51:17Z",
+      "url": "https://discussions.unity.com/t/advanced-text-generator-in-textmesh-pro/1744544",
+      "image": "assets/article-images/news-textmeshpro-atg.svg",
+      "availability": "Unity 6.7 · 实验功能 · 需要动态字体资源",
+      "finding": "ATG 为 TMP 增加 RTL/双向文本、复杂脚本塑形、彩色 emoji 序列和完整 OpenType 特性。",
+      "analysis": "不是可直接替换的旧生成器：它不支持静态字体、若干 TMP 富文本/溢出/渐变能力和现代韩文断行，部分布局项也尚未测试。",
+      "document": "textmeshpro-advanced-generator.md"
+    },
+    {
       "title": "Issue 时间线默认启用，Draft 状态为代理交接加上明确边界",
       "source": "GitHub Changelog",
       "published_at": "2026-12-21T18:07:50Z",
@@ -56,6 +67,17 @@
       "finding": "模拟点击返回命中对象并提示无命中；Game view 返回宽高；Build Profile 可在不构建时切换，失败与截断也有更多提示。",
       "analysis": "这是编辑器自动化可观测性的工程更新，不是新引擎版本或独立 agent 基准；升级需处理 asmdef、测试框架依赖、instanceId 字符串与 0.x 迁移。",
       "document": "unity-pipeline-120.md"
+    },
+    {
+      "title": "Zstandard 为 Windows 玩家构建引入新压缩路径",
+      "source": "Unity Official",
+      "published_at": "2026-12-21T13:56:52Z",
+      "url": "https://discussions.unity.com/t/introducing-zstandard-compression-for-windows-players/1744522",
+      "image": "assets/article-images/news-zstandard-windows.svg",
+      "availability": "Unity 7 Beta 7000.0.0b4+ · Windows Standalone",
+      "finding": "玩家构建可选择 Zstd；Unity 报告相较 LZ4 缩小 15%–30%，内容目录可通过 C# 使用，Entities 项目可自动选择。",
+      "analysis": "这些是厂商测试结果且只覆盖 Windows Standalone。它值得进入项目级 A/B，但 beta 可用范围、内容目录 API 与 DirectStorage 实际路径都应按目标版本单独核验。",
+      "document": "zstandard-windows.md"
     },
     {
       "title": "GitHub 员工把 Copilot Skills 用在日常工程任务",

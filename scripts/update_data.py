@@ -14,11 +14,13 @@ NEWS_FEEDS = (
     ('GitHub Changelog', 'https://github.blog/changelog/feed/'),
     ('OpenAI', 'https://openai.com/news/rss.xml'),
     ('Unity Editor', 'https://discussions.unity.com/c/unity-editor/product-update/205.rss'),
+    ('Unity Official', 'https://discussions.unity.com/tag/official.rss'),
 )
 OPENAI_PUBLICATION_INDEX = 'https://openai.com/research/index/publication/'
 DEFAULT_NEWS_IMAGE = 'assets/article-images/news-official-release.svg'
 FEED_USER_AGENTS = {
     'Unity Editor': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131 Safari/537.36',
+    'Unity Official': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131 Safari/537.36',
 }
 NEWS_IMAGES = {
     'https://blog.github.com/open-source/git/highlights-from-git-2-98/': 'assets/article-images/news-git-298.svg',
@@ -30,6 +32,8 @@ NEWS_IMAGES = {
     'https://openai.com/index/gpt-ada-physics': 'assets/article-images/news-physics.svg',
     'https://openai.com/index/next-generation-game-development': 'assets/article-images/news-game-development.svg',
     'https://discussions.unity.com/t/unity-pipeline-1-2-0-is-out/1744535': 'assets/article-images/news-unity-pipeline.svg',
+    'https://discussions.unity.com/t/introducing-zstandard-compression-for-windows-players/1744522': 'assets/article-images/news-zstandard-windows.svg',
+    'https://discussions.unity.com/t/advanced-text-generator-in-textmesh-pro/1744544': 'assets/article-images/news-textmeshpro-atg.svg',
     'https://deploymentsafety.openai.com/gpt-ada': 'assets/article-images/news-gpt-ada-system-card.svg',
 }
 
