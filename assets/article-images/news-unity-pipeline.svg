@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
+  <title id="title">Unity Pipeline 1.2.0 可验证的游戏代理闭环</title>
+  <desc id="desc">黑白线稿概念图：代理命令连接到游戏视口，模拟点击返回命中对象，截图给出视口尺寸，构建配置可单独切换。</desc>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <path d="M24 0H0V24" fill="none" stroke="#343434" stroke-width="1"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0L10 5L0 10Z" fill="#f5f5f5"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="680" fill="#080808"/>
+  <circle cx="1000" cy="180" r="205" fill="#fff" opacity=".045"/>
+  <path d="M0 102H1200" stroke="#333"/>
+  <text x="64" y="64" fill="#f7f7f7" font-family="Inter,Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="3">UNITY PIPELINE / 1.2.0</text>
+  <text x="1136" y="64" fill="#aaa" font-family="Inter,Arial,sans-serif" font-size="15" text-anchor="end" letter-spacing="2">OBSERVE · ACT · VERIFY</text>
+
+  <rect x="64" y="146" width="430" height="350" rx="18" fill="#101010" stroke="#505050" stroke-width="2"/>
+  <rect x="64" y="146" width="430" height="46" rx="18" fill="#171717"/>
+  <path d="M64 176v16h430v-16" fill="#171717"/>
+  <circle cx="91" cy="169" r="5" fill="#777"/><circle cx="110" cy="169" r="5" fill="#777"/><circle cx="129" cy="169" r="5" fill="#777"/>
+  <text x="155" y="175" fill="#bcbcbc" font-family="Inter,Arial,sans-serif" font-size="13" letter-spacing="1">AGENT COMMANDS</text>
+  <text x="92" y="244" fill="#9b9b9b" font-family="monospace" font-size="17">$ capture game_view</text>
+  <text x="92" y="278" fill="#fff" font-family="monospace" font-size="16">gameViewWidth × gameViewHeight</text>
+  <path d="M92 302H458" stroke="#303030"/>
+  <text x="92" y="346" fill="#9b9b9b" font-family="monospace" font-size="16">$ runtime simulate_pointer</text>
+  <text x="92" y="380" fill="#fff" font-family="monospace" font-size="16">Hits → Button / GameObject</text>
+  <rect x="92" y="416" width="224" height="34" rx="5" fill="#f5f5f5"/>
+  <text x="105" y="439" fill="#111" font-family="monospace" font-size="14" font-weight="700">build activate_profile</text>
+  <text x="92" y="475" fill="#858585" font-family="Inter,Arial,sans-serif" font-size="13">explicit output · visible partial failures</text>
+
+  <path d="M515 321H592" fill="none" stroke="#f5f5f5" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="553" y="301" fill="#aaa" font-family="Inter,Arial,sans-serif" font-size="12" text-anchor="middle" letter-spacing="1">FEEDBACK</text>
+
+  <rect x="616" y="146" width="520" height="350" rx="18" fill="#101010" stroke="#505050" stroke-width="2"/>
+  <rect x="636" y="166" width="480" height="308" rx="8" fill="url(#grid)"/>
+  <path d="M683 414L812 325L1067 390L928 455Z" fill="#161616" stroke="#aaa" stroke-width="2"/>
+  <path d="M812 325V254L923 220L1067 270V390M812 254L923 288L1067 270M923 220V288M928 455V374" fill="none" stroke="#d8d8d8" stroke-width="2"/>
+  <path d="M718 385V319L785 276L839 309V365M718 319L777 339L839 309" fill="#0b0b0b" stroke="#f3f3f3" stroke-width="2"/>
+  <path d="M854 392V350L888 330L923 348V414" fill="#111" stroke="#777" stroke-width="2"/>
+  <circle cx="923" cy="348" r="17" fill="none" stroke="#fff" stroke-width="2"/>
+  <path d="M923 319V337M923 359V377M894 348H912M934 348H952" stroke="#fff" stroke-width="2"/>
+  <circle cx="923" cy="348" r="4" fill="#fff"/>
+  <path d="M944 335L1028 294" stroke="#fff" stroke-width="1.5" stroke-dasharray="5 6"/>
+  <rect x="983" y="224" width="105" height="36" rx="18" fill="#f5f5f5"/>
+  <text x="1035" y="247" fill="#111" font-family="Inter,Arial,sans-serif" font-size="13" font-weight="700" text-anchor="middle">HIT FOUND</text>
+  <text x="648" y="464" fill="#bdbdbd" font-family="Inter,Arial,sans-serif" font-size="12" letter-spacing="1.2">GAME VIEW · PROFILE READY · RESULT CHECKED</text>
+
+  <rect x="64" y="544" width="1072" height="76" rx="12" fill="#f3f3f3"/>
+  <text x="92" y="591" fill="#111" font-family="Inter,Arial,sans-serif" font-size="17" font-weight="700" letter-spacing="1.4">RELEASE CHECK</text>
+  <path d="M257 565V600" stroke="#aaa"/>
+  <text x="285" y="591" fill="#222" font-family="Inter,Arial,sans-serif" font-size="15">Editor 6000.3 users: upgrade to 6000.3.11f1 or later before Pipeline 1.2.0</text>
+</svg>

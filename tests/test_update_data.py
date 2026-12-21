@@ -7,7 +7,7 @@ import unittest
 from unittest.mock import patch
 from pathlib import Path
 
-from scripts.update_data import NEWS_FEEDS, NEWS_IMAGES, article_image_manifest, news_items, prune_report_archive, select_news_items
+from scripts.update_data import FEED_USER_AGENTS, NEWS_FEEDS, NEWS_IMAGES, article_image_manifest, news_items, prune_report_archive, select_news_items
 
 
 class ReportArchiveTests(unittest.TestCase):
@@ -125,7 +125,7 @@ class ReportArchiveTests(unittest.TestCase):
                   </entry>
                 </feed>'''
 
-                with patch('scripts.update_data.text', side_effect=[atom, '', '']):
+                with patch('scripts.update_data.text', side_effect=[atom, '', '', '']):
                     items = news_items([])
 
                 self.assertEqual(len(items), 1)
@@ -151,7 +151,7 @@ class ReportArchiveTests(unittest.TestCase):
                   </entry>
                 </feed>'''
 
-                with patch('scripts.update_data.text', side_effect=[atom, '', '']):
+                with patch('scripts.update_data.text', side_effect=[atom, '', '', '']):
                     items = news_items([])
 
                 self.assertEqual(len(items), 1)
@@ -172,7 +172,7 @@ class ReportArchiveTests(unittest.TestCase):
           </item>
         </channel></rss>'''
 
-        with patch('scripts.update_data.text', side_effect=[rss, '', '']):
+        with patch('scripts.update_data.text', side_effect=[rss, '', '', '']):
             items = news_items([])
 
         self.assertEqual(len(items), 1)
@@ -191,7 +191,7 @@ class ReportArchiveTests(unittest.TestCase):
           </item>
         </channel></rss>"""
 
-        with patch('scripts.update_data.text', side_effect=['', '', openai_feed]):
+        with patch('scripts.update_data.text', side_effect=['', '', openai_feed, '']):
             items = news_items([])
 
         self.assertEqual(len(items), 1)
@@ -206,9 +206,28 @@ class ReportArchiveTests(unittest.TestCase):
             <description>Focused issue timeline and draft issue status.</description>
           </item></channel></rss>"""
 
-        with patch('scripts.update_data.text', side_effect=['', changelog_feed, '']):
+        with patch('scripts.update_data.text', side_effect=['', changelog_feed, '', '']):
             items = news_items([])
 
+        self.assertEqual(items[0]['url'], url)
+        self.assertEqual(items[0]['image'], NEWS_IMAGES[url])
+        self.assertTrue((Path(__file__).resolve().parents[1] / items[0]['image']).is_file())
+
+    def test_unity_pipeline_release_uses_local_illustration(self):
+        url = 'https://discussions.unity.com/t/unity-pipeline-1-2-0-is-out/1744535'
+        feed_url = 'https://discussions.unity.com/c/unity-editor/product-update/205.rss'
+        self.assertIn(('Unity Editor', feed_url), NEWS_FEEDS)
+        unity_feed = f"""<rss version="2.0"><channel>
+          <item><title>Unity Pipeline 1.2.0 is out</title>
+            <link>{url}</link><pubDate>Mon, 21 Dec 2026 17:27:23 GMT</pubDate>
+            <description>New runtime simulate_pointer, Game view details, and build activate_profile.</description>
+          </item></channel></rss>"""
+
+        with patch('scripts.update_data.text', side_effect=['', '', '', unity_feed]) as fetch:
+            items = news_items([])
+
+        self.assertEqual(fetch.call_args_list[-1].args, (feed_url, FEED_USER_AGENTS['Unity Editor']))
+        self.assertEqual(items[0]['source'], 'Unity Editor')
         self.assertEqual(items[0]['url'], url)
         self.assertEqual(items[0]['image'], NEWS_IMAGES[url])
         self.assertTrue((Path(__file__).resolve().parents[1] / items[0]['image']).is_file())
@@ -218,8 +237,8 @@ class ReportArchiveTests(unittest.TestCase):
         payload = json.loads((root / 'data' / 'daily-research-2026-12-21.json').read_text(encoding='utf-8'))
         stories = payload['stories']
         self.assertEqual(payload['date'], '2026-12-21')
-        self.assertEqual(len(stories), 9)
-        self.assertEqual({story['source'] for story in stories}, {'GitHub Blog', 'GitHub Changelog', 'OpenAI · Science', 'OpenAI', 'Unity Multiplayer'})
+        self.assertEqual(len(stories), 10)
+        self.assertEqual({story['source'] for story in stories}, {'GitHub Blog', 'GitHub Changelog', 'OpenAI · Science', 'OpenAI', 'Unity Multiplayer', 'Unity Editor'})
         for story in stories:
             self.assertTrue(story['url'].startswith(('https://blog.github.com/', 'https://openai.com/', 'https://discussions.unity.com/')))
             self.assertTrue((root / story['image']).is_file())

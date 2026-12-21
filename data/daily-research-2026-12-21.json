@@ -36,6 +36,17 @@
       "document": "git-298.md"
     },
     {
+      "title": "Unity Pipeline 1.2.0：游戏代理的点击、视口与构建更可核验",
+      "source": "Unity Editor",
+      "published_at": "2026-12-21T17:27:23Z",
+      "url": "https://discussions.unity.com/t/unity-pipeline-1-2-0-is-out/1744535",
+      "image": "assets/article-images/news-unity-pipeline.svg",
+      "availability": "Unity Pipeline 1.2.0 · 6000.3 项目需 6000.3.11f1+",
+      "finding": "模拟点击返回命中对象并提示无命中；Game view 返回宽高；Build Profile 可在不构建时切换，失败与截断也有更多提示。",
+      "analysis": "这是编辑器自动化可观测性的工程更新，不是新引擎版本或独立 agent 基准；升级需处理 asmdef、测试框架依赖、instanceId 字符串与 0.x 迁移。",
+      "document": "unity-pipeline-120.md"
+    },
+    {
       "title": "GitHub 员工把 Copilot Skills 用在日常工程任务",
       "source": "GitHub Blog",
       "published_at": "2026-12-21T16:00:00Z",

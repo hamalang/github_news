@@ -11,7 +11,11 @@ NEWS_FEEDS = (
     ('GitHub Blog', 'https://github.blog/feed/'),
     ('GitHub Changelog', 'https://github.blog/changelog/feed/'),
     ('OpenAI', 'https://openai.com/news/rss.xml'),
+    ('Unity Editor', 'https://discussions.unity.com/c/unity-editor/product-update/205.rss'),
 )
+FEED_USER_AGENTS = {
+    'Unity Editor': 'Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 Chrome/131 Safari/537.36',
+}
 NEWS_IMAGES = {
     'https://blog.github.com/open-source/git/highlights-from-git-2-98/': 'assets/article-images/news-git-298.svg',
     'https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/': 'assets/article-images/news-copilot-skills.svg',
@@ -21,6 +25,7 @@ NEWS_IMAGES = {
     'https://openai.com/index/voyager': 'assets/article-images/news-voyager.svg',
     'https://openai.com/index/gpt-ada-physics': 'assets/article-images/news-physics.svg',
     'https://openai.com/index/next-generation-game-development': 'assets/article-images/news-game-development.svg',
+    'https://discussions.unity.com/t/unity-pipeline-1-2-0-is-out/1744535': 'assets/article-images/news-unity-pipeline.svg',
 }
 
 def api(url, token=None):
@@ -32,9 +37,9 @@ def api(url, token=None):
     except (urllib.error.HTTPError, urllib.error.URLError, TimeoutError) as exc:
         print('warning:', url, exc, file=sys.stderr); return None
 
-def text(url):
+def text(url, user_agent=UA):
     try:
-        with urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': UA}), timeout=25) as r:
+        with urllib.request.urlopen(urllib.request.Request(url, headers={'User-Agent': user_agent}), timeout=25) as r:
             return r.read().decode('utf-8', errors='replace')
     except (urllib.error.HTTPError, urllib.error.URLError, TimeoutError) as exc:
         print('warning:', url, exc, file=sys.stderr); return ''
@@ -138,7 +143,7 @@ def select_news_items(items, limit=8):
 def news_items(previous=None):
     items = []
     for source, feed_url in NEWS_FEEDS:
-        payload = text(feed_url)
+        payload = text(feed_url, FEED_USER_AGENTS.get(source, UA))
         if not payload:
             continue
         try:
@@ -195,13 +200,13 @@ def build_analysis(projects, trends, news, generated, total_stars, stars_delta):
     today = generated.date().isoformat()
     today_news = [item for item in news if item.get('published_at', '')[:10] == today]
     if today_news:
-        sources = len({item.get('source') for item in today_news})
-        news_text = f"GitHub Blog、Changelog 与 OpenAI 官方源今天（UTC）共收录 {len(today_news)} 条，涉及 {sources} 个来源。"
+        sources = '、'.join(sorted({item.get('source', '官方来源') for item in today_news}))
+        news_text = f"{sources} 官方源今天（UTC）共收录 {len(today_news)} 条。"
     elif news:
         newest_news_date = max(item.get('published_at', '')[:10] for item in news)
-        news_text = f"追踪的 GitHub 与 OpenAI 官方新闻源今天（UTC）暂无新文章；最新收录日期为 {newest_news_date}。"
+        news_text = f"追踪的 GitHub、OpenAI 与 Unity 官方新闻源今天（UTC）暂无新文章；最新收录日期为 {newest_news_date}。"
     else:
-        news_text = '当前没有可读取的 GitHub 或 OpenAI 官方新闻。'
+        news_text = '当前没有可读取的 GitHub、OpenAI 或 Unity 官方新闻。'
 
     totals_text = (
         f"{len(projects)} 个观察项目累计 {total_stars:,} Stars，"
