@@ -198,12 +198,27 @@ class ReportArchiveTests(unittest.TestCase):
         self.assertEqual(items[0]['source'], 'OpenAI')
         self.assertEqual(items[0]['image'], NEWS_IMAGES['https://openai.com/index/voyager'])
 
+    def test_issue_timeline_changelog_uses_its_local_illustration(self):
+        url = 'https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status/'
+        changelog_feed = f"""<rss version="2.0"><channel>
+          <item><title>Issue timeline preview on by default and draft issue status</title>
+            <link>{url}</link><pubDate>Mon, 21 Dec 2026 18:07:50 GMT</pubDate>
+            <description>Focused issue timeline and draft issue status.</description>
+          </item></channel></rss>"""
+
+        with patch('scripts.update_data.text', side_effect=['', changelog_feed, '']):
+            items = news_items([])
+
+        self.assertEqual(items[0]['url'], url)
+        self.assertEqual(items[0]['image'], NEWS_IMAGES[url])
+        self.assertTrue((Path(__file__).resolve().parents[1] / items[0]['image']).is_file())
+
     def test_daily_research_has_source_linked_stories_and_local_art(self):
         root = Path(__file__).resolve().parents[1]
         payload = json.loads((root / 'data' / 'daily-research-2026-12-21.json').read_text(encoding='utf-8'))
         stories = payload['stories']
         self.assertEqual(payload['date'], '2026-12-21')
-        self.assertEqual(len(stories), 8)
+        self.assertEqual(len(stories), 9)
         self.assertEqual({story['source'] for story in stories}, {'GitHub Blog', 'GitHub Changelog', 'OpenAI · Science', 'OpenAI', 'Unity Multiplayer'})
         for story in stories:
             self.assertTrue(story['url'].startswith(('https://blog.github.com/', 'https://openai.com/', 'https://discussions.unity.com/')))
@@ -211,6 +226,8 @@ class ReportArchiveTests(unittest.TestCase):
             article = root / 'content' / 'daily-research' / payload['date'] / story['document']
             self.assertTrue(article.is_file())
             self.assertIn(story['url'], article.read_text(encoding='utf-8'))
+        self.assertIn('https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status/',
+                      {story['url'] for story in stories})
 
     def test_article_image_manifest_matches_all_deep_dives(self):
         root = Path(__file__).resolve().parents[1]

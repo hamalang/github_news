@@ -16,6 +16,7 @@ NEWS_IMAGES = {
     'https://blog.github.com/open-source/git/highlights-from-git-2-98/': 'assets/article-images/news-git-298.svg',
     'https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/': 'assets/article-images/news-copilot-skills.svg',
     'https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/': 'assets/article-images/news-gpt-ada-preview.svg',
+    'https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status/': 'assets/article-images/news-issue-timeline.svg',
     'https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion/': 'assets/article-images/news-sarif-webhook.svg',
     'https://openai.com/index/voyager': 'assets/article-images/news-voyager.svg',
     'https://openai.com/index/gpt-ada-physics': 'assets/article-images/news-physics.svg',

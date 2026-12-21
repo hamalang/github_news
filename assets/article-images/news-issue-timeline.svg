@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 405" role="img" aria-labelledby="title desc">
+  <title id="title">Issue timeline, draft issue handoff, and pull request merge status</title>
+  <desc id="desc">A focused issue timeline sits beside an activity history and a repository board with a collapsed Draft lane and a visible merge-status card.</desc>
+  <defs>
+    <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#fff" stroke-opacity=".045" stroke-width="1"/></pattern>
+    <linearGradient id="panel" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#222"/><stop offset="1" stop-color="#101010"/></linearGradient>
+  </defs>
+  <rect width="720" height="405" fill="#0b0b0b"/><rect width="720" height="405" fill="url(#grid)"/>
+  <path d="M31 31h658v343H31z" fill="none" stroke="#fff" stroke-opacity=".18"/>
+  <text x="52" y="60" fill="#f5f5f5" font-family="monospace" font-size="11" letter-spacing="2">ISSUE FLOW / 2026.12.21</text>
+  <text x="52" y="83" fill="#858585" font-family="monospace" font-size="9" letter-spacing="1.2">CONVERSATION · REVIEW · DELIVERY</text>
+  <path d="M52 103h616" stroke="#fff" stroke-opacity=".2"/>
+  <rect x="51" y="123" width="284" height="221" rx="4" fill="url(#panel)" stroke="#eee" stroke-opacity=".48"/>
+  <text x="70" y="148" fill="#eee" font-family="monospace" font-size="9" letter-spacing="1.4">FOCUSED TIMELINE</text>
+  <text x="70" y="171" fill="#bdbdbd" font-family="sans-serif" font-size="12">Issue #284 · onboarding flow</text>
+  <path d="M82 190v112" stroke="#ddd" stroke-opacity=".58" stroke-width="1.5"/>
+  <circle cx="82" cy="199" r="5" fill="#f1f1f1"/><circle cx="82" cy="237" r="5" fill="#9b9b9b"/><circle cx="82" cy="275" r="5" fill="#9b9b9b"/>
+  <rect x="98" y="188" width="215" height="24" rx="3" fill="#303030" stroke="#fff" stroke-opacity=".15"/>
+  <text x="109" y="204" fill="#f4f4f4" font-family="sans-serif" font-size="10">Issue opened · acceptance criteria</text>
+  <rect x="98" y="226" width="190" height="24" rx="3" fill="#292929" stroke="#fff" stroke-opacity=".12"/>
+  <text x="109" y="242" fill="#d7d7d7" font-family="sans-serif" font-size="10">Comment + linked mention</text>
+  <rect x="98" y="264" width="172" height="24" rx="3" fill="#292929" stroke="#fff" stroke-opacity=".12"/>
+  <text x="109" y="280" fill="#d7d7d7" font-family="sans-serif" font-size="10">Assignment · next step</text>
+  <rect x="98" y="302" width="215" height="23" rx="3" fill="none" stroke="#fff" stroke-opacity=".22" stroke-dasharray="4 4"/>
+  <text x="109" y="317" fill="#969696" font-family="monospace" font-size="8">FULL HISTORY → ACTIVITY PANEL</text>
+  <path d="M352 232h36" stroke="#d5d5d5" stroke-width="1.5" stroke-dasharray="4 4"/><path d="m382 226 7 6-7 6" fill="none" stroke="#d5d5d5" stroke-width="1.5"/>
+  <rect x="404" y="123" width="264" height="221" rx="4" fill="url(#panel)" stroke="#eee" stroke-opacity=".48"/>
+  <text x="424" y="148" fill="#eee" font-family="monospace" font-size="9" letter-spacing="1.4">REPOSITORY BOARD</text>
+  <rect x="423" y="162" width="226" height="33" rx="3" fill="#292929" stroke="#fff" stroke-opacity=".16"/>
+  <text x="436" y="183" fill="#ededed" font-family="monospace" font-size="9">DRAFT</text>
+  <path d="M610 176h20m-7-7 7 7-7 7" fill="none" stroke="#bbb" stroke-width="1.3"/>
+  <text x="436" y="215" fill="#999" font-family="monospace" font-size="8" letter-spacing="1">HUMAN REVIEW BEFORE WORK</text>
+  <rect x="423" y="230" width="226" height="94" rx="3" fill="#1b1b1b" stroke="#fff" stroke-opacity=".34"/>
+  <text x="438" y="251" fill="#d4d4d4" font-family="sans-serif" font-size="10">PR #91 · navigation refactor</text>
+  <path d="M438 261h194" stroke="#fff" stroke-opacity=".12"/>
+  <circle cx="446" cy="281" r="4" fill="#ececec"/><path d="m444 281 2 2 4-5" fill="none" stroke="#111" stroke-width="1"/>
+  <text x="458" y="284" fill="#f2f2f2" font-family="monospace" font-size="8">READY TO MERGE</text>
+  <text x="438" y="309" fill="#858585" font-family="sans-serif" font-size="9">Merge status · shown on new saved views</text>
+  <text x="52" y="363" fill="#777" font-family="monospace" font-size="8" letter-spacing="1.2">PREVIEW DEFAULTS · VERIFY SCOPE · KEEP A HUMAN HANDOFF</text>
+</svg>
