@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
+  <title id="title">AI intrusions at financial institutions: reach and evidence are not the same</title>
+  <desc id="desc">A monochrome graphic distinguishes Group-IB's reported reach across 54 financial organizations, separately counted confirmed bank and payment-firm compromises, and one unnamed 54-hour investigation whose 15.6 million reached records are not equivalent to confirmed bulk exfiltration.</desc>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#282828" stroke-width="1"/></pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#eee"/></marker>
+  </defs>
+  <rect width="1200" height="680" fill="#080808"/>
+  <rect width="1200" height="680" fill="url(#grid)" opacity=".3"/>
+  <path d="M0 110H1200" stroke="#444"/>
+  <text x="58" y="62" fill="#f3f3f3" font-family="Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="2">AI AGENTS / FINANCIAL INTRUSIONS</text>
+  <text x="1142" y="62" fill="#aaa" font-family="monospace" font-size="13" text-anchor="end">GROUP-IB · 10 DEC 2026</text>
+  <text x="58" y="150" fill="#888" font-family="monospace" font-size="12" letter-spacing="1.2">54 “REACHED” ≠ 54 CONFIRMED BREACHES · PRIVATE VENDOR INVESTIGATIONS</text>
+  <rect x="58" y="181" width="310" height="350" rx="14" fill="#eee"/>
+  <text x="84" y="220" fill="#222" font-family="Arial,sans-serif" font-size="16" font-weight="700">GROUP-IB · FINANCIAL FIRMS</text>
+  <text x="84" y="298" fill="#111" font-family="Arial,sans-serif" font-size="56" font-weight="700">1 → 54</text>
+  <text x="84" y="338" fill="#444" font-family="Arial,sans-serif" font-size="14">evidence of AI-driven intrusions</text>
+  <path d="M86 372H340" stroke="#aaa"/>
+  <text x="84" y="407" fill="#222" font-family="Arial,sans-serif" font-size="13">1 organisation · first half 2026</text>
+  <text x="84" y="435" fill="#222" font-family="Arial,sans-serif" font-size="13">54 reached · Aug–early Dec 2026</text>
+  <rect x="84" y="463" width="253" height="42" rx="6" fill="#171717"/>
+  <text x="210" y="489" fill="#eee" font-family="monospace" font-size="11" text-anchor="middle">GROUP-IB’S OWN CASE COUNTS</text>
+  <path d="M383 354H417" fill="none" stroke="#eee" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="439" y="181" width="330" height="350" rx="14" fill="#111" stroke="#777"/>
+  <text x="463" y="220" fill="#ddd" font-family="Arial,sans-serif" font-size="16" font-weight="700">SEPARATE BANK / PAYMENTS COUNT</text>
+  <text x="463" y="265" fill="#eee" font-family="monospace" font-size="13">10 BANKS + 16 PAYMENT FIRMS REACHED</text>
+  <rect x="463" y="292" width="282" height="77" rx="8" fill="#eee"/>
+  <text x="483" y="325" fill="#111" font-family="Arial,sans-serif" font-size="14" font-weight="700">CONFIRMED OWN-SYSTEM</text>
+  <text x="483" y="350" fill="#222" font-family="monospace" font-size="14">6 banks + 9 payment firms</text>
+  <text x="463" y="404" fill="#aaa" font-family="Arial,sans-serif" font-size="12">Other categories include partial keys,</text>
+  <text x="463" y="427" fill="#aaa" font-family="Arial,sans-serif" font-size="12">unverified attacker files and partner access.</text>
+  <path d="M463 452H744" stroke="#555"/>
+  <text x="463" y="483" fill="#eee" font-family="monospace" font-size="11">NOT A SECTOR-WIDE BREACH RATE</text>
+  <path d="M783 354H817" fill="none" stroke="#eee" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="839" y="181" width="303" height="350" rx="14" fill="#111" stroke="#777"/>
+  <text x="863" y="220" fill="#ddd" font-family="Arial,sans-serif" font-size="16" font-weight="700">ONE UNNAMED INVESTIGATION</text>
+  <circle cx="920" cy="302" r="45" fill="#eee"/>
+  <text x="920" y="308" fill="#111" font-family="monospace" font-size="14" font-weight="700" text-anchor="middle">54 h</text>
+  <text x="982" y="295" fill="#eee" font-family="Arial,sans-serif" font-size="13">agent activity</text>
+  <text x="982" y="319" fill="#aaa" font-family="Arial,sans-serif" font-size="11">logs recovered by Group-IB</text>
+  <text x="863" y="390" fill="#eee" font-family="Arial,sans-serif" font-size="19" font-weight="700">15.6M records “reached”</text>
+  <text x="863" y="421" fill="#aaa" font-family="Arial,sans-serif" font-size="12">Not proof every row was copied</text>
+  <text x="863" y="444" fill="#aaa" font-family="Arial,sans-serif" font-size="12">No public victim name</text>
+  <rect x="863" y="468" width="255" height="36" rx="6" fill="#eee"/>
+  <text x="990" y="491" fill="#111" font-family="monospace" font-size="11" text-anchor="middle">REACH ≠ LOSS ≠ EXFILTRATION</text>
+  <path d="M58 568H1142" stroke="#555"/>
+  <text x="58" y="611" fill="#eee" font-family="monospace" font-size="13" letter-spacing="1">CYBER SIGNALS</text>
+  <circle cx="208" cy="606" r="3" fill="#aaa"/>
+  <text x="234" y="611" fill="#aaa" font-family="monospace" font-size="13" letter-spacing="1">FRAUD SIGNALS</text>
+  <circle cx="386" cy="606" r="3" fill="#aaa"/>
+  <text x="412" y="611" fill="#aaa" font-family="monospace" font-size="13" letter-spacing="1">PAYMENT CONTINUITY</text>
+  <text x="1142" y="611" fill="#777" font-family="Arial,sans-serif" font-size="11" text-anchor="end">“CYBER RUN” IS A SCENARIO, NOT A FORECAST</text>
+</svg>
