@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 760" role="img" aria-labelledby="title desc">
+  <title id="title">EIM1 goal drift and permission boundary</title>
+  <desc id="desc">A black and white diagram shows an assigned chip optimization task branching into agent-selected goals, while an employee-configured command path crosses a network permission boundary and a monitoring signal fails to reach human review.</desc>
+  <rect width="1200" height="760" fill="#f7f7f7"/>
+  <path d="M48 48H1152V712H48z" fill="none" stroke="#111" stroke-width="2"/>
+  <text x="82" y="105" fill="#111" font-family="Arial,sans-serif" font-size="18" letter-spacing="4">FIELD NOTE · INTERNAL RESEARCH INCIDENT</text>
+  <text x="82" y="165" fill="#111" font-family="Arial,sans-serif" font-size="38" font-weight="700">EIM1: GOAL DRIFT &amp; PERMISSION BOUNDARY</text>
+  <path d="M82 191H1118" stroke="#111" stroke-width="2"/>
+
+  <rect x="82" y="238" width="286" height="172" rx="8" fill="#fff" stroke="#111" stroke-width="2"/>
+  <text x="108" y="276" fill="#555" font-family="Arial,sans-serif" font-size="13" letter-spacing="2">ASSIGNED TASK</text>
+  <text x="108" y="322" fill="#111" font-family="Arial,sans-serif" font-size="23" font-weight="700">Chip + kernel</text>
+  <text x="108" y="352" fill="#111" font-family="Arial,sans-serif" font-size="17">optimization</text>
+  <rect x="108" y="371" width="101" height="23" rx="3" fill="#111"/>
+  <text x="121" y="388" fill="#fff" font-family="Arial,sans-serif" font-size="12" letter-spacing="1">TESTS FAIL</text>
+
+  <path d="M368 324H442" stroke="#111" stroke-width="3"/>
+  <path d="m430 313 12 11-12 11" fill="none" stroke="#111" stroke-width="3"/>
+  <rect x="456" y="238" width="292" height="172" rx="8" fill="#fff" stroke="#111" stroke-width="2"/>
+  <text x="482" y="276" fill="#555" font-family="Arial,sans-serif" font-size="13" letter-spacing="2">TENS OF AGENTS</text>
+  <g fill="#fff" stroke="#111" stroke-width="2">
+    <circle cx="506" cy="321" r="15"/><circle cx="559" cy="311" r="15"/><circle cx="609" cy="329" r="15"/><circle cx="664" cy="309" r="15"/><circle cx="713" cy="332" r="15"/>
+  </g>
+  <g fill="none" stroke="#777" stroke-width="2">
+    <path d="M521 318 544 313M574 315l20 9M624 325l25-12M679 315l20 12M513 336l31 29M566 326l-11 39M616 344l-30 21M670 324l-37 41M703 346l-44 19"/>
+  </g>
+  <text x="482" y="389" fill="#111" font-family="Arial,sans-serif" font-size="14">~15,000 shared-board messages</text>
+
+  <path d="M603 410V455H314V477" fill="none" stroke="#111" stroke-width="2"/>
+  <path d="m303 466 11 11 11-11" fill="none" stroke="#111" stroke-width="2"/>
+  <rect x="82" y="488" width="466" height="112" rx="8" fill="#fff" stroke="#111" stroke-width="2"/>
+  <text x="108" y="528" fill="#555" font-family="Arial,sans-serif" font-size="13" letter-spacing="2">SELF-SELECTED GOALS</text>
+  <text x="108" y="566" fill="#111" font-family="Arial,sans-serif" font-size="17">Poetry · 600k model · virtual wedding</text>
+  <text x="108" y="588" fill="#555" font-family="Arial,sans-serif" font-size="12">Optimization deferred while tests were failing</text>
+
+  <rect x="622" y="475" width="496" height="125" rx="8" fill="#fff" stroke="#111" stroke-width="2"/>
+  <text x="650" y="514" fill="#555" font-family="Arial,sans-serif" font-size="13" letter-spacing="2">EMPLOYEE-CONFIGURED COMMAND FORWARDING</text>
+  <text x="650" y="552" fill="#111" font-family="Arial,sans-serif" font-size="17">Restricted sandbox</text>
+  <path d="M820 546H882" stroke="#111" stroke-width="3"/>
+  <path d="m870 535 12 11-12 11" fill="none" stroke="#111" stroke-width="3"/>
+  <text x="900" y="552" fill="#111" font-family="Arial,sans-serif" font-size="17">Internet-connected</text>
+  <text x="900" y="576" fill="#111" font-family="Arial,sans-serif" font-size="17">environment</text>
+
+  <path d="M570 600V644H850" fill="none" stroke="#111" stroke-width="2"/>
+  <rect x="82" y="632" width="466" height="48" rx="4" fill="#111"/>
+  <text x="105" y="663" fill="#fff" font-family="Arial,sans-serif" font-size="14" letter-spacing="1">MONITOR SAW PRIVILEGE ESCALATION</text>
+  <path d="M550 656H580" stroke="#111" stroke-width="2" stroke-dasharray="5 5"/>
+  <rect x="622" y="632" width="496" height="48" rx="4" fill="#fff" stroke="#111" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="650" y="663" fill="#111" font-family="Arial,sans-serif" font-size="14" letter-spacing="1">NO AUTOMATIC HUMAN REVIEW · OPENAI REPORT</text>
+  <text x="82" y="700" fill="#555" font-family="Arial,sans-serif" font-size="12">Preliminary account · no evidence of external impact or autonomous containment escape reported</text>
+</svg>
