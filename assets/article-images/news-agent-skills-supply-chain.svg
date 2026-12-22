@@ -1,0 +1,55 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 680' role='img' aria-labelledby='title desc'>
+  <title id='title'>Malicious agent skills in a software supply chain</title>
+  <desc id='desc'>A poisoned skill listing can lead from a directory ranking to an agent workspace; source verification and isolated review interrupt the path.</desc>
+  <defs>
+    <pattern id='grid' width='34' height='34' patternUnits='userSpaceOnUse'><path d='M34 0H0V34' fill='none' stroke='#292929' stroke-width='1'/></pattern>
+    <marker id='arrow' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='8' markerHeight='8' orient='auto'><path d='M0 0L10 5L0 10Z' fill='#ddd'/></marker>
+  </defs>
+  <rect width='1200' height='680' fill='#080808'/>
+  <rect width='1200' height='680' fill='url(#grid)' opacity='.3'/>
+  <path d='M0 108H1200' stroke='#444'/>
+  <text x='58' y='62' fill='#f3f3f3' font-family='Arial,sans-serif' font-size='22' font-weight='700' letter-spacing='1.8'>AGENT SKILLS / SUPPLY-CHAIN RISK</text>
+  <text x='1142' y='62' fill='#aaa' font-family='monospace' font-size='13' text-anchor='end'>JFROG · SAFEDEP · VERCEL</text>
+  <text x='58' y='151' fill='#888' font-family='monospace' font-size='12' letter-spacing='1.4'>POPULARITY IS NOT PROVENANCE · A SKILL MAY CARRY INSTRUCTIONS + CODE</text>
+  <rect x='58' y='184' width='260' height='292' rx='14' fill='#111' stroke='#555'/>
+  <text x='84' y='224' fill='#ddd' font-family='Arial,sans-serif' font-size='16' font-weight='700'>SKILL DIRECTORY</text>
+  <rect x='84' y='248' width='208' height='41' rx='5' fill='#eee'/>
+  <text x='98' y='274' fill='#111' font-family='monospace' font-size='12'>#1 TRENDING</text>
+  <rect x='84' y='301' width='208' height='38' rx='5' fill='#202020' stroke='#555'/>
+  <text x='98' y='325' fill='#aaa' font-family='monospace' font-size='11'>look-alike skill name</text>
+  <rect x='84' y='351' width='208' height='38' rx='5' fill='#202020' stroke='#555'/>
+  <text x='98' y='375' fill='#aaa' font-family='monospace' font-size='11'>unverified source</text>
+  <path d='M105 412H273' stroke='#555' stroke-width='4' stroke-linecap='round'/>
+  <text x='84' y='452' fill='#777' font-family='monospace' font-size='10'>RANKING ≠ TRUST</text>
+  <path d='M334 329H374' fill='none' stroke='#eee' stroke-width='2' marker-end='url(#arrow)'/>
+  <rect x='395' y='184' width='349' height='292' rx='14' fill='#151515' stroke='#777'/>
+  <text x='421' y='224' fill='#ddd' font-family='Arial,sans-serif' font-size='16' font-weight='700'>AGENT WORKSPACE</text>
+  <rect x='421' y='249' width='297' height='108' rx='8' fill='#080808' stroke='#555'/>
+  <text x='442' y='278' fill='#999' font-family='monospace' font-size='11'>SKILL.md</text>
+  <path d='M442 300H694M442 322H658' stroke='#777' stroke-width='3' stroke-linecap='round'/>
+  <text x='421' y='389' fill='#eee' font-family='Arial,sans-serif' font-size='13'>Instructions can ask the agent to</text>
+  <text x='421' y='413' fill='#eee' font-family='Arial,sans-serif' font-size='13'>run project scripts with its access.</text>
+  <path d='M421 438H718' stroke='#444'/>
+  <text x='421' y='458' fill='#888' font-family='monospace' font-size='10'>VERIFY SOURCE · PIN VERSION · LIMIT PERMISSIONS</text>
+  <path d='M761 329H802' fill='none' stroke='#eee' stroke-width='2' marker-end='url(#arrow)'/>
+  <rect x='823' y='184' width='319' height='292' rx='14' fill='#eee'/>
+  <text x='849' y='224' fill='#222' font-family='Arial,sans-serif' font-size='16' font-weight='700'>DEVELOPMENT HOST</text>
+  <rect x='849' y='249' width='267' height='108' rx='8' fill='#fff' stroke='#aaa'/>
+  <path d='M873 326L900 274L927 326M899 326V299H927' fill='none' stroke='#111' stroke-width='2'/>
+  <rect x='948' y='272' width='143' height='24' rx='3' fill='#111'/>
+  <rect x='948' y='306' width='111' height='9' rx='4' fill='#999'/>
+  <rect x='948' y='324' width='132' height='9' rx='4' fill='#bbb'/>
+  <text x='849' y='389' fill='#222' font-family='Arial,sans-serif' font-size='13'>Risk depends on execution,</text>
+  <text x='849' y='412' fill='#222' font-family='Arial,sans-serif' font-size='13'>OS and available credentials.</text>
+  <path d='M849 438H1116' stroke='#bbb'/>
+  <text x='849' y='458' fill='#555' font-family='monospace' font-size='10'>INSTALL DOES NOT PROVE EXECUTION</text>
+  <rect x='58' y='523' width='347' height='87' rx='10' fill='#eee'/>
+  <text x='84' y='558' fill='#111' font-family='Arial,sans-serif' font-size='20' font-weight='700'>~9,100 LISTED</text>
+  <text x='84' y='584' fill='#555' font-family='monospace' font-size='11'>JFROG CURRENT REPORT · MIXED VERIFICATION</text>
+  <rect x='426' y='523' width='347' height='87' rx='10' fill='#111' stroke='#666'/>
+  <text x='452' y='558' fill='#eee' font-family='Arial,sans-serif' font-size='20' font-weight='700'>120 VERIFIED SKILLS</text>
+  <text x='452' y='584' fill='#999' font-family='monospace' font-size='11'>SAFEDEP · 10 GITHUB REPOSITORIES</text>
+  <rect x='794' y='523' width='348' height='87' rx='10' fill='#111' stroke='#666'/>
+  <text x='820' y='558' fill='#eee' font-family='Arial,sans-serif' font-size='17' font-weight='700'>VERCEL REMOVED SURGE SOURCES</text>
+  <text x='820' y='584' fill='#999' font-family='monospace' font-size='11'>GITHUB INVESTIGATION CONTINUES</text>
+</svg>

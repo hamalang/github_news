@@ -1,0 +1,48 @@
+<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 1200 680' role='img' aria-labelledby='title desc'>
+  <title id='title'>OpenAI Voyager and GPT-Ada preview</title>
+  <desc id='desc'>An invitation-only frontier model program connects a game-development pipeline with engineering tasks; results are early company-reported examples.</desc>
+  <defs>
+    <pattern id='grid' width='32' height='32' patternUnits='userSpaceOnUse'><path d='M32 0H0V32' fill='none' stroke='#292929' stroke-width='1'/></pattern>
+    <marker id='arrow' viewBox='0 0 10 10' refX='8' refY='5' markerWidth='8' markerHeight='8' orient='auto'><path d='M0 0L10 5L0 10Z' fill='#ddd'/></marker>
+  </defs>
+  <rect width='1200' height='680' fill='#080808'/>
+  <rect width='1200' height='680' fill='url(#grid)' opacity='.3'/>
+  <path d='M0 108H1200' stroke='#444'/>
+  <text x='58' y='62' fill='#f3f3f3' font-family='Arial,sans-serif' font-size='23' font-weight='700' letter-spacing='2'>OPENAI VOYAGER / GPT-ADA</text>
+  <text x='1142' y='62' fill='#aaa' font-family='monospace' font-size='13' text-anchor='end'>21 DEC 2026 · PREVIEW</text>
+  <text x='58' y='150' fill='#888' font-family='monospace' font-size='12' letter-spacing='1.4'>SELECT ENTERPRISE PARTNERS · EARLY RESEARCH RESULTS</text>
+  <rect x='58' y='180' width='294' height='315' rx='14' fill='#111' stroke='#555'/>
+  <text x='84' y='220' fill='#ddd' font-family='Arial,sans-serif' font-size='16' font-weight='700'>IDEA + REFERENCES</text>
+  <rect x='84' y='245' width='242' height='108' rx='8' fill='#181818' stroke='#555'/>
+  <path d='M103 326L150 271L178 306L205 279L306 326Z' fill='none' stroke='#ddd' stroke-width='2'/>
+  <circle cx='277' cy='268' r='9' fill='#eee'/>
+  <path d='M103 372H300M103 396H267M103 420H291' stroke='#555' stroke-width='4' stroke-linecap='round'/>
+  <text x='84' y='467' fill='#999' font-family='monospace' font-size='10'>CONCEPT ART · GAMEPLAY · CODE</text>
+  <path d='M366 337H405' fill='none' stroke='#eee' stroke-width='2' marker-end='url(#arrow)'/>
+  <rect x='426' y='180' width='347' height='315' rx='14' fill='#eee'/>
+  <text x='599' y='220' fill='#222' font-family='Arial,sans-serif' font-size='16' font-weight='700' text-anchor='middle'>GPT-ADA IN CODEX</text>
+  <circle cx='599' cy='323' r='69' fill='#111'/>
+  <path d='M560 323H638M599 284V362M572 296L626 350M626 296L572 350' stroke='#eee' stroke-width='2'/>
+  <text x='599' y='327' fill='#fff' font-family='monospace' font-size='12' font-weight='700' text-anchor='middle'>MODEL</text>
+  <text x='599' y='421' fill='#333' font-family='Arial,sans-serif' font-size='13' text-anchor='middle'>BUILD · INSPECT · ITERATE</text>
+  <path d='M787 337H826' fill='none' stroke='#eee' stroke-width='2' marker-end='url(#arrow)'/>
+  <rect x='847' y='180' width='295' height='315' rx='14' fill='#111' stroke='#777'/>
+  <text x='873' y='220' fill='#ddd' font-family='Arial,sans-serif' font-size='16' font-weight='700'>EARLY WORKFLOWS</text>
+  <rect x='873' y='245' width='243' height='80' rx='8' fill='#eee'/>
+  <path d='M894 299L925 264L948 293L968 277L1000 307' fill='none' stroke='#111' stroke-width='2'/>
+  <text x='1014' y='276' fill='#111' font-family='monospace' font-size='11'>UNREAL</text>
+  <text x='1014' y='298' fill='#555' font-family='monospace' font-size='10'>PROTOTYPE</text>
+  <rect x='873' y='343' width='243' height='80' rx='8' fill='#171717' stroke='#555'/>
+  <path d='M900 400V372H927V400M933 400V360H960V400M966 400V379H993V400' fill='none' stroke='#ddd' stroke-width='2'/>
+  <text x='1008' y='376' fill='#ddd' font-family='monospace' font-size='11'>ENGINEERING</text>
+  <text x='1008' y='398' fill='#999' font-family='monospace' font-size='10'>SIMULATED</text>
+  <rect x='58' y='536' width='347' height='77' rx='10' fill='#eee'/>
+  <text x='84' y='569' fill='#111' font-family='Arial,sans-serif' font-size='20' font-weight='700'>TWO GAME PROJECTS</text>
+  <text x='84' y='592' fill='#555' font-family='monospace' font-size='11'>OPENAI-REPORTED CASES</text>
+  <rect x='426' y='536' width='347' height='77' rx='10' fill='#111' stroke='#666'/>
+  <text x='452' y='569' fill='#eee' font-family='Arial,sans-serif' font-size='18' font-weight='700'>INVITATION ONLY</text>
+  <text x='452' y='592' fill='#999' font-family='monospace' font-size='11'>NO GENERAL MODEL ACCESS</text>
+  <rect x='794' y='536' width='348' height='77' rx='10' fill='#111' stroke='#666'/>
+  <text x='820' y='569' fill='#eee' font-family='Arial,sans-serif' font-size='17' font-weight='700'>CRITICAL CYBER CAPABILITY</text>
+  <text x='820' y='592' fill='#999' font-family='monospace' font-size='11'>OPENAI PREPAREDNESS CLASSIFICATION</text>
+</svg>
