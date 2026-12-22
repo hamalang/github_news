@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
+  <title id="title">AP and FRONTLINE supervised scam-baiting agent experiment</title>
+  <desc id="desc">Three AI personas engaged suspected scam accounts under human supervision and surfaced cryptocurrency wallet and social-account leads for investigators. Lead counts are not a fraud-prevention success rate.</desc>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#292929" stroke-width="1"/></pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#ddd"/></marker>
+  </defs>
+  <rect width="1200" height="680" fill="#080808"/>
+  <rect width="1200" height="680" fill="url(#grid)" opacity=".3"/>
+  <path d="M0 106H1200" stroke="#444"/>
+  <text x="58" y="63" fill="#f3f3f3" font-family="Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="2">AP × FRONTLINE / SCAM-BAITING AGENTS</text>
+  <text x="1140" y="63" fill="#999" font-family="monospace" font-size="13" text-anchor="end">21 DEC 2026 · FIELD REPORT</text>
+  <rect x="58" y="145" width="286" height="350" rx="15" fill="#111" stroke="#555"/>
+  <text x="84" y="183" fill="#888" font-family="monospace" font-size="12" letter-spacing="1.4">THREE AGENT PERSONAS</text>
+  <g fill="none" stroke="#ddd" stroke-width="2">
+    <circle cx="111" cy="235" r="19"/><path d="M81 293Q84 262 111 262Q138 262 141 293Z"/>
+    <circle cx="201" cy="235" r="19"/><path d="M171 293Q174 262 201 262Q228 262 231 293Z"/>
+    <circle cx="291" cy="235" r="19"/><path d="M261 293Q264 262 291 262Q318 262 321 293Z"/>
+  </g>
+  <text x="111" y="321" fill="#eee" font-family="Arial,sans-serif" font-size="13" text-anchor="middle">DOROTHY</text>
+  <text x="201" y="321" fill="#eee" font-family="Arial,sans-serif" font-size="13" text-anchor="middle">KAREN</text>
+  <text x="291" y="321" fill="#eee" font-family="Arial,sans-serif" font-size="13" text-anchor="middle">TRAVIS</text>
+  <path d="M84 353H318" stroke="#3d3d3d"/>
+  <text x="84" y="388" fill="#aaa" font-family="Arial,sans-serif" font-size="13">Profiles designed to draw</text>
+  <text x="84" y="410" fill="#aaa" font-family="Arial,sans-serif" font-size="13">suspected fraud approaches</text>
+  <text x="84" y="458" fill="#777" font-family="monospace" font-size="10">BUILT FOR AP / FRONTLINE BY FORENSWISS</text>
+  <path d="M358 318H403" fill="none" stroke="#ddd" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="423" y="145" width="330" height="350" rx="15" fill="#111" stroke="#555"/>
+  <text x="449" y="183" fill="#888" font-family="monospace" font-size="12" letter-spacing="1.4">LIVE CONVERSATIONS</text>
+  <rect x="449" y="207" width="278" height="164" rx="9" fill="#171717" stroke="#444"/>
+  <path d="M469 232H637Q649 232 649 244V273Q649 285 637 285H520L497 303V285H481Q469 285 469 273Z" fill="#202020" stroke="#777"/>
+  <path d="M535 316H707Q719 316 719 328V345Q719 357 707 357H595L575 370V357H547Q535 357 535 345Z" fill="#eee"/>
+  <path d="M487 252H620M487 266H590M552 334H693M552 345H650" stroke="#999" stroke-width="4" stroke-linecap="round"/>
+  <circle cx="478" cy="411" r="12" fill="none" stroke="#eee" stroke-width="2"/>
+  <path d="M472 411L477 416L485 406" fill="none" stroke="#eee" stroke-width="2"/>
+  <text x="500" y="408" fill="#eee" font-family="Arial,sans-serif" font-size="13" font-weight="700">Human-supervised</text>
+  <text x="500" y="431" fill="#999" font-family="Arial,sans-serif" font-size="12">No payments · no inducement</text>
+  <text x="449" y="468" fill="#777" font-family="monospace" font-size="10">MESSAGING APPS · MULTIPLE MONTHS</text>
+  <path d="M767 318H811" fill="none" stroke="#ddd" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="831" y="145" width="311" height="350" rx="15" fill="#ededed"/>
+  <text x="857" y="183" fill="#555" font-family="monospace" font-size="12" letter-spacing="1.4">LEADS FOR REVIEW</text>
+  <text x="857" y="242" fill="#111" font-family="Arial,sans-serif" font-size="31" font-weight="700">51</text>
+  <text x="915" y="241" fill="#444" font-family="Arial,sans-serif" font-size="14">crypto wallet addresses</text>
+  <path d="M857 263H1116" stroke="#bbb"/>
+  <text x="857" y="310" fill="#111" font-family="Arial,sans-serif" font-size="27" font-weight="700">24+</text>
+  <text x="915" y="309" fill="#444" font-family="Arial,sans-serif" font-size="13">Facebook / WhatsApp accounts</text>
+  <path d="M857 331H1116" stroke="#bbb"/>
+  <text x="857" y="378" fill="#111" font-family="Arial,sans-serif" font-size="27" font-weight="700">144</text>
+  <text x="930" y="377" fill="#444" font-family="Arial,sans-serif" font-size="13">Telegram account leads</text>
+  <rect x="857" y="413" width="259" height="48" rx="5" fill="#d5d5d5"/>
+  <text x="986" y="443" fill="#222" font-family="Arial,sans-serif" font-size="12" font-weight="700" text-anchor="middle">REVIEWED BY INVESTIGATORS</text>
+  <path d="M58 548H1142" stroke="#444"/>
+  <text x="58" y="594" fill="#eee" font-family="Arial,sans-serif" font-size="19" font-weight="700" letter-spacing=".9">LEADS COLLECTED ≠ CONFIRMED LOSS PREVENTED</text>
+  <text x="58" y="626" fill="#999" font-family="monospace" font-size="12">NO CONTROL GROUP · NO REPORTED FALSE-POSITIVE RATE · HUMAN REVIEW REMAINS KEY</text>
+  <text x="1142" y="626" fill="#777" font-family="monospace" font-size="11" text-anchor="end">INVESTIGATIVE EXPERIMENT</text>
+</svg>
