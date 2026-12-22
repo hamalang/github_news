@@ -3,13 +3,17 @@
   "timezone": "UTC",
   "checked_at": "2026-12-22T02:46:53Z",
   "title": "12 月 22 日研究：模型评测、发布条件与协作工程",
-  "subtitle": "研究整理日期与原文发布日期分别标注；本期综合 Anthropic 的多智能体规范、对齐报告及 GitHub 的模型、通知更新。",
-  "coverage_note": "截至 2026-12-22 02:46 UTC，检查 GitHub、OpenAI 与 Unity 的五个官方 RSS、OpenAI Publication 索引，以及 Anthropic 官方 Newsroom 和 Alignment Blog。上述渠道暂未显示 12 月 22 日发布；Anthropic 的对齐研究、Claude 宪法更新和 GitHub 两则更新均标注为 12 月 21 日，保留各自原始日期。",
-  "thesis": "近期模型更新需要同时看能力、准入、行为证据与治理：GitHub 的 Copilot 公告给出使用和数据条件；Anthropic 公开了训练干预、对齐评测，并把多智能体协作规范写进 Claude 宪法。对齐评测与内部部署标记有相关性，但公司指出环境模拟、测试意识、偏差和稀有失效限制外推；宪法则是训练目标，不是自动保证。团队要把原则落实到授权、审批、监控和自己的回归测试。GitHub 通知修复同样需要用实际邮件头与偏好验收。",
+  "subtitle": "研究整理日期与原文发布日期分别标注；本期综合 Anthropic 的 Opus/Sonnet 发布、对齐报告、多智能体规范及 GitHub 更新。",
+  "coverage_note": "截至 2026-12-22 02:48 UTC，检查 GitHub、OpenAI 与 Unity 的五个官方 RSS、OpenAI Publication 索引，以及 Anthropic 官方 Newsroom 和 Alignment Blog。上述渠道暂未显示 12 月 22 日发布；Anthropic 的两款模型发布、对齐研究、Claude 宪法更新和 GitHub 两则更新均标注为 12 月 21 日，保留各自原始日期。",
+  "thesis": "近期模型更新需要同时看能力、准入、行为证据与治理：Anthropic 发布了 Opus/Sonnet 新模型及其基准、安全分类器和成本边界；GitHub 公布了 Copilot 中的计划与数据条件。Anthropic 还公开训练干预、对齐评测，并把多智能体协作规范写进 Claude 宪法。模型厂商的基准和安全结论需要以自己的任务、错误率和误报复核；对齐分数不是安全保证，宪法也不能代替工具授权、审批和监控。GitHub 通知修复同样要用实际邮件头与偏好验收。",
   "checks": [
     {
       "label": "可用性",
       "text": "Opus 5.6 覆盖 Pro+、Max、Business、Enterprise；Sonnet 5.6 还覆盖 Pro。组织是否已启用、客户端是否显示，须分别确认。"
+    },
+    {
+      "label": "模型发布证据",
+      "text": "Opus/Sonnet 的能力基准、实际任务结果与安全说明主要由 Anthropic 发布；需记录模型路由、用量和误拦截，并用本地任务集复测。"
     },
     {
       "label": "数据条件",
@@ -76,6 +80,17 @@
       "finding": "新版主要澄清与补充行为原则，尤其明确了 Claude 在自主、多代理协作中如何合作、拒绝越权并向人类升级问题。",
       "analysis": "宪法承载训练意图，无法替代工具权限、人工审批和运行监控；团队应把原则转成可测试的具体行为。",
       "document": "claude-constitution-multiagent.md"
+    },
+    {
+      "title": "Claude Opus 5.6 与 Sonnet 5.6 发布：基准、安全边界和实际任务成本",
+      "source": "Anthropic · Announcement",
+      "published_at": "2026-12-21",
+      "url": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6",
+      "image": "assets/article-images/news-claude-models-56.svg",
+      "availability": "已发布 · 安全分类器与误拦截边界 · 厂商基准",
+      "finding": "Anthropic 称 Opus 擅长复杂编码和视觉工作、Sonnet 面向日常高吞吐任务；两者附带高风险研究分类器和不同的价格、路由条件。",
+      "analysis": "发布基准和演示由厂商提供；高安全分流可能影响正常工作，应分开测质量、每任务费用、触发率和实际可用性。",
+      "document": "claude-56-model-launch.md"
     }
   ]
 }

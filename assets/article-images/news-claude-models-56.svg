@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
+  <title id="title">Opus 5.6 与 Sonnet 5.6：能力、价格、安全边界</title>
+  <desc id="desc">黑白新闻插画将 Opus 和 Sonnet 分成两张模型卡，并展示每任务质量、价格、研究防护和误拦截需要共同测试。</desc>
+  <defs>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" fill="none" stroke="#dadad7" stroke-width="1"/>
+    </pattern>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0 0 10 5 0 10Z" fill="#111"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="680" fill="#f7f7f5"/>
+  <rect x="26" y="26" width="1148" height="628" fill="url(#grid)" stroke="#111" stroke-width="2"/>
+  <text x="64" y="88" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="4" fill="#555">MODEL RELEASE · 2026-12-21</text>
+  <text x="64" y="145" font-family="Arial, sans-serif" font-size="42" font-weight="700" fill="#111">CAPABILITY MEETS CONTROL</text>
+  <text x="66" y="180" font-family="Arial, sans-serif" font-size="19" fill="#444">Use quality, cost and routing evidence—not a name alone</text>
+  <rect x="64" y="222" width="505" height="254" fill="#111"/>
+  <rect x="591" y="222" width="545" height="254" fill="#fff" stroke="#111" stroke-width="2"/>
+  <text x="94" y="267" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#aaa">COMPLEX WORK · HIGH EFFORT</text>
+  <text x="94" y="324" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#fff">OPUS 5.6</text>
+  <text x="94" y="366" font-family="Arial, sans-serif" font-size="17" fill="#ddd">Coding · analysis · visual work</text>
+  <path d="M96 409h442" stroke="#666" stroke-width="1"/>
+  <text x="94" y="445" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#fff">57.6%</text>
+  <text x="199" y="445" font-family="Arial, sans-serif" font-size="14" fill="#aaa">FrontierCode 2.0 · vendor-reported</text>
+  <text x="621" y="267" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="3" fill="#666">EVERYDAY WORK · HIGH VOLUME</text>
+  <text x="621" y="324" font-family="Arial, sans-serif" font-size="34" font-weight="700" fill="#111">SONNET 5.6</text>
+  <text x="621" y="366" font-family="Arial, sans-serif" font-size="17" fill="#333">Reviews · bug fixes · routine analysis</text>
+  <path d="M623 409h482" stroke="#999" stroke-width="1"/>
+  <text x="621" y="445" font-family="Arial, sans-serif" font-size="19" font-weight="700" fill="#111">52.1%</text>
+  <text x="726" y="445" font-family="Arial, sans-serif" font-size="14" fill="#555">FrontierCode 2.0 · vendor-reported</text>
+  <text x="64" y="521" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="2" fill="#555">A MODEL ROUTES THROUGH PRODUCT RULES</text>
+  <g font-family="Arial, sans-serif">
+    <rect x="64" y="545" width="235" height="66" fill="#fff" stroke="#111" stroke-width="2"/><text x="85" y="585" font-size="18" font-weight="700" fill="#111">Task quality</text>
+    <rect x="320" y="545" width="235" height="66" fill="#fff" stroke="#111" stroke-width="2"/><text x="341" y="585" font-size="18" font-weight="700" fill="#111">Per-task cost</text>
+    <rect x="576" y="545" width="235" height="66" fill="#111"/><text x="597" y="585" font-size="18" font-weight="700" fill="#fff">Safety routing</text>
+    <rect x="832" y="545" width="304" height="66" fill="#fff" stroke="#111" stroke-width="2"/><text x="853" y="585" font-size="18" font-weight="700" fill="#111">False positives</text>
+  </g>
+  <path d="M302 578h11m245 0h11m245 0h11" stroke="#111" stroke-width="2" marker-end="url(#arrow)"/>
+  <text x="64" y="636" font-family="Arial, sans-serif" font-size="14" fill="#555">Benchmarks guide a pilot; controlled, local work measures adoption value.</text>
+</svg>
