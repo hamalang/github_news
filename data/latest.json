@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-22T03:10:35Z",
-  "sequence": 190,
-  "analysis": "观察清单中有 3 个项目进入 GitHub Trending 本周榜，覆盖 2 个方向；mattpocock/skills 以周增 7,815 Stars 领跑。抓取到 13 个公开榜单条目；榜单周增最高的是 Ray-lea/Argus（11,237 Stars）。追踪的 GitHub、OpenAI 与 Unity 官方新闻源今天（UTC）暂无新文章；最新收录日期为 2026-12-21。20 个观察项目累计 1,266,861 Stars，较上一份快照变化 +42。",
+  "generated_at": "2026-12-22T03:12:05Z",
+  "sequence": 191,
+  "analysis": "观察清单中有 3 个项目进入 GitHub Trending 本周榜，覆盖 2 个方向；mattpocock/skills 以周增 7,815 Stars 领跑。抓取到 13 个公开榜单条目；榜单周增最高的是 Ray-lea/Argus（11,237 Stars）。追踪的 GitHub、OpenAI 与 Unity 官方新闻源今天（UTC）暂无新文章；最新收录日期为 2026-12-21。20 个观察项目累计 1,266,862 Stars，较上一份快照变化 +1。",
   "categories": [
     {
       "id": "ai",
@@ -148,10 +148,10 @@
       "language": "TypeScript",
       "stars": 48443,
       "forks": 9989,
-      "pushed_at": "2026-12-22T03:05:10Z",
+      "pushed_at": "2026-12-22T03:11:32Z",
       "updated_at": "2026-12-22T03:01:34Z",
       "license": "MIT",
-      "delta_stars": 1,
+      "delta_stars": 0,
       "weekly_stars": 0,
       "image": "assets/article-images/librechat.svg"
     },
@@ -169,7 +169,7 @@
       "pushed_at": "2026-12-18T23:52:36Z",
       "updated_at": "2026-12-22T03:01:52Z",
       "license": "MIT",
-      "delta_stars": 1,
+      "delta_stars": 0,
       "weekly_stars": 0,
       "image": "assets/article-images/token-economizer.png"
     },
@@ -187,7 +187,7 @@
       "pushed_at": "2026-12-22T02:13:38Z",
       "updated_at": "2026-12-22T03:04:56Z",
       "license": "Apache-2.0",
-      "delta_stars": 1,
+      "delta_stars": 0,
       "weekly_stars": 0,
       "image": "assets/article-images/xinference.png"
     },
@@ -201,7 +201,7 @@
       "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
       "language": "Jupyter Notebook",
       "stars": 110349,
-      "forks": 17081,
+      "forks": 17082,
       "pushed_at": "2026-12-17T03:22:48Z",
       "updated_at": "2026-12-22T02:54:56Z",
       "license": "NOASSERTION",
@@ -223,7 +223,7 @@
       "pushed_at": "2026-12-22T01:13:37Z",
       "updated_at": "2026-12-22T03:00:16Z",
       "license": "MIT",
-      "delta_stars": 2,
+      "delta_stars": 0,
       "weekly_stars": 0,
       "image": "assets/article-images/hindsight.webp"
     },
@@ -238,10 +238,10 @@
       "language": "Python",
       "stars": 275249,
       "forks": 62960,
-      "pushed_at": "2026-12-22T03:03:51Z",
+      "pushed_at": "2026-12-22T03:11:02Z",
       "updated_at": "2026-12-22T03:07:19Z",
       "license": "NOASSERTION",
-      "delta_stars": 2,
+      "delta_stars": 0,
       "weekly_stars": 3412,
       "image": "assets/article-images/hermes.png"
     },
@@ -277,7 +277,7 @@
       "pushed_at": "2026-12-22T01:21:28Z",
       "updated_at": "2026-12-22T03:07:22Z",
       "license": "Apache-2.0",
-      "delta_stars": 1,
+      "delta_stars": 0,
       "weekly_stars": 0,
       "image": "assets/article-images/mika.webp"
     },
@@ -295,7 +295,7 @@
       "pushed_at": "2026-12-22T00:08:26Z",
       "updated_at": "2026-12-22T03:05:24Z",
       "license": "MIT",
-      "delta_stars": 3,
+      "delta_stars": 0,
       "weekly_stars": 0,
       "image": "assets/article-images/openhands.png"
     },
@@ -313,7 +313,7 @@
       "pushed_at": "2026-12-22T01:01:36Z",
       "updated_at": "2026-12-22T03:08:23Z",
       "license": "Apache-2.0",
-      "delta_stars": 6,
+      "delta_stars": 0,
       "weekly_stars": 4335,
       "image": "assets/article-images/magnitude.png"
     },
@@ -331,7 +331,7 @@
       "pushed_at": "2026-12-22T03:08:53Z",
       "updated_at": "2026-12-22T03:00:43Z",
       "license": "Apache-2.0",
-      "delta_stars": 1,
+      "delta_stars": 0,
       "weekly_stars": 0,
       "image": "assets/article-images/ohmygame.webp"
     },
@@ -349,7 +349,7 @@
       "pushed_at": "2026-12-21T18:02:10Z",
       "updated_at": "2026-12-22T02:57:43Z",
       "license": "MIT",
-      "delta_stars": 1,
+      "delta_stars": 0,
       "weekly_stars": 0,
       "image": "assets/article-images/game-anything.webp"
     },
@@ -398,12 +398,12 @@
       "name": "godot",
       "description": "Godot Engine – Multi-platform 2D and 3D game engine",
       "language": "C++",
-      "stars": 122632,
+      "stars": 122633,
       "forks": 28083,
       "pushed_at": "2026-12-21T20:08:00Z",
-      "updated_at": "2026-12-22T02:51:57Z",
+      "updated_at": "2026-12-22T03:11:22Z",
       "license": "MIT",
-      "delta_stars": 0,
+      "delta_stars": 1,
       "weekly_stars": 0,
       "image": "assets/article-images/godot.jpg"
     },
@@ -418,7 +418,7 @@
       "language": "TypeScript",
       "stars": 2862,
       "forks": 310,
-      "pushed_at": "2026-12-22T03:08:57Z",
+      "pushed_at": "2026-12-22T03:11:53Z",
       "updated_at": "2026-12-22T02:11:21Z",
       "license": "MIT",
       "delta_stars": 0,
@@ -439,7 +439,7 @@
       "pushed_at": "2026-12-22T03:10:35Z",
       "updated_at": "2026-12-22T03:07:20Z",
       "license": "Apache-2.0",
-      "delta_stars": 6,
+      "delta_stars": 0,
       "weekly_stars": 0,
       "image": "assets/article-images/openidea.webp"
     },
@@ -475,7 +475,7 @@
       "pushed_at": "2026-12-21T11:32:25Z",
       "updated_at": "2026-12-22T03:10:17Z",
       "license": "MIT",
-      "delta_stars": 13,
+      "delta_stars": 0,
       "weekly_stars": 7815,
       "image": "assets/article-images/skills.png"
     },
@@ -493,7 +493,7 @@
       "pushed_at": "2026-12-21T21:07:09Z",
       "updated_at": "2026-12-22T03:08:09Z",
       "license": "NOASSERTION",
-      "delta_stars": 4,
+      "delta_stars": 0,
       "weekly_stars": 0,
       "image": "assets/article-images/context-mode.png"
     }
