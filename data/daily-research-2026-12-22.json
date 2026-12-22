@@ -1,0 +1,51 @@
+{
+  "date": "2026-12-22",
+  "timezone": "UTC",
+  "checked_at": "2026-12-22T01:32:50Z",
+  "title": "12 月 22 日研究：Copilot 新模型与通知工作流",
+  "subtitle": "研究整理日期与原文发布日期分别标注；本期补充前一日晚间的两则 GitHub 官方更新。",
+  "coverage_note": "本轮检查 GitHub、OpenAI 与 Unity 的五个官方 RSS 及 OpenAI Publication 索引，尚未发现 12 月 22 日发布。本期分析的两篇原文均发布于 12 月 21 日晚间。",
+  "thesis": "Copilot 正式可用的模型选择继续扩展。团队需要把模型任务表现、计划资格、组织默认策略和数据保留条件放在一起评估：Opus 5.6 默认涉及安全分类器所需的数据保留，合资格企业的零数据保留（ZDR）仍需申请并由管理员启用。GitHub 同日晚间的通知邮件修复则提醒团队，协作体验也依赖收件人头部、订阅偏好与邮件过滤规则这些具体工程环节。",
+  "checks": [
+    {
+      "label": "可用性",
+      "text": "Opus 5.6 覆盖 Pro+、Max、Business、Enterprise；Sonnet 5.6 还覆盖 Pro。组织是否已启用、客户端是否显示，须分别确认。"
+    },
+    {
+      "label": "数据条件",
+      "text": "不用于训练与零数据保留是不同条件。Opus 的 ZDR 需合资格企业申请，且有内部使用约束；管理员仍须开启模型策略。"
+    },
+    {
+      "label": "证据",
+      "text": "公告提供定性早期测试描述，未披露完整可复现任务集。应以团队自己的通过率、修订量、时间与总费用衡量采用价值。"
+    },
+    {
+      "label": "协作验证",
+      "text": "复测通知邮件头、Pull Request pushes 偏好、多语言元数据与 .github 等特殊仓库名的精确地址过滤规则。"
+    }
+  ],
+  "stories": [
+    {
+      "title": "Claude 5.6 在 Copilot 正式可用：计划、策略与数据条件",
+      "source": "GitHub Changelog",
+      "published_at": "2026-12-21T22:00:36Z",
+      "url": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/",
+      "image": "assets/article-images/news-claude-copilot-56.svg",
+      "availability": "正式可用 · 计划与组织策略限制 · Opus 默认保留数据",
+      "finding": "Opus 与 Sonnet 5.6 进入多个 Copilot 入口；Opus 默认涉及安全分类器数据保留，合资格企业可申请 ZDR。",
+      "analysis": "正式可用不等于组织已启用。应核对实际数据条件，并将厂商早期测试描述与项目自己的质量、耗时和费用对照。",
+      "document": "claude-copilot-56.md"
+    },
+    {
+      "title": "GitHub 邮件通知修复：重新检查投递与过滤规则",
+      "source": "GitHub Changelog",
+      "published_at": "2026-12-21T22:29:48Z",
+      "url": "https://blog.github.com/changelog/2026-12-21-email-notification-fixes-on-github-com/",
+      "image": "assets/article-images/news-github-email.svg",
+      "availability": "github.com · 已公布修复 · 实际邮件链路需复测",
+      "finding": "收件人头部恢复，PR 推送偏好重新生效，多语言元数据编码和特殊仓库名地址表示得到修正。",
+      "analysis": "依赖旧地址精确匹配的邮件规则可能需要修改；手工订阅 issue 的标签邮件减少，也可能影响基于邮件的事件处理。",
+      "document": "github-email-notifications.md"
+    }
+  ]
+}

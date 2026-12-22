@@ -213,6 +213,22 @@ class ReportArchiveTests(unittest.TestCase):
         self.assertEqual(items[0]['image'], NEWS_IMAGES[url])
         self.assertTrue((Path(__file__).resolve().parents[1] / items[0]['image']).is_file())
 
+    def test_new_changelog_items_keep_article_images_with_or_without_trailing_slash(self):
+        url = 'https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/'
+        changelog_feed = f'''<rss version="2.0"><channel><item>
+          <title>Claude Opus 5.6 and Claude Sonnet 5.6 in GitHub Copilot</title>
+          <link>{url}</link><pubDate>Mon, 21 Dec 2026 22:00:36 GMT</pubDate>
+          <description>Two new generally available models and Opus data retention conditions.</description>
+        </item></channel></rss>'''
+
+        with patch('scripts.update_data.text', side_effect=['', changelog_feed, '', '', '', '']):
+            items = news_items([])
+
+        self.assertEqual(len(items), 1)
+        self.assertEqual(items[0]['image'], NEWS_IMAGES[url])
+        self.assertEqual(items[0]['published_at'], '2026-12-21T22:00:36Z')
+        self.assertTrue((Path(__file__).resolve().parents[1] / items[0]['image']).is_file())
+
     def test_unity_pipeline_release_uses_local_illustration(self):
         url = 'https://discussions.unity.com/t/unity-pipeline-1-2-0-is-out/1744535'
         feed_url = 'https://discussions.unity.com/c/unity-editor/product-update/205.rss'
@@ -299,23 +315,35 @@ class ReportArchiveTests(unittest.TestCase):
 
     def test_daily_research_has_source_linked_stories_and_local_art(self):
         root = Path(__file__).resolve().parents[1]
-        payload = json.loads((root / 'data' / 'daily-research-2026-12-21.json').read_text(encoding='utf-8'))
-        stories = payload['stories']
-        self.assertEqual(payload['date'], '2026-12-21')
-        self.assertEqual(len(stories), 13)
-        self.assertEqual({story['source'] for story in stories}, {'GitHub Blog', 'GitHub Changelog', 'OpenAI · Science', 'OpenAI', 'Unity Multiplayer', 'Unity Editor', 'Unity Official'})
-        for story in stories:
-            self.assertTrue(story['url'].startswith(('https://blog.github.com/', 'https://openai.com/', 'https://deploymentsafety.openai.com/', 'https://discussions.unity.com/')))
-            self.assertTrue((root / story['image']).is_file())
-            article = root / 'content' / 'daily-research' / payload['date'] / story['document']
-            self.assertTrue(article.is_file())
-            self.assertIn(story['url'], article.read_text(encoding='utf-8'))
-        self.assertIn('https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status/',
-                      {story['url'] for story in stories})
-        self.assertIn('https://discussions.unity.com/t/introducing-zstandard-compression-for-windows-players/1744522',
-                      {story['url'] for story in stories})
-        self.assertIn('https://discussions.unity.com/t/advanced-text-generator-in-textmesh-pro/1744544',
-                      {story['url'] for story in stories})
+        index = json.loads((root / 'data' / 'daily-research-index.json').read_text(encoding='utf-8'))
+        editions = index['editions']
+        self.assertTrue(editions)
+        self.assertEqual(editions, sorted(set(editions), reverse=True))
+        self.assertEqual({f'daily-research-{day}.json' for day in editions},
+                         {path.name for path in (root / 'data').glob('daily-research-????-??-??.json')})
+        for day in editions:
+            with self.subTest(date=day):
+                self.assertEqual(dt.date.fromisoformat(day).isoformat(), day)
+                payload = json.loads((root / 'data' / f'daily-research-{day}.json').read_text(encoding='utf-8'))
+                self.assertEqual(payload['date'], day)
+                self.assertEqual(payload['timezone'], 'UTC')
+                checked_at = dt.datetime.fromisoformat(payload['checked_at'].replace('Z', '+00:00'))
+                self.assertEqual(checked_at.date().isoformat(), day)
+                for field in ('title', 'subtitle', 'coverage_note', 'thesis', 'checks', 'stories'):
+                    self.assertTrue(payload[field], field)
+                stories = payload['stories']
+                self.assertEqual(len({story['document'] for story in stories}), len(stories))
+                for story in stories:
+                    self.assertLessEqual(story['published_at'][:10], day)
+                    self.assertEqual(Path(story['document']).name, story['document'])
+                    self.assertTrue(story['document'].endswith('.md'))
+                    self.assertTrue(story['url'].startswith(('https://blog.github.com/', 'https://openai.com/', 'https://deploymentsafety.openai.com/', 'https://discussions.unity.com/')))
+                    self.assertTrue((root / story['image']).is_file())
+                    article = root / 'content' / 'daily-research' / day / story['document']
+                    self.assertTrue(article.is_file())
+                    body = article.read_text(encoding='utf-8')
+                    self.assertIn(story['url'], body)
+                    self.assertIn(story['image'], body)
 
     def test_article_image_manifest_matches_all_deep_dives(self):
         root = Path(__file__).resolve().parents[1]

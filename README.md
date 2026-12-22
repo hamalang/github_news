@@ -22,11 +22,13 @@
 
     python3 -B -m unittest discover -s tests -v
 
-自动工作流会在每次采集和部署前运行这些检查。
+自动工作流会在每次采集和部署前运行这些检查，也会校验每日研究归档的索引、日期、原文链接与本地配图。
 
 ## 自动更新和部署
 
 GitHub Actions 在每小时第 23 分钟读取 20 个仓库的公开元数据、GitHub 官方本周 Trending 页面，以及 GitHub Blog、Changelog、OpenAI、Unity Editor Product Updates 和 Unity 官方标记 RSS 新闻。OpenAI RSS 未收录的研究出版物还会从 OpenAI 官方 Publication 索引补充。工作流生成报告并保存逐小时快照；每份报告会用本次榜单匹配、观察清单中周增 Stars 最高的项目和新闻日期生成趋势摘要。历史数据按 UTC 时间保留最近 7 天。首页按 UTC 日期优先显示当天新闻；若当天没有新文章，则显示最近文章并注明回退状态。首页另有按日期归档的今日深度研究，区分私有预览、公共预览、研究预览、预印本和厂商自报结果。推送网站代码或报告更新后，工作流也会刷新数据并部署 GitHub Pages。
+
+每日深研通过 `data/daily-research-index.json` 发现最新已发布研究日期，首页可切换历史研究。标题、判断和证据提示随所选日期加载，正文也按该日期读取。每期分别保存整理日期、核验时间和来源实际发布时间；当日尚无新发布时明确说明，并保留前一日晚间更新的真实日期。编辑增加一期研究后需把日期加入索引；自动采集只更新新闻与仓库快照，不自动撰写深度分析。
 
 工作流使用公开 GitHub API，不依赖模型服务密钥。第一次启用 Pages 时，将仓库 Pages 的构建来源设为 GitHub Actions，再运行 Hourly report 工作流。工作流需要 contents: write、pages: write 与 id-token: write 权限。若仓库尚未启用 Pages，先在仓库 Settings → Pages 将 Source 设为 GitHub Actions；之后可用 gh workflow run 执行首次部署。
 
@@ -47,7 +49,8 @@ GitHub Actions 在每小时第 23 分钟读取 20 个仓库的公开元数据、
 - content/daily-research/：按 UTC 日期归档的一手来源深度新闻分析。
 - data/projects.json：四个分类和观察清单。
 - data/article-images.json：深度分析到本地文章图片的映射，供历史报告复用。
-- data/daily-research-2026-12-21.json：首页今日研究卡片的结构化数据。
+- data/daily-research-index.json：每日研究日期目录；首页默认读取最新日期，并可切换历史期数。
+- data/daily-research-YYYY-MM-DD.json：按研究日期归档的卡片、核验时间与编辑判断；保留来源实际发布时间。
 - data/latest.json：最近一次项目、趋势和新闻报告。
 - data/reports/：最近 7 天的逐小时快照。
 - scripts/update_data.py：GitHub 仓库元数据、Trending 和 RSS 新闻采集器。

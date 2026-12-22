@@ -28,6 +28,8 @@ NEWS_IMAGES = {
     'https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/': 'assets/article-images/news-gpt-ada-preview.svg',
     'https://blog.github.com/changelog/2026-12-21-issue-timeline-preview-on-by-default-and-draft-issue-status/': 'assets/article-images/news-issue-timeline.svg',
     'https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion/': 'assets/article-images/news-sarif-webhook.svg',
+    'https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/': 'assets/article-images/news-claude-copilot-56.svg',
+    'https://blog.github.com/changelog/2026-12-21-email-notification-fixes-on-github-com/': 'assets/article-images/news-github-email.svg',
     'https://openai.com/index/voyager': 'assets/article-images/news-voyager.svg',
     'https://openai.com/index/gpt-ada-physics': 'assets/article-images/news-physics.svg',
     'https://openai.com/index/next-generation-game-development': 'assets/article-images/news-game-development.svg',
@@ -250,7 +252,7 @@ def news_items(previous=None):
                 'summary': clean_markup(child_value(item, ('description', 'summary', 'content'))),
                 'url': link,
                 'published_at': published_at,
-                'image': NEWS_IMAGES.get(link, DEFAULT_NEWS_IMAGE),
+                'image': NEWS_IMAGES.get(link, NEWS_IMAGES.get(link.rstrip('/'), DEFAULT_NEWS_IMAGE)),
             })
     publication_index = text(OPENAI_PUBLICATION_INDEX)
     if publication_index:

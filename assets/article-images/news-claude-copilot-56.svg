@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
+  <title id="title">Claude 5.6 in GitHub Copilot</title>
+  <desc id="desc">Two monochrome model cards lead through plan eligibility, organization policy, and data handling checks. Opus has default retention and an approved enterprise ZDR path. Sonnet follows normal model enablement.</desc>
+  <defs>
+    <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse"><path d="M28 0H0V28" fill="none" stroke="#282828"/></pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#bbb"/></marker>
+  </defs>
+  <rect width="1200" height="680" fill="#090909"/>
+  <rect width="1200" height="680" fill="url(#grid)" opacity=".5"/>
+  <path d="M0 102H1200" stroke="#383838"/>
+  <text x="58" y="62" fill="#f4f4f4" font-family="Arial,sans-serif" font-size="23" font-weight="700" letter-spacing="3">CLAUDE 5.6 / COPILOT</text>
+  <text x="1142" y="62" fill="#aaa" font-family="monospace" font-size="15" text-anchor="end">21 DEC 2026 · GA</text>
+  <rect x="58" y="154" width="326" height="160" rx="14" fill="#f0f0f0"/>
+  <text x="84" y="187" fill="#555" font-family="monospace" font-size="12" letter-spacing="2">LONG-RUNNING CODING</text>
+  <text x="84" y="232" fill="#111" font-family="Arial,sans-serif" font-size="32" font-weight="700">OPUS 5.6</text>
+  <text x="84" y="272" fill="#444" font-family="monospace" font-size="12">PRO+ / MAX / BUSINESS / ENTERPRISE</text>
+  <rect x="58" y="338" width="326" height="160" rx="14" fill="#151515" stroke="#888"/>
+  <text x="84" y="372" fill="#aaa" font-family="monospace" font-size="12" letter-spacing="2">EVERYDAY + AGENTIC WORK</text>
+  <text x="84" y="416" fill="#f0f0f0" font-family="Arial,sans-serif" font-size="32" font-weight="700">SONNET 5.6</text>
+  <text x="84" y="456" fill="#aaa" font-family="monospace" font-size="12">PRO / PRO+ / MAX / BUSINESS / ENT.</text>
+  <path d="M400 234H468M400 418H468" fill="none" stroke="#bbb" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="486" y="154" width="240" height="344" rx="14" fill="#101010" stroke="#555"/>
+  <text x="510" y="191" fill="#ccc" font-family="monospace" font-size="12" letter-spacing="2">ACCESS CHECK</text>
+  <circle cx="519" cy="239" r="11" fill="#eee"/><text x="519" y="243" text-anchor="middle" fill="#111" font-family="monospace" font-size="12">1</text>
+  <text x="543" y="244" fill="#eee" font-family="Arial,sans-serif" font-size="16">PLAN ELIGIBILITY</text>
+  <path d="M519 258V287" stroke="#666"/>
+  <circle cx="519" cy="308" r="11" fill="#eee"/><text x="519" y="312" text-anchor="middle" fill="#111" font-family="monospace" font-size="12">2</text>
+  <text x="543" y="313" fill="#eee" font-family="Arial,sans-serif" font-size="16">ORG POLICY</text>
+  <path d="M519 327V356" stroke="#666"/>
+  <circle cx="519" cy="377" r="11" fill="#eee"/><text x="519" y="381" text-anchor="middle" fill="#111" font-family="monospace" font-size="12">3</text>
+  <text x="543" y="382" fill="#eee" font-family="Arial,sans-serif" font-size="16">DATA HANDLING</text>
+  <text x="510" y="458" fill="#888" font-family="monospace" font-size="12">VERIFY BEFORE ENABLING</text>
+  <path d="M742 326H803" fill="none" stroke="#bbb" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="822" y="154" width="320" height="344" rx="14" fill="#151515" stroke="#555"/>
+  <text x="848" y="191" fill="#ccc" font-family="monospace" font-size="12" letter-spacing="2">OPUS DATA PATH</text>
+  <rect x="846" y="214" width="272" height="98" rx="8" fill="#eee"/>
+  <text x="866" y="244" fill="#111" font-family="Arial,sans-serif" font-size="17" font-weight="700">DEFAULT RETENTION</text>
+  <text x="866" y="273" fill="#444" font-family="monospace" font-size="12">Prompts + outputs</text>
+  <text x="866" y="294" fill="#444" font-family="monospace" font-size="12">Safety classifiers</text>
+  <rect x="846" y="335" width="272" height="137" rx="8" fill="#0b0b0b" stroke="#aaa" stroke-dasharray="5 5"/>
+  <text x="866" y="365" fill="#eee" font-family="Arial,sans-serif" font-size="17" font-weight="700">APPROVED ZDR</text>
+  <text x="866" y="395" fill="#bbb" font-family="monospace" font-size="12">Eligible Business / Enterprise</text>
+  <text x="866" y="420" fill="#999" font-family="monospace" font-size="12">Account team + admin policy</text>
+  <text x="866" y="445" fill="#999" font-family="monospace" font-size="12">Internal-use terms apply</text>
+  <path d="M58 546H1142" stroke="#555"/>
+  <text x="58" y="591" fill="#eee" font-family="Arial,sans-serif" font-size="21" font-weight="700" letter-spacing="1">COMPARE ON YOUR OWN TASKS</text>
+  <text x="58" y="623" fill="#999" font-family="monospace" font-size="13">PASS RATE · HUMAN REWORK · WALL TIME · TOKENS · TOTAL COST</text>
+  <text x="1142" y="623" fill="#777" font-family="monospace" font-size="12" text-anchor="end">PRIMARY-SOURCE RESEARCH</text>
+</svg>

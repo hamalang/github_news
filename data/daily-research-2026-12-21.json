@@ -1,6 +1,29 @@
 {
   "date": "2026-12-21",
   "timezone": "UTC",
+  "checked_at": "2026-12-21T20:55:47Z",
+  "title": "12 月 21 日：代理长任务、能力评测与游戏工程",
+  "subtitle": "按 UTC 汇总 GitHub、OpenAI 与 Unity 官方发布；评测结果、预览范围和能力主张均标注出处。",
+  "coverage_note": "本期为 12 月 21 日研究归档，保留该轮核验的一手资料与判断；晚间后续更新收录于 12 月 22 日研究。",
+  "thesis": "产品公告把代理从单次代码补全推向连续探索、协调任务与交付原型。Draft issue 提供更明确的交接状态，Unity Pipeline 将命中对象、视口尺寸和构建配置作为可观察结果。Zstandard 与 TextMesh Pro ATG 分别带来压缩和复杂文本排版的新试用路径，但需核对 beta、实验状态与兼容性。系统卡、物理论文和游戏演示还应区分厂商能力主张、预印本与可复核工程结果。",
+  "checks": [
+    {
+      "label": "可用性",
+      "text": "GPT-Ada 在 Copilot 为有限客户的私有预览；OpenAI 系统卡也写明邀请制企业预览。Issue 与看板能力仍在公共预览，TMP ATG 仍属实验功能。"
+    },
+    {
+      "label": "证据",
+      "text": "能力基准、5× RISC-V 吞吐、45% 更少的 Load more 及 Unity Zstandard 15%–30% 体积收益均来自厂商报告，外推需项目复测。"
+    },
+    {
+      "label": "科学成熟度",
+      "text": "宇宙学与格点标准模型工作仍为预印本或原理验证，应以论文、后续同行评审与独立复现判断成熟度。"
+    },
+    {
+      "label": "工程落点",
+      "text": "验证 SARIF 完成事件、可审查技能文件、Draft 交接状态、Pipeline 命中回报与 TMP 旧功能兼容性，接入现有工程验收。"
+    }
+  ],
   "stories": [
     {
       "title": "TextMesh Pro 开放高级文本生成器：复杂文字与双向排版",
