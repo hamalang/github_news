@@ -338,7 +338,7 @@ class ReportArchiveTests(unittest.TestCase):
                     self.assertLessEqual(story['published_at'][:10], day)
                     self.assertEqual(Path(story['document']).name, story['document'])
                     self.assertTrue(story['document'].endswith('.md'))
-                    self.assertTrue(story['url'].startswith(('https://blog.github.com/', 'https://openai.com/', 'https://deploymentsafety.openai.com/', 'https://discussions.unity.com/', 'https://docs.unity.com/', 'https://www.anthropic.com/')))
+                    self.assertTrue(story['url'].startswith(('https://blog.github.com/', 'https://openai.com/', 'https://deploymentsafety.openai.com/', 'https://discussions.unity.com/', 'https://docs.unity.com/', 'https://www.anthropic.com/', 'https://apnews.com/')))
                     self.assertTrue((root / story['image']).is_file())
                     article = root / 'content' / 'daily-research' / day / story['document']
                     self.assertTrue(article.is_file())

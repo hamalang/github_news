@@ -1,11 +1,11 @@
 {
   "date": "2026-12-22",
   "timezone": "UTC",
-  "checked_at": "2026-12-22T03:10:12Z",
-  "title": "12 月 22 日研究：模型、代理与资产工作流",
-  "subtitle": "研究整理日期与原文发布日期分别标注；本期综合 Anthropic 模型与对齐更新、GitHub 协作变化，以及 Unity Asset Manager 的视频预览迁移安排。",
-  "coverage_note": "截至 2026-12-22 03:10 UTC，检查 GitHub、OpenAI 与 Unity 的五个官方 RSS、OpenAI Publication 索引、Anthropic Newsroom 和 Alignment Blog，以及 Unity 官方 Asset Manager 文档。官方文档列出 12 月 22 日更新；其他新增 Anthropic 与 GitHub 条目各自保留 12 月 21 日原始日期。",
-  "thesis": "今天最直接影响制作团队的变化，是 Unity Asset Manager 将于 2027 年 1 月 21 日停止为新视频上传创建转码预览，并关闭相关工作流入口；已有预览仍可用，需预先准备兼容文件替代。与此同时，模型能力发布须连同路由、安全分类与任务成本测试；多代理宪法和对齐分数只能作为训练意图和评测信号，不能替代权限、人工审批与运行监测。",
+  "checked_at": "2026-12-22T03:47:41Z",
+  "title": "12 月 22 日研究：模型、代理与 AI 治理",
+  "subtitle": "研究整理日期与原文发布日期分别标注；本期涵盖 Anthropic 模型与对齐更新、GitHub 协作、Unity 资产工作流，以及 Kaiser 护士对 AI 工作场所保障的合同争议。",
+  "coverage_note": "截至 2026-12-22 03:47 UTC，检查 GitHub、OpenAI 与 Unity 的五个官方 RSS、OpenAI Publication 索引、Anthropic Newsroom 和 Alignment Blog，以及 Unity 官方 Asset Manager 文档。另核对 AP 于 12 月 22 日 01:08:54 UTC 发布的 Kaiser 护士罢工报道，并对照 CNA/NNU 12 月 11 日罢工通知和 Kaiser 12 月 15 日北加州员工谈判更新；工会与公司对现有保障的表述分别归属，未把劳资主张写成已验证的模型安全事实。",
+  "thesis": "本期更新涉及模型能力与安全路由、AI 接入条件、资产工作流迁移，以及临床工作场所中的 AI 合同保障。Kaiser 护士罢工说明，AI 部署除了模型测试，也涉及数据边界、责任归属、前线员工参与和人工判断权；现有报道呈现劳资双方分歧，并未证明 AI 已取代护士或造成具体临床伤害。",
   "checks": [
     {
       "label": "可用性",
@@ -38,6 +38,10 @@
     {
       "label": "协作验证",
       "text": "复测通知邮件头、Pull Request pushes 偏好、多语言元数据与 .github 等特殊仓库名的精确地址过滤规则。"
+    },
+    {
+      "label": "工作场所治理",
+      "text": "CNA/NNU 要求加入数据保护、员工责任和拒绝不安全 AI 的合同条款；Kaiser 表示现有约定已保留护士临床判断保障。报道没有列出全部争议系统，也没有提供临床性能验证；评估时须把谈判主张与实测证据分开。"
     }
   ],
   "stories": [
@@ -106,6 +110,17 @@
       "finding": "到期后 Asset Manager 不再为新视频上传创建转码预览，asset-manager-video-transcoding 工作流停止接受请求。",
       "analysis": "既有预览继续有效；需提前上传低分辨率或标准分辨率 H.264 MP4/WebM，并将兼容文件设为视频预览。",
       "document": "unity-video-transcoding-migration.md"
+    },
+    {
+      "title": "Kaiser 加州护士 48 小时罢工：AI 护栏的合同争议与证据边界",
+      "source": "Associated Press",
+      "published_at": "2026-12-22T01:08:54Z",
+      "url": "https://apnews.com/article/803d996affaf3bcfedfd927ed1dbe6dc",
+      "image": "assets/article-images/news-kaiser-nurses-ai.svg",
+      "availability": "2026-12-21 至 23 · 美国太平洋时间 · 合同协商争议",
+      "finding": "约 2.5 万名护士与执业护师在 22 家 Kaiser 设施参与两日罢工；工会要求保护护士与患者数据、限制员工责任，并为不安全技术提供合同保障。",
+      "analysis": "AP 报道并对照工会与 Kaiser 的公开立场；材料没有列出全部争议系统，也没有提供临床性能验证，不能据此断言 AI 已取代护士或造成具体伤害。",
+      "document": "kaiser-nurses-ai-strike.md"
     }
   ]
 }

@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
+  <title id="title">护理人员与 AI 使用保障的劳资协商</title>
+  <desc id="desc">黑白编辑插图以护理人员、AI 工具和合同保障为主题，展示数据、责任与临床判断需要纳入部署治理。</desc>
+  <defs>
+    <pattern id="grid" width="34" height="34" patternUnits="userSpaceOnUse">
+      <path d="M34 0H0V34" fill="none" stroke="#dededb" stroke-width="1"/>
+    </pattern>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0 0 10 5 0 10Z" fill="#111"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="680" fill="#f7f7f5"/>
+  <rect x="26" y="26" width="1148" height="628" fill="url(#grid)" stroke="#111" stroke-width="2"/>
+  <text x="64" y="82" font-family="Arial, sans-serif" font-size="17" font-weight="700" letter-spacing="4" fill="#555">HEALTHCARE · AI DEPLOYMENT</text>
+  <text x="64" y="139" font-family="Arial, sans-serif" font-size="39" font-weight="700" fill="#111">WHO SETS THE SAFEGUARDS?</text>
+  <text x="66" y="174" font-family="Arial, sans-serif" font-size="19" fill="#444">A contract dispute about data, responsibility and clinical judgment</text>
+
+  <rect x="64" y="215" width="1072" height="300" fill="#fff" stroke="#111" stroke-width="2"/>
+  <text x="96" y="257" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="3" fill="#666">FRONTLINE CARE</text>
+  <circle cx="174" cy="337" r="30" fill="#111"/>
+  <path d="M121 441c4-46 24-69 53-69s49 23 53 69z" fill="#111"/>
+  <path d="M163 320h22M174 309v22" stroke="#fff" stroke-width="4"/>
+  <rect x="97" y="456" width="156" height="35" fill="#eee" stroke="#111"/>
+  <text x="111" y="479" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#111">NURSE VOICE</text>
+
+  <path d="M274 361h122M802 361h116" stroke="#111" stroke-width="2" stroke-dasharray="7 8" marker-end="url(#arrow)"/>
+  <circle cx="535" cy="360" r="103" fill="#111"/>
+  <circle cx="535" cy="360" r="82" fill="none" stroke="#fff" stroke-width="1.5" stroke-dasharray="4 8"/>
+  <circle cx="535" cy="360" r="48" fill="#fff"/>
+  <text x="510" y="369" font-family="Arial, sans-serif" font-size="27" font-weight="700" fill="#111">AI</text>
+  <circle cx="535" cy="279" r="7" fill="#fff"/>
+  <circle cx="613" cy="333" r="7" fill="#fff"/>
+  <circle cx="583" cy="423" r="7" fill="#fff"/>
+  <circle cx="487" cy="423" r="7" fill="#fff"/>
+  <circle cx="457" cy="333" r="7" fill="#fff"/>
+
+  <text x="937" y="257" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="3" fill="#666">AGREED GUARDRAILS</text>
+  <rect x="930" y="284" width="174" height="52" fill="#f2f2f0" stroke="#111" stroke-width="1.5"/>
+  <rect x="950" y="300" width="20" height="20" fill="#fff" stroke="#111" stroke-width="1.5"/>
+  <text x="985" y="319" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111">DATA</text>
+  <rect x="930" y="350" width="174" height="52" fill="#f2f2f0" stroke="#111" stroke-width="1.5"/>
+  <rect x="950" y="366" width="20" height="20" fill="#fff" stroke="#111" stroke-width="1.5"/>
+  <text x="985" y="385" font-family="Arial, sans-serif" font-size="16" font-weight="700" fill="#111">RESPONSIBILITY</text>
+  <rect x="930" y="416" width="174" height="52" fill="#f2f2f0" stroke="#111" stroke-width="1.5"/>
+  <rect x="950" y="432" width="20" height="20" fill="#fff" stroke="#111" stroke-width="1.5"/>
+  <text x="985" y="451" font-family="Arial, sans-serif" font-size="15" font-weight="700" fill="#111">HUMAN JUDGMENT</text>
+
+  <text x="64" y="555" font-family="Arial, sans-serif" font-size="14" font-weight="700" letter-spacing="3" fill="#555">UNION NOTICE · 48-HOUR ACTION · PACIFIC TIME</text>
+  <path d="M64 590h1072" stroke="#111" stroke-width="3"/>
+  <circle cx="313" cy="590" r="11" fill="#111"/>
+  <circle cx="884" cy="590" r="11" fill="#111"/>
+  <text x="64" y="624" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#111">DEC 21 · 07:00</text>
+  <text x="792" y="624" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#111">DEC 23 · 07:00</text>
+  <text x="64" y="642" font-family="Arial, sans-serif" font-size="12" fill="#666">Labor positions differ; this illustration does not imply AI replaced a nurse or caused a clinical event.</text>
+</svg>
