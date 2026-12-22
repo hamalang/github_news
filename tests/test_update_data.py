@@ -1,5 +1,6 @@
 import datetime as dt
 import json
+import re
 import shlex
 import subprocess
 import tempfile
@@ -354,6 +355,23 @@ class ReportArchiveTests(unittest.TestCase):
         self.assertEqual(manifest, article_image_manifest(projects))
         self.assertEqual(len(manifest), 20)
         self.assertTrue(all((root / image).is_file() for image in manifest.values()))
+
+    def test_every_deep_dive_and_daily_research_article_has_a_local_image(self):
+        root = Path(__file__).resolve().parents[1]
+        deep_dives = sorted((root / 'content' / 'deep-dives').glob('*.md'))
+        research = sorted((root / 'content' / 'daily-research').rglob('*.md'))
+        articles = deep_dives + research
+
+        self.assertEqual(len(deep_dives), 20)
+        self.assertGreater(len(research), 0)
+        for article in articles:
+            body = article.read_text(encoding='utf-8')
+            image_paths = re.findall(r'!\[[^\]]*\]\(([^)\s]+)', body)
+            with self.subTest(article=article.relative_to(root)):
+                self.assertTrue(image_paths, 'article has no Markdown image')
+                for image_path in image_paths:
+                    self.assertFalse(image_path.startswith(('http://', 'https://')))
+                    self.assertTrue((root / image_path).is_file(), image_path)
 
     def test_news_selection_keeps_each_available_source(self):
         items = [
