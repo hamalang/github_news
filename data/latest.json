@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-22T07:33:08Z",
-  "sequence": 205,
-  "analysis": "观察清单中有 3 个项目进入 GitHub Trending 本周榜，覆盖 2 个方向；mattpocock/skills 以周增 7,815 Stars 领跑。抓取到 13 个公开榜单条目；榜单周增最高的是 Ray-lea/Argus（11,237 Stars）。追踪的 GitHub、OpenAI 与 Unity 官方新闻源今天（UTC）暂无新文章；最新收录日期为 2026-12-21。20 个观察项目累计 1,267,516 Stars，较上一份快照变化 +99。",
+  "generated_at": "2026-12-22T07:33:48Z",
+  "sequence": 206,
+  "analysis": "观察清单中有 3 个项目进入 GitHub Trending 本周榜，覆盖 2 个方向；mattpocock/skills 以周增 7,815 Stars 领跑。抓取到 13 个公开榜单条目；榜单周增最高的是 Ray-lea/Argus（11,237 Stars）。追踪的 GitHub、OpenAI 与 Unity 官方新闻源今天（UTC）暂无新文章；最新收录日期为 2026-12-21。20 个观察项目累计 1,267,518 Stars，较上一份快照变化 +2。",
   "categories": [
     {
       "id": "ai",
@@ -151,7 +151,7 @@
       "pushed_at": "2026-12-22T07:14:02Z",
       "updated_at": "2026-12-22T07:29:24Z",
       "license": "MIT",
-      "delta_stars": 3,
+      "delta_stars": 0,
       "weekly_stars": 0,
       "image": "assets/article-images/librechat.svg"
     },
@@ -169,7 +169,7 @@
       "pushed_at": "2026-12-18T23:52:36Z",
       "updated_at": "2026-12-22T07:19:42Z",
       "license": "MIT",
-      "delta_stars": 5,
+      "delta_stars": 0,
       "weekly_stars": 0,
       "image": "assets/article-images/token-economizer.png"
     },
@@ -203,9 +203,9 @@
       "stars": 110359,
       "forks": 17082,
       "pushed_at": "2026-12-17T03:22:48Z",
-      "updated_at": "2026-12-22T07:24:30Z",
+      "updated_at": "2026-12-22T07:33:15Z",
       "license": "NOASSERTION",
-      "delta_stars": 1,
+      "delta_stars": 0,
       "weekly_stars": 0,
       "image": "assets/article-images/llms-from-scratch.jpg"
     },
@@ -223,7 +223,7 @@
       "pushed_at": "2026-12-22T01:13:37Z",
       "updated_at": "2026-12-22T07:31:46Z",
       "license": "MIT",
-      "delta_stars": 6,
+      "delta_stars": 0,
       "weekly_stars": 0,
       "image": "assets/article-images/hindsight.webp"
     },
@@ -236,12 +236,12 @@
       "name": "hermes-agent",
       "description": "The agent that grows with you",
       "language": "Python",
-      "stars": 275312,
+      "stars": 275313,
       "forks": 62982,
       "pushed_at": "2026-12-22T07:29:29Z",
-      "updated_at": "2026-12-22T07:32:48Z",
+      "updated_at": "2026-12-22T07:33:10Z",
       "license": "NOASSERTION",
-      "delta_stars": 8,
+      "delta_stars": 1,
       "weekly_stars": 3412,
       "image": "assets/article-images/hermes.png"
     },
@@ -259,7 +259,7 @@
       "pushed_at": "2026-12-22T07:29:48Z",
       "updated_at": "2026-12-22T07:24:49Z",
       "license": "Apache-2.0",
-      "delta_stars": 2,
+      "delta_stars": 0,
       "weekly_stars": 0,
       "image": "assets/article-images/cindy.webp"
     },
@@ -277,7 +277,7 @@
       "pushed_at": "2026-12-22T04:42:11Z",
       "updated_at": "2026-12-22T07:32:45Z",
       "license": "Apache-2.0",
-      "delta_stars": 5,
+      "delta_stars": 0,
       "weekly_stars": 0,
       "image": "assets/article-images/mika.webp"
     },
@@ -295,7 +295,7 @@
       "pushed_at": "2026-12-22T03:52:58Z",
       "updated_at": "2026-12-22T07:24:20Z",
       "license": "MIT",
-      "delta_stars": 3,
+      "delta_stars": 0,
       "weekly_stars": 0,
       "image": "assets/article-images/openhands.png"
     },
@@ -313,7 +313,7 @@
       "pushed_at": "2026-12-22T04:55:13Z",
       "updated_at": "2026-12-22T07:30:36Z",
       "license": "Apache-2.0",
-      "delta_stars": 11,
+      "delta_stars": 0,
       "weekly_stars": 4335,
       "image": "assets/article-images/magnitude.png"
     },
@@ -326,10 +326,10 @@
       "name": "ohmygame",
       "description": "The open-source studio for making games with AI. Your own one-person game studio. Everything you need to make games with AI, in one app. Game canvas.  Bring your own key.",
       "language": "TypeScript",
-      "stars": 6632,
+      "stars": 6633,
       "forks": 771,
       "pushed_at": "2026-12-22T07:11:36Z",
-      "updated_at": "2026-12-22T07:09:14Z",
+      "updated_at": "2026-12-22T07:33:30Z",
       "license": "Apache-2.0",
       "delta_stars": 1,
       "weekly_stars": 0,
@@ -349,7 +349,7 @@
       "pushed_at": "2026-12-22T04:15:22Z",
       "updated_at": "2026-12-22T07:28:33Z",
       "license": "MIT",
-      "delta_stars": 4,
+      "delta_stars": 0,
       "weekly_stars": 0,
       "image": "assets/article-images/game-anything.webp"
     },
@@ -367,7 +367,7 @@
       "pushed_at": "2026-12-21T22:42:03Z",
       "updated_at": "2026-12-22T07:24:06Z",
       "license": "NOASSERTION",
-      "delta_stars": 2,
+      "delta_stars": 0,
       "weekly_stars": 0,
       "image": "assets/article-images/gdevelop.png"
     },
@@ -403,7 +403,7 @@
       "pushed_at": "2026-12-22T05:56:15Z",
       "updated_at": "2026-12-22T07:31:09Z",
       "license": "MIT",
-      "delta_stars": 2,
+      "delta_stars": 0,
       "weekly_stars": 0,
       "image": "assets/article-images/godot.jpg"
     },
@@ -439,7 +439,7 @@
       "pushed_at": "2026-12-22T07:32:28Z",
       "updated_at": "2026-12-22T07:32:07Z",
       "license": "Apache-2.0",
-      "delta_stars": 9,
+      "delta_stars": 0,
       "weekly_stars": 0,
       "image": "assets/article-images/openidea.webp"
     },
@@ -457,7 +457,7 @@
       "pushed_at": "2026-12-22T07:03:36Z",
       "updated_at": "2026-12-22T07:29:54Z",
       "license": "GPL-3.0",
-      "delta_stars": 2,
+      "delta_stars": 0,
       "weekly_stars": 0,
       "image": "assets/article-images/diffcode.png"
     },
@@ -475,7 +475,7 @@
       "pushed_at": "2026-12-21T11:32:25Z",
       "updated_at": "2026-12-22T07:31:43Z",
       "license": "MIT",
-      "delta_stars": 24,
+      "delta_stars": 0,
       "weekly_stars": 7815,
       "image": "assets/article-images/skills.png"
     },
@@ -493,7 +493,7 @@
       "pushed_at": "2026-12-22T03:26:47Z",
       "updated_at": "2026-12-22T07:25:23Z",
       "license": "NOASSERTION",
-      "delta_stars": 11,
+      "delta_stars": 0,
       "weekly_stars": 0,
       "image": "assets/article-images/context-mode.png"
     }
