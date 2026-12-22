@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
+  <title id="title">Claude 对齐训练与评测流程</title>
+  <desc id="desc">黑白编辑风格流程图，展示预训练、监督微调、强化学习，以及部署回放、自动审计、定向测试和留出任务四种评测。</desc>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#ddd" stroke-width="1"/>
+    </pattern>
+    <marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="5" orient="auto">
+      <path d="M0 0 10 5 0 10Z" fill="#111"/>
+    </marker>
+  </defs>
+  <rect width="1200" height="680" fill="#f7f7f5"/>
+  <rect x="26" y="26" width="1148" height="628" fill="url(#grid)" stroke="#111" stroke-width="2"/>
+  <text x="64" y="88" font-family="Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="4" fill="#555">ALIGNMENT RESEARCH · 2026</text>
+  <text x="64" y="145" font-family="Arial, sans-serif" font-size="42" font-weight="700" fill="#111">TRAINING → EVALUATION</text>
+  <text x="66" y="180" font-family="Arial, sans-serif" font-size="19" fill="#444">One process, four imperfect lenses on model behavior</text>
+  <rect x="64" y="224" width="332" height="170" rx="4" fill="#fff" stroke="#111" stroke-width="2"/>
+  <rect x="434" y="224" width="332" height="170" rx="4" fill="#fff" stroke="#111" stroke-width="2"/>
+  <rect x="804" y="224" width="332" height="170" rx="4" fill="#111" stroke="#111" stroke-width="2"/>
+  <text x="88" y="270" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="2" fill="#666">01 · PRETRAIN</text>
+  <text x="88" y="317" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#111">Filter data</text>
+  <text x="88" y="350" font-family="Arial, sans-serif" font-size="15" fill="#444">Reduce known risky examples</text>
+  <text x="458" y="270" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="2" fill="#666">02 · SFT</text>
+  <text x="458" y="317" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#111">Shape examples</text>
+  <text x="458" y="350" font-family="Arial, sans-serif" font-size="15" fill="#444">Curated documents and transcripts</text>
+  <text x="828" y="270" font-family="Arial, sans-serif" font-size="16" font-weight="700" letter-spacing="2" fill="#bbb">03 · REINFORCEMENT LEARNING</text>
+  <text x="828" y="317" font-family="Arial, sans-serif" font-size="25" font-weight="700" fill="#fff">Environments + rewards</text>
+  <text x="828" y="350" font-family="Arial, sans-serif" font-size="15" fill="#ddd">Capabilities, behavior, communication</text>
+  <path d="M400 309H426M770 309H796" stroke="#111" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M970 405V446H232" fill="none" stroke="#111" stroke-width="2" stroke-dasharray="7 8" marker-end="url(#arrow)"/>
+  <text x="64" y="484" font-family="Arial, sans-serif" font-size="15" font-weight="700" letter-spacing="2" fill="#555">CHECK AGAINST FOUR DIFFERENT SIGNALS</text>
+  <g font-family="Arial, sans-serif" fill="#111">
+    <rect x="64" y="510" width="245" height="82" fill="#111"/><text x="86" y="544" font-size="15" font-weight="700" fill="#aaa">01 / DEPLOYMENT</text><text x="86" y="570" font-size="19" font-weight="700" fill="#fff">Replay real sessions</text>
+    <rect x="333" y="510" width="245" height="82" fill="#fff" stroke="#111" stroke-width="2"/><text x="355" y="544" font-size="15" font-weight="700" fill="#666">02 / ADVERSARIAL</text><text x="355" y="570" font-size="19" font-weight="700">Automated audits</text>
+    <rect x="602" y="510" width="245" height="82" fill="#fff" stroke="#111" stroke-width="2"/><text x="624" y="544" font-size="15" font-weight="700" fill="#666">03 / TARGETED</text><text x="624" y="570" font-size="19" font-weight="700">Known failure tests</text>
+    <rect x="871" y="510" width="265" height="82" fill="#fff" stroke="#111" stroke-width="2"/><text x="893" y="544" font-size="15" font-weight="700" fill="#666">04 / GENERALIZATION</text><text x="893" y="570" font-size="19" font-weight="700">Held-out tasks</text>
+  </g>
+  <text x="64" y="626" font-family="Arial, sans-serif" font-size="14" fill="#555">A lower test score is evidence about the test—not a guarantee of safety everywhere.</text>
+</svg>

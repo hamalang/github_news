@@ -1,11 +1,11 @@
 {
   "date": "2026-12-22",
   "timezone": "UTC",
-  "checked_at": "2026-12-22T02:13:57Z",
-  "title": "12 月 22 日研究：Copilot 新模型与通知工作流",
-  "subtitle": "研究整理日期与原文发布日期分别标注；本期补充前一日晚间的两则 GitHub 官方更新。",
-  "coverage_note": "本轮检查 GitHub、OpenAI 与 Unity 的五个官方 RSS 及 OpenAI Publication 索引，尚未发现 12 月 22 日发布。本期分析的两篇原文均发布于 12 月 21 日晚间。",
-  "thesis": "Copilot 正式可用的模型选择继续扩展。团队需要把模型任务表现、计划资格、组织默认策略和数据保留条件放在一起评估：Opus 5.6 默认涉及安全分类器所需的数据保留，合资格企业的零数据保留（ZDR）仍需申请并由管理员启用。GitHub 同日晚间的通知邮件修复则提醒团队，协作体验也依赖收件人头部、订阅偏好与邮件过滤规则这些具体工程环节。",
+  "checked_at": "2026-12-22T02:46:53Z",
+  "title": "12 月 22 日研究：模型评测、发布条件与协作工程",
+  "subtitle": "研究整理日期与原文发布日期分别标注；本期综合 Anthropic 的多智能体规范、对齐报告及 GitHub 的模型、通知更新。",
+  "coverage_note": "截至 2026-12-22 02:46 UTC，检查 GitHub、OpenAI 与 Unity 的五个官方 RSS、OpenAI Publication 索引，以及 Anthropic 官方 Newsroom 和 Alignment Blog。上述渠道暂未显示 12 月 22 日发布；Anthropic 的对齐研究、Claude 宪法更新和 GitHub 两则更新均标注为 12 月 21 日，保留各自原始日期。",
+  "thesis": "近期模型更新需要同时看能力、准入、行为证据与治理：GitHub 的 Copilot 公告给出使用和数据条件；Anthropic 公开了训练干预、对齐评测，并把多智能体协作规范写进 Claude 宪法。对齐评测与内部部署标记有相关性，但公司指出环境模拟、测试意识、偏差和稀有失效限制外推；宪法则是训练目标，不是自动保证。团队要把原则落实到授权、审批、监控和自己的回归测试。GitHub 通知修复同样需要用实际邮件头与偏好验收。",
   "checks": [
     {
       "label": "可用性",
@@ -18,6 +18,14 @@
     {
       "label": "证据",
       "text": "公告提供定性早期测试描述，未披露完整可复现任务集。应以团队自己的通过率、修订量、时间与总费用衡量采用价值。"
+    },
+    {
+      "label": "对齐评测边界",
+      "text": "Anthropic 报告的改进主要针对常见、明显行为；其评测可能漏掉少见或细微失效，且测试意识、模拟环境和评测过拟合会削弱外推。"
+    },
+    {
+      "label": "多智能体治理",
+      "text": "Claude 宪法 v2 细化了代理协作、升级给人类及拒绝越权行为的规范。把它们映射到工具权限、审批和可审计事件，才能在产品流程中验证。"
     },
     {
       "label": "协作验证",
@@ -46,6 +54,28 @@
       "finding": "收件人头部恢复，PR 推送偏好重新生效，多语言元数据编码和特殊仓库名地址表示得到修正。",
       "analysis": "依赖旧地址精确匹配的邮件规则可能需要修改；手工订阅 issue 的标签邮件减少，也可能影响基于邮件的事件处理。",
       "document": "github-email-notifications.md"
+    },
+    {
+      "title": "Anthropic 公布 Claude 对齐训练与评测方法：哪些信号可信、哪些仍未知",
+      "source": "Anthropic · Alignment Blog",
+      "published_at": "2026-12-21",
+      "url": "https://www.anthropic.com/research/aligning-claude",
+      "image": "assets/article-images/news-anthropic-alignment.svg",
+      "availability": "公开技术报告 · 厂商自述 · 不构成安全率证明",
+      "finding": "两份报告概述预训练、监督微调、强化学习中的对齐干预，以及部署回放、自动审计、静态测试和留出任务四类评测。",
+      "analysis": "常见明显失效在内部指标上减少，但评测意识、模拟偏差、过拟合和稀有高严重度失效仍限制外推。",
+      "document": "anthropic-alignment-evaluations.md"
+    },
+    {
+      "title": "Claude 宪法 v2 写入多智能体协作规范：原则如何接到权限与审批",
+      "source": "Anthropic · Policy",
+      "published_at": "2026-12-21",
+      "url": "https://www.anthropic.com/news/updating-claudes-constitution",
+      "image": "assets/article-images/news-claude-constitution.svg",
+      "availability": "公开行为规范 · 用于训练 · 不是运行时保证",
+      "finding": "新版主要澄清与补充行为原则，尤其明确了 Claude 在自主、多代理协作中如何合作、拒绝越权并向人类升级问题。",
+      "analysis": "宪法承载训练意图，无法替代工具权限、人工审批和运行监控；团队应把原则转成可测试的具体行为。",
+      "document": "claude-constitution-multiagent.md"
     }
   ]
 }
