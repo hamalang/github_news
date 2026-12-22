@@ -1,6 +1,6 @@
 # Kaiser 加州护士 48 小时罢工：AI 护栏的合同争议与证据边界
 
-**原文时间：** 2026-12-22 01:08:54 UTC · **研究整理：** 2026-12-22 · **报道来源：** [Associated Press](https://apnews.com/article/803d996affaf3bcfedfd927ed1dbe6dc) · **交叉核对：** [CNA/NNU 罢工通知（12 月 11 日）](https://www.nationalnursesunited.org/press/kaiser-permanente-nurses-give-notice-they-plan-to-hold-two-day-strike-over-unsafe-ai) · [Kaiser 北加州 12 月 15 日谈判更新](https://about.kaiserpermanente.org/who-we-are/labor-relations/cna-bargaining/cna-bargaining-northern-california/bargaining-update-before-you-strike-know-the-facts-about-ai-at-kp)
+**原文日期：** 2026-12-22（UTC） · **研究整理：** 2026-12-22 · **报道来源：** [Associated Press](https://apnews.com/article/803d996affaf3bcfedfd927ed1dbe6dc) · **交叉核对：** [CNA/NNU 罢工通知（12 月 11 日）](https://www.nationalnursesunited.org/press/kaiser-permanente-nurses-give-notice-they-plan-to-hold-two-day-strike-over-unsafe-ai) · [Kaiser 北加州 12 月 15 日谈判更新](https://about.kaiserpermanente.org/who-we-are/labor-relations/cna-bargaining/cna-bargaining-northern-california/bargaining-update-before-you-strike-know-the-facts-about-ai-at-kp)
 
 ![护理人员、AI 工具与合同保障之间的协商关系示意图](assets/article-images/news-kaiser-nurses-ai.svg)
 
