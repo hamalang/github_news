@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 680" role="img" aria-labelledby="title desc">
+  <title id="title">AI hardware cargo security chain</title>
+  <desc id="desc">High-value AI hardware moves from warehouse to truck and destination. Identity checks, route monitoring, custody records and dual approval reduce cargo handoff risk.</desc>
+  <defs>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#292929" stroke-width="1"/></pattern>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10Z" fill="#eee"/></marker>
+  </defs>
+  <rect width="1200" height="680" fill="#080808"/>
+  <rect width="1200" height="680" fill="url(#grid)" opacity=".3"/>
+  <path d="M0 111H1200" stroke="#444"/>
+  <text x="58" y="62" fill="#f4f4f4" font-family="Arial,sans-serif" font-size="22" font-weight="700" letter-spacing="2">AI INFRASTRUCTURE / CARGO SECURITY</text>
+  <text x="1142" y="62" fill="#aaa" font-family="monospace" font-size="13" text-anchor="end">AP · 22 DEC 2026</text>
+  <text x="58" y="150" fill="#888" font-family="monospace" font-size="12" letter-spacing="1.3">HIGH VALUE · MULTIPLE HANDOFFS · PHYSICAL + IDENTITY RISK</text>
+  <rect x="58" y="183" width="267" height="290" rx="14" fill="#111" stroke="#555"/>
+  <text x="83" y="222" fill="#ddd" font-family="Arial,sans-serif" font-size="17" font-weight="700">1 · RELEASE</text>
+  <path d="M88 279H295V369H88Z" fill="#181818" stroke="#777"/>
+  <path d="M102 279V248H144V279M154 279V258H198V279M208 279V239H251V279M261 279V252H283V279" fill="none" stroke="#aaa" stroke-width="2"/>
+  <g fill="#eee"><rect x="107" y="303" width="35" height="23" rx="3"/><rect x="154" y="303" width="35" height="23" rx="3"/><rect x="201" y="303" width="35" height="23" rx="3"/><rect x="248" y="303" width="35" height="23" rx="3"/></g>
+  <path d="M113 341H270" stroke="#999" stroke-width="3" stroke-dasharray="7 7"/>
+  <text x="83" y="408" fill="#aaa" font-family="Arial,sans-serif" font-size="13">Confirm carrier + driver</text>
+  <text x="83" y="436" fill="#777" font-family="monospace" font-size="10">SECURE PICKUP ID</text>
+  <path d="M337 330H380" fill="none" stroke="#eee" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="401" y="183" width="398" height="290" rx="14" fill="#111" stroke="#555"/>
+  <text x="426" y="222" fill="#ddd" font-family="Arial,sans-serif" font-size="17" font-weight="700">2 · TRACK CUSTODY</text>
+  <path d="M435 362C479 301 519 384 565 319S654 358 690 287S748 318 765 271" fill="none" stroke="#eee" stroke-width="2" stroke-dasharray="7 5"/>
+  <circle cx="435" cy="362" r="8" fill="#eee"/><circle cx="565" cy="319" r="8" fill="#eee"/><circle cx="690" cy="287" r="8" fill="#eee"/><circle cx="765" cy="271" r="8" fill="#eee"/>
+  <path d="M470 366V395M616 327V395M726 295V395" stroke="#555" stroke-dasharray="3 5"/>
+  <text x="426" y="421" fill="#aaa" font-family="Arial,sans-serif" font-size="13">Route alerts · seal checks · handoff log</text>
+  <text x="426" y="448" fill="#777" font-family="monospace" font-size="10">VERIFY CHANGES OUT OF BAND</text>
+  <path d="M811 330H854" fill="none" stroke="#eee" stroke-width="2" marker-end="url(#arrow)"/>
+  <rect x="875" y="183" width="267" height="290" rx="14" fill="#eee"/>
+  <text x="901" y="222" fill="#222" font-family="Arial,sans-serif" font-size="17" font-weight="700">3 · RECEIVE</text>
+  <path d="M921 286H1095V369H921Z" fill="#d6d6d6" stroke="#444"/>
+  <path d="M946 286V254H984V286M1031 286V254H1069V286" fill="none" stroke="#444" stroke-width="3"/>
+  <path d="M941 323H1075M941 343H1075" stroke="#888" stroke-width="2"/>
+  <circle cx="1010" cy="402" r="19" fill="none" stroke="#111" stroke-width="2"/><path d="M1001 402L1008 409L1020 394" fill="none" stroke="#111" stroke-width="3"/>
+  <text x="901" y="445" fill="#333" font-family="Arial,sans-serif" font-size="13">Two-person destination check</text>
+  <rect x="58" y="517" width="1084" height="91" rx="12" fill="#171717" stroke="#555"/>
+  <text x="88" y="555" fill="#f2f2f2" font-family="Arial,sans-serif" font-size="22" font-weight="700">$200M</text>
+  <text x="88" y="581" fill="#999" font-family="monospace" font-size="10">POLICE ESTIMATE · RECOVERED LOAD</text>
+  <path d="M372 533V592M733 533V592" stroke="#555"/>
+  <text x="410" y="555" fill="#f2f2f2" font-family="Arial,sans-serif" font-size="18" font-weight="700">34% increase</text>
+  <text x="410" y="581" fill="#999" font-family="monospace" font-size="10">OVERHAUL DATA-CENTER EQUIPMENT THEFTS SINCE 2024</text>
+  <text x="770" y="555" fill="#f2f2f2" font-family="Arial,sans-serif" font-size="18" font-weight="700">Case details remain open</text>
+  <text x="770" y="581" fill="#999" font-family="monospace" font-size="10">CHIP TYPE · DESTINATION · METHOD NOT CONFIRMED</text>
+</svg>
