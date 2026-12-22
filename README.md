@@ -22,7 +22,7 @@
 
     python3 -B -m unittest discover -s tests -v
 
-自动工作流会在每次采集和部署前运行这些检查，也会校验每日研究归档的索引、日期、原文链接与本地配图。每日深研除 GitHub、OpenAI 和 Unity 官方动态外，也会核验 Anthropic Newsroom 与 Alignment Blog；原文日期和研究整理日期分别标示。
+自动工作流会在每次采集和部署前运行这些检查，也会校验每日研究归档的索引、日期、原文链接与本地配图。每日深研除 GitHub、OpenAI 和 Unity 官方动态外，也会核验 Anthropic Newsroom、Alignment Blog 与产品文档更新；原文日期和研究整理日期分别标示。
 
 ## 自动更新和部署
 
