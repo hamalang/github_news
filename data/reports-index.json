@@ -1,6 +1,11 @@
 {
-  "latest_file": "2026-12-25T20-56-23Z.json",
+  "latest_file": "2026-12-25T21-53-24Z.json",
   "reports": [
+    {
+      "file": "2026-12-25T21-53-24Z.json",
+      "generated_at": "2026-12-25T21:53:24Z",
+      "label": "小时趋势报告"
+    },
     {
       "file": "2026-12-25T20-56-23Z.json",
       "generated_at": "2026-12-25T20:56:23Z",
