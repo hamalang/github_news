@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-21T17:05:40Z",
-  "sequence": 151,
-  "analysis": "观察清单中有 3 个项目进入 GitHub Trending 本周榜，覆盖 2 个方向；mattpocock/skills 以周增 7,773 Stars 领跑。抓取到 13 个公开榜单条目；榜单周增最高的是 Ray-lea/Argus（11,319 Stars）。GitHub Blog 与 Changelog 今天（UTC）发布 3 条新闻。20 个观察项目累计 1,265,727 Stars，较上一份快照变化 +132。",
+  "generated_at": "2026-12-28T17:11:59Z",
+  "sequence": 346,
+  "analysis": "本期观察清单中没有项目进入 GitHub Trending 本周榜。抓取到 17 个公开榜单条目；榜单周增最高的是 Ray-lea/Argus（11,111 Stars）。GitHub Blog 官方源今天（UTC）共收录 1 条。20 个观察项目累计 1,282,853 Stars，较上一份快照变化 +106。",
   "categories": [
     {
       "id": "ai",
@@ -146,10 +146,10 @@
       "name": "LibreChat",
       "description": "The open-source, self-hosted AI platform. Unified access to OpenAI, Claude, Gemini, DeepSeek, local models & more. Features Agents, Subagents, MCP, Skills, Artifacts, Code Interpreter, Web Search, Memory, Projects, Scheduled Chats, Agent Channels, multimodal chat, Voice & Image Generation, and secure multi-user access. Every AI for Everyone.",
       "language": "TypeScript",
-      "stars": 48436,
-      "forks": 9991,
-      "pushed_at": "2026-12-21T17:02:50Z",
-      "updated_at": "2026-12-21T16:33:39Z",
+      "stars": 48691,
+      "forks": 10033,
+      "pushed_at": "2026-12-28T17:11:23Z",
+      "updated_at": "2026-12-28T16:18:54Z",
       "license": "MIT",
       "delta_stars": 1,
       "weekly_stars": 0,
@@ -164,10 +164,10 @@
       "name": "TokenEconomizer",
       "description": "Experience-Driven Black-Box Cost Control for Coding Agents",
       "language": "Python",
-      "stars": 9570,
-      "forks": 698,
+      "stars": 9766,
+      "forks": 719,
       "pushed_at": "2026-12-18T23:52:36Z",
-      "updated_at": "2026-12-21T16:12:32Z",
+      "updated_at": "2026-12-28T16:25:23Z",
       "license": "MIT",
       "delta_stars": 3,
       "weekly_stars": 0,
@@ -182,10 +182,10 @@
       "name": "inference",
       "description": "Open-source inference platform for language, vision, embedding, reranking, image, audio, video, decision, and 3D models. Deploy with multiple engines across heterogeneous hardware, from a laptop to a distributed cluster. Serve models through OpenAI-compatible APIs.",
       "language": "Python",
-      "stars": 9737,
-      "forks": 944,
-      "pushed_at": "2026-12-21T16:41:28Z",
-      "updated_at": "2026-12-21T10:17:00Z",
+      "stars": 9753,
+      "forks": 961,
+      "pushed_at": "2026-12-28T17:01:55Z",
+      "updated_at": "2026-12-28T13:13:09Z",
       "license": "Apache-2.0",
       "delta_stars": 0,
       "weekly_stars": 0,
@@ -200,12 +200,12 @@
       "name": "LLMs-from-scratch",
       "description": "Implement a ChatGPT-like LLM in PyTorch from scratch, step by step",
       "language": "Jupyter Notebook",
-      "stars": 110329,
-      "forks": 17079,
-      "pushed_at": "2026-12-17T03:22:48Z",
-      "updated_at": "2026-12-21T16:54:51Z",
+      "stars": 110655,
+      "forks": 17122,
+      "pushed_at": "2026-12-27T21:32:41Z",
+      "updated_at": "2026-12-28T16:50:02Z",
       "license": "NOASSERTION",
-      "delta_stars": 2,
+      "delta_stars": 3,
       "weekly_stars": 0,
       "image": "assets/article-images/llms-from-scratch.jpg"
     },
@@ -218,12 +218,12 @@
       "name": "hindsight",
       "description": "Hindsight: Agent Memory That Learns",
       "language": "Python",
-      "stars": 75620,
-      "forks": 9279,
-      "pushed_at": "2026-12-21T15:48:19Z",
-      "updated_at": "2026-12-21T17:05:41Z",
+      "stars": 76868,
+      "forks": 9318,
+      "pushed_at": "2026-12-28T15:16:08Z",
+      "updated_at": "2026-12-28T17:02:23Z",
       "license": "MIT",
-      "delta_stars": 7,
+      "delta_stars": 5,
       "weekly_stars": 0,
       "image": "assets/article-images/hindsight.webp"
     },
@@ -236,13 +236,13 @@
       "name": "hermes-agent",
       "description": "The agent that grows with you",
       "language": "Python",
-      "stars": 275127,
-      "forks": 62912,
-      "pushed_at": "2026-12-21T17:04:13Z",
-      "updated_at": "2026-12-21T17:05:42Z",
+      "stars": 276892,
+      "forks": 63662,
+      "pushed_at": "2026-12-28T17:11:50Z",
+      "updated_at": "2026-12-28T17:03:50Z",
       "license": "NOASSERTION",
-      "delta_stars": 13,
-      "weekly_stars": 3706,
+      "delta_stars": 11,
+      "weekly_stars": 0,
       "image": "assets/article-images/hermes.png"
     },
     {
@@ -254,12 +254,12 @@
       "name": "cindy",
       "description": "Consider it done. The open-source AI agent that works out of the box · 想到，就能做到。开源、开箱即用的 AI Agent。",
       "language": "TypeScript",
-      "stars": 11369,
-      "forks": 1572,
-      "pushed_at": "2026-12-21T17:01:01Z",
-      "updated_at": "2026-12-21T16:12:22Z",
+      "stars": 11723,
+      "forks": 1661,
+      "pushed_at": "2026-12-28T16:56:41Z",
+      "updated_at": "2026-12-28T16:49:43Z",
       "license": "Apache-2.0",
-      "delta_stars": 1,
+      "delta_stars": 3,
       "weekly_stars": 0,
       "image": "assets/article-images/cindy.webp"
     },
@@ -272,12 +272,12 @@
       "name": "Mika",
       "description": "An on-device AI agent for Android that operates apps and the web to get things done for you.",
       "language": "Kotlin",
-      "stars": 11922,
-      "forks": 2656,
-      "pushed_at": "2026-12-21T16:38:14Z",
-      "updated_at": "2026-12-21T17:03:52Z",
+      "stars": 12266,
+      "forks": 2741,
+      "pushed_at": "2026-12-28T16:58:42Z",
+      "updated_at": "2026-12-28T16:53:45Z",
       "license": "Apache-2.0",
-      "delta_stars": 4,
+      "delta_stars": 1,
       "weekly_stars": 0,
       "image": "assets/article-images/mika.webp"
     },
@@ -290,12 +290,12 @@
       "name": "OpenHands",
       "description": "🙌 OpenHands: AI-Driven Development",
       "language": "TypeScript",
-      "stars": 96015,
-      "forks": 12918,
-      "pushed_at": "2026-12-21T16:01:04Z",
-      "updated_at": "2026-12-21T17:02:26Z",
+      "stars": 96589,
+      "forks": 13017,
+      "pushed_at": "2026-12-28T12:03:31Z",
+      "updated_at": "2026-12-28T16:32:54Z",
       "license": "MIT",
-      "delta_stars": 5,
+      "delta_stars": 1,
       "weekly_stars": 0,
       "image": "assets/article-images/openhands.png"
     },
@@ -308,13 +308,13 @@
       "name": "magnitude",
       "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
       "language": "Rust",
-      "stars": 23717,
-      "forks": 1996,
-      "pushed_at": "2026-12-21T08:45:04Z",
-      "updated_at": "2026-12-21T17:04:20Z",
+      "stars": 25850,
+      "forks": 2208,
+      "pushed_at": "2026-12-28T16:23:09Z",
+      "updated_at": "2026-12-28T17:09:26Z",
       "license": "Apache-2.0",
-      "delta_stars": 19,
-      "weekly_stars": 4510,
+      "delta_stars": 7,
+      "weekly_stars": 0,
       "image": "assets/article-images/magnitude.png"
     },
     {
@@ -326,12 +326,12 @@
       "name": "ohmygame",
       "description": "The open-source studio for making games with AI. Your own one-person game studio. Everything you need to make games with AI, in one app. Game canvas.  Bring your own key.",
       "language": "TypeScript",
-      "stars": 6602,
-      "forks": 769,
-      "pushed_at": "2026-12-21T16:56:19Z",
-      "updated_at": "2026-12-21T15:15:07Z",
+      "stars": 6985,
+      "forks": 816,
+      "pushed_at": "2026-12-28T13:20:33Z",
+      "updated_at": "2026-12-28T16:36:57Z",
       "license": "Apache-2.0",
-      "delta_stars": 0,
+      "delta_stars": 1,
       "weekly_stars": 0,
       "image": "assets/article-images/ohmygame.webp"
     },
@@ -344,12 +344,12 @@
       "name": "Game-Anything",
       "description": "Game-Anything: Play Games. Learn Anything",
       "language": "JavaScript",
-      "stars": 8827,
-      "forks": 847,
-      "pushed_at": "2026-12-21T16:44:20Z",
-      "updated_at": "2026-12-21T16:44:21Z",
+      "stars": 9861,
+      "forks": 976,
+      "pushed_at": "2026-12-28T16:29:49Z",
+      "updated_at": "2026-12-28T17:11:34Z",
       "license": "MIT",
-      "delta_stars": 5,
+      "delta_stars": 4,
       "weekly_stars": 0,
       "image": "assets/article-images/game-anything.webp"
     },
@@ -362,12 +362,12 @@
       "name": "GDevelop",
       "description": "🎮 Open-source, cross-platform 2D/3D/multiplayer game engine designed for everyone.",
       "language": "JavaScript",
-      "stars": 30349,
-      "forks": 1746,
-      "pushed_at": "2026-12-21T12:19:35Z",
-      "updated_at": "2026-12-21T16:47:14Z",
+      "stars": 30669,
+      "forks": 1763,
+      "pushed_at": "2026-12-28T17:08:38Z",
+      "updated_at": "2026-12-28T17:00:15Z",
       "license": "NOASSERTION",
-      "delta_stars": 4,
+      "delta_stars": 6,
       "weekly_stars": 0,
       "image": "assets/article-images/gdevelop.png"
     },
@@ -380,10 +380,10 @@
       "name": "stride",
       "description": "Stride (formerly Xenko), a free and open-source cross-platform C# game engine.",
       "language": "C#",
-      "stars": 8020,
-      "forks": 1221,
-      "pushed_at": "2026-12-21T15:42:53Z",
-      "updated_at": "2026-12-21T15:23:14Z",
+      "stars": 8036,
+      "forks": 1219,
+      "pushed_at": "2026-12-28T15:43:55Z",
+      "updated_at": "2026-12-28T13:54:09Z",
       "license": "MIT",
       "delta_stars": 0,
       "weekly_stars": 0,
@@ -398,12 +398,12 @@
       "name": "godot",
       "description": "Godot Engine – Multi-platform 2D and 3D game engine",
       "language": "C++",
-      "stars": 122619,
-      "forks": 28077,
-      "pushed_at": "2026-12-21T16:36:29Z",
-      "updated_at": "2026-12-21T16:34:30Z",
+      "stars": 123081,
+      "forks": 28175,
+      "pushed_at": "2026-12-27T14:14:55Z",
+      "updated_at": "2026-12-28T17:04:45Z",
       "license": "MIT",
-      "delta_stars": 2,
+      "delta_stars": 11,
       "weekly_stars": 0,
       "image": "assets/article-images/godot.jpg"
     },
@@ -416,10 +416,10 @@
       "name": "happier",
       "description": "Web, Desktop & Mobile client and orchestrator for Codex, Claude Code, OpenCode, Pi, Cursor, Grok, Antigravity, Kimi, Augment Code, Qwen, fully end-to-end encrypted",
       "language": "TypeScript",
-      "stars": 2857,
-      "forks": 310,
-      "pushed_at": "2026-12-21T17:04:06Z",
-      "updated_at": "2026-12-21T15:36:48Z",
+      "stars": 2932,
+      "forks": 326,
+      "pushed_at": "2026-12-28T17:12:03Z",
+      "updated_at": "2026-12-28T13:47:36Z",
       "license": "MIT",
       "delta_stars": 0,
       "weekly_stars": 0,
@@ -432,14 +432,14 @@
       "category_id": "tools",
       "category_title": "开发工具",
       "name": "openidea",
-      "description": "The IDE you know, rebuilt in Rust. IntelliJ IDEA–style keymap, tool windows and search-everywhere in a fast native app: editor, code insight, debugger, Git, terminal, database and HTTP clients for 60+ languages.",
+      "description": "Open-source IDE with a workspace for running coding agents in parallel. Code intelligence, debugger, Git, database and HTTP clients for 60+ languages. Built in Rust for macOS, Windows and Linux.",
       "language": "TypeScript",
-      "stars": 16156,
-      "forks": 1602,
-      "pushed_at": "2026-12-21T17:02:03Z",
-      "updated_at": "2026-12-21T16:52:08Z",
+      "stars": 17564,
+      "forks": 1768,
+      "pushed_at": "2026-12-28T17:03:15Z",
+      "updated_at": "2026-12-28T16:56:56Z",
       "license": "Apache-2.0",
-      "delta_stars": 7,
+      "delta_stars": 4,
       "weekly_stars": 0,
       "image": "assets/article-images/openidea.webp"
     },
@@ -450,12 +450,12 @@
       "category_id": "tools",
       "category_title": "开发工具",
       "name": "DiffCode",
-      "description": "An IDE-grade Git diff, without the IDE. A lightweight native app for Mac, Windows and Linux (about 5 MB to download, 30–50 MB of memory) for reviewing changes — yours, your teammates' or your coding agent's — and committing exactly what you mean.",
+      "description": "An IDE-grade Git diff, without the IDE. A lightweight native app for Mac, Windows and Linux (5–6 MB to download, 30–50 MB of memory) for reviewing changes — yours, your teammates' or your coding agent's — and committing exactly what you mean.",
       "language": "Rust",
-      "stars": 370,
-      "forks": 43,
-      "pushed_at": "2026-12-21T05:36:42Z",
-      "updated_at": "2026-12-21T15:34:46Z",
+      "stars": 477,
+      "forks": 63,
+      "pushed_at": "2026-12-28T09:46:25Z",
+      "updated_at": "2026-12-28T11:54:04Z",
       "license": "GPL-3.0",
       "delta_stars": 0,
       "weekly_stars": 0,
@@ -470,13 +470,13 @@
       "name": "skills",
       "description": "Skills for Real Engineers. Straight from my .agents directory.",
       "language": "Shell",
-      "stars": 354471,
-      "forks": 30049,
-      "pushed_at": "2026-12-21T11:32:25Z",
-      "updated_at": "2026-12-21T17:04:54Z",
+      "stars": 359218,
+      "forks": 30396,
+      "pushed_at": "2026-12-28T16:13:44Z",
+      "updated_at": "2026-12-28T17:11:22Z",
       "license": "MIT",
-      "delta_stars": 35,
-      "weekly_stars": 7773,
+      "delta_stars": 38,
+      "weekly_stars": 0,
       "image": "assets/article-images/skills.png"
     },
     {
@@ -488,139 +488,167 @@
       "name": "context-mode",
       "description": "Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi, OMP, OpenCode, Gemini CLI, Copilot CLI and 4 more agents. Zero telemetry.",
       "language": "JavaScript",
-      "stars": 43614,
-      "forks": 2874,
-      "pushed_at": "2026-12-21T13:26:18Z",
-      "updated_at": "2026-12-21T17:02:06Z",
+      "stars": 44977,
+      "forks": 2961,
+      "pushed_at": "2026-12-28T03:29:00Z",
+      "updated_at": "2026-12-28T17:11:17Z",
       "license": "NOASSERTION",
-      "delta_stars": 24,
+      "delta_stars": 7,
       "weekly_stars": 0,
       "image": "assets/article-images/context-mode.png"
     }
   ],
   "weekly_trending": [
     {
-      "repo": "BitterSecurity/Decepticon",
-      "stars_this_week": 9491,
+      "repo": "Thysrael/Horizon",
+      "stars_this_week": 4365,
+      "language": "Python"
+    },
+    {
+      "repo": "google/GNM",
+      "stars_this_week": 6797,
+      "language": "Python"
+    },
+    {
+      "repo": "kalil0321/reverse-api-engineer",
+      "stars_this_week": 7331,
       "language": "Python"
     },
     {
       "repo": "Leonxlnx/cinetic",
-      "stars_this_week": 4287,
+      "stars_this_week": 8024,
       "language": "TypeScript"
-    },
-    {
-      "repo": "openai/plugins",
-      "stars_this_week": 3746,
-      "language": "JavaScript"
-    },
-    {
-      "repo": "shanraisshan/claude-code-best-practice",
-      "stars_this_week": 4495,
-      "language": "HTML"
-    },
-    {
-      "repo": "twobirdsfly/Hentai-Park",
-      "stars_this_week": 10070,
-      "language": "TypeScript"
-    },
-    {
-      "repo": "Ray-lea/Argus",
-      "stars_this_week": 11319,
-      "language": "Rust"
-    },
-    {
-      "repo": "google-gemini/gemini-skills",
-      "stars_this_week": 2090,
-      "language": "Python"
     },
     {
       "repo": "deepseek-ai/3FS",
-      "stars_this_week": 419,
+      "stars_this_week": 2004,
       "language": "C++"
     },
     {
-      "repo": "mattpocock/skills",
-      "stars_this_week": 7773,
-      "language": "Shell"
-    },
-    {
-      "repo": "magnitudedev/magnitude",
-      "stars_this_week": 4510,
-      "language": "Rust"
-    },
-    {
-      "repo": "NousResearch/hermes-agent",
-      "stars_this_week": 3706,
-      "language": "Python"
-    },
-    {
-      "repo": "horizon-rust/horizon",
-      "stars_this_week": 3324,
-      "language": "Rust"
+      "repo": "openhackai/OpenHack",
+      "stars_this_week": 3707,
+      "language": "TypeScript"
     },
     {
       "repo": "fastrepl/anarlog",
+      "stars_this_week": 3474,
+      "language": "Rust"
+    },
+    {
+      "repo": "HKUDS/Vibe-Trading",
+      "stars_this_week": 3217,
+      "language": "Python"
+    },
+    {
+      "repo": "hacksider/Deep-Live-Cam",
+      "stars_this_week": 2940,
+      "language": "Python"
+    },
+    {
+      "repo": "mlflow/mlflow",
+      "stars_this_week": 1320,
+      "language": "Python"
+    },
+    {
+      "repo": "0x0funky/agent-sprite-forge",
+      "stars_this_week": 1780,
+      "language": "Python"
+    },
+    {
+      "repo": "Jakubantalik/transitions.dev",
       "stars_this_week": 1326,
+      "language": "HTML"
+    },
+    {
+      "repo": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "stars_this_week": 7935,
+      "language": "Python"
+    },
+    {
+      "repo": "sickn33/agentic-awesome-skills",
+      "stars_this_week": 2930,
+      "language": "Python"
+    },
+    {
+      "repo": "NVIDIA/garak",
+      "stars_this_week": 2921,
+      "language": "Python"
+    },
+    {
+      "repo": "Gamer92000/echo-dot-assist",
+      "stars_this_week": 1523,
+      "language": "C"
+    },
+    {
+      "repo": "Ray-lea/Argus",
+      "stars_this_week": 11111,
       "language": "Rust"
     }
   ],
   "news": [
     {
       "source": "GitHub Blog",
-      "title": "These are the Copilot skills GitHub employees use every day",
-      "summary": "Five GitHub employees share how they work, what they automate, and how you can build a skill of your own. The post These are the Copilot skills GitHub employees use every day appeared first on The GitHub Blog.",
-      "url": "https://blog.github.com/ai-and-ml/github-copilot/these-are-the-copilot-skills-github-employees-use-every-day/",
-      "published_at": "2026-12-21T16:00:00Z"
+      "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+      "summary": "When an internal DNS lookup failed at GitHub, identifying the root cause wasn't always straightforward. A problem in the resolver, authoritative DNS server, or record synchronization system could pro… The post Re-architecting GitHub’s DNS:…",
+      "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+      "published_at": "2026-12-28T16:00:00Z",
+      "image": "assets/article-images/news-official-release.svg"
     },
     {
       "source": "GitHub Changelog",
-      "title": "GPT-Ada is now in private preview for GitHub Copilot",
-      "summary": "OpenAI's GPT-Ada is now available in private preview for GitHub Copilot for a limited group of customers. The post GPT-Ada is now in private preview for GitHub Copilot appeared first on The GitHub Blog.",
-      "url": "https://blog.github.com/changelog/2026-12-21-gpt-ada-is-now-in-private-preview-for-github-copilot/",
-      "published_at": "2026-12-21T14:43:59Z"
+      "title": "Secret scanning adds Anthropic and Baseten detectors",
+      "summary": "This update expands secret scanning's detection coverage: The post Secret scanning adds Anthropic and Baseten detectors appeared first on The GitHub Blog.",
+      "url": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/",
+      "published_at": "2026-12-26T20:43:11Z",
+      "image": "assets/article-images/news-official-release.svg"
     },
     {
       "source": "GitHub Changelog",
-      "title": "Code scanning webhook for completed SARIF uploads",
-      "summary": "You can now tell when GitHub code scanning has finished processing a SARIF upload without polling the API. The code_scanning_analysis webhook sends a completed event when processing ends, whether it… The post Code scanning webhook for comp…",
-      "url": "https://blog.github.com/changelog/2026-12-21-new-webhook-event-for-sarif-processing-completion/",
-      "published_at": "2026-12-21T08:46:08Z"
+      "title": "Automations cron trigger and more in Copilot for JetBrains",
+      "summary": "This update brings inline chat handoff, more scheduling options for automations, and new ways to start remote sessions in GitHub Copilot for JetBrains. It also adds MCP elicitation support and lets y… The post Automations cron trigger and…",
+      "url": "https://blog.github.com/changelog/2026-12-24-automations-cron-trigger-and-more-in-copilot-for-jetbrains/",
+      "published_at": "2026-12-24T19:35:18Z",
+      "image": "assets/article-images/news-official-release.svg"
     },
     {
       "source": "GitHub Changelog",
-      "title": "GitHub Copilot models deprecated on December 18, 2026",
-      "summary": "As of today, December 18, 2026, we have deprecated the following models across all GitHub Copilot experiences (including Copilot Chat, inline edits, ask and agent modes, and code completions). The post GitHub Copilot models deprecated on D…",
-      "url": "https://blog.github.com/changelog/2026-12-18-github-copilot-models-deprecated-on-december-18-2026/",
-      "published_at": "2026-12-18T19:18:01Z"
+      "title": "Secret scanning adds CrowdStrike and GoDaddy detectors",
+      "summary": "This update expands secret scanning's detection coverage: The post Secret scanning adds CrowdStrike and GoDaddy detectors appeared first on The GitHub Blog.",
+      "url": "https://blog.github.com/changelog/2026-12-23-secret-scanning-adds-crowdstrike-and-godaddy-detectors/",
+      "published_at": "2026-12-23T18:35:45Z",
+      "image": "assets/article-images/news-official-release.svg"
     },
     {
-      "source": "GitHub Changelog",
-      "title": "GitHub Apps now trust Actions workflows as credentials",
-      "summary": "As part of our continued efforts to strengthen GitHub Actions security, GitHub Apps introduced workload federation support for GitHub Actions workflows, now in public preview. A trusted workflow can… The post GitHub Apps now trust Actions…",
-      "url": "https://blog.github.com/changelog/2026-12-18-github-apps-now-trust-actions-workflows-as-credentials/",
-      "published_at": "2026-12-18T19:13:01Z"
+      "source": "Unity Official",
+      "title": "Multiplayer Services Package 2.6.0 is now Available!",
+      "summary": "Multiplayer services 2.6.0 is now live! Key Updates in this release Know which player is behind each connection: Turn on SessionOptions.WithPlayerMapping to match Netcode for GameObjects client IDs to session players. You can then look up…",
+      "url": "https://discussions.unity.com/t/multiplayer-services-package-2-6-0-is-now-available/1744710",
+      "published_at": "2026-12-23T15:44:55Z",
+      "image": "assets/article-images/news-official-release.svg"
     },
     {
-      "source": "GitHub Changelog",
-      "title": "Gemini Helium in GitHub Copilot",
-      "summary": "Google's Gemini Helium is now generally available in GitHub Copilot. Its intended use includes agentic coding, working through a task using a sequence of tool calls. Try it for tool-assisted, multist… The post Gemini Helium in GitHub Copil…",
-      "url": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/",
-      "published_at": "2026-12-18T18:58:43Z"
+      "source": "OpenAI",
+      "title": "Animating worlds",
+      "summary": "A deeper preview of how artists can use AI to create and refine fully editable animations.",
+      "url": "https://openai.com/index/animating-worlds",
+      "published_at": "2026-12-23T00:00:00Z",
+      "image": "assets/article-images/news-official-release.svg"
     },
     {
-      "source": "GitHub Blog",
-      "title": "Adding custom CodeQL queries to Code Scanning",
-      "summary": "Learn how to configure options in the advanced setup and add custom CodeQL queries. The post Adding custom CodeQL queries to Code Scanning appeared first on The GitHub Blog.",
-      "url": "https://blog.github.com/security/adding-custom-codeql-queries-to-code-scanning/",
-      "published_at": "2026-12-18T16:00:00Z"
+      "source": "OpenAI",
+      "title": "A Sonnet for Another Machine",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "published_at": "2026-12-23T00:00:00Z",
+      "image": "assets/article-images/news-official-release.svg"
     },
     {
-      "source": "GitHub Changelog",
-      "title": "AI Scan adds alerts for weak and classical cryptography",
-      "summary": "You can now use AI Scan for repositories in GitHub code scanning to spot weak cryptography and prepare for a move to post-quantum cryptography (PQC). The post AI Scan adds alerts for weak and classical cryptography appeared first on The Gi…",
-      "url": "https://blog.github.com/changelog/2026-12-18-ai-scan-support-for-cryptographic-strength-and-pqc-migration-alerts-public-previ/",
-      "published_at": "2026-12-18T13:37:18Z"
+      "source": "Unity Editor",
+      "title": "Unity Pipeline 1.2.0 is out",
+      "summary": "Unity Pipeline 1.2.0 is out! This release covers three things: commands tell you when they did less than you asked, method reload and script eval handle more of your code, and the package weighs less on your project and your players. It al…",
+      "url": "https://discussions.unity.com/t/unity-pipeline-1-2-0-is-out/1744535",
+      "published_at": "2026-12-21T17:27:23Z",
+      "image": "assets/article-images/news-unity-pipeline.svg"
     }
   ],
   "source": {
@@ -628,7 +656,13 @@
     "trending": "https://github.com/trending?since=weekly",
     "news": [
       "https://github.blog/feed/",
-      "https://github.blog/changelog/feed/"
+      "https://github.blog/changelog/feed/",
+      "https://openai.com/news/rss.xml",
+      "https://discussions.unity.com/c/unity-editor/product-update/205.rss",
+      "https://discussions.unity.com/tag/official.rss"
+    ],
+    "news_index": [
+      "https://openai.com/research/index/publication/"
     ]
   }
 }
